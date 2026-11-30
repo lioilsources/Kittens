@@ -1,4 +1,4 @@
-package cz.kittens.fuse
+package com.ol1n.kittens
 
 import io.flutter.embedding.android.FlutterActivity
 
