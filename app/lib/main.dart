@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'autostart.dart';
 import 'state/providers.dart';
+import 'state/review_moments.dart';
 import 'ui/setup/setup_screen.dart';
 import 'ui/table/table_screen.dart';
 import 'ui/theme.dart';
@@ -11,6 +12,7 @@ import 'ui/theme.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+  await startReviewPrompt();
   runApp(const ProviderScope(child: FuseApp()));
 }
 

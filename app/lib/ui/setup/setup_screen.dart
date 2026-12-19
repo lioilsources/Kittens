@@ -4,11 +4,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fuse_core/fuse_core.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 
 import '../../session/puppet_session.dart';
 import '../../session/scenario.dart';
 import '../../session/seat.dart';
 import '../../state/providers.dart';
+import '../../state/review_moments.dart';
 import '../common/controls.dart';
 import '../theme.dart';
 
@@ -192,6 +194,13 @@ class _SetupScreenState extends ConsumerState<SetupScreen> {
                 icon: const Icon(Icons.content_paste),
                 label: const Text('Načíst replay ze schránky'),
               ),
+              // Opens the store page, never the native review dialog.
+              if (canOpenStorePage)
+                TextButton.icon(
+                  onPressed: Ol1nLiveOps.review.openStorePage,
+                  icon: const Icon(Icons.star_outline),
+                  label: const Text('Ohodnotit appku'),
+                ),
               const SectionHeading('Scénáře'),
               FutureBuilder<List<Scenario>>(
                 future: _scenarios,

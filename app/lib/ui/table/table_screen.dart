@@ -11,6 +11,7 @@ import '../../session/host_session.dart';
 import '../../session/puppet_session.dart';
 import '../../session/seat.dart';
 import '../../state/providers.dart';
+import '../../state/review_moments.dart';
 import '../card_face.dart';
 import '../debug/debug_panel.dart';
 import '../hand/hand_view.dart';
@@ -220,7 +221,9 @@ class _TableScreenState extends ConsumerState<TableScreen> {
       }
     });
     ref.listen(hostProvider, (previous, next) {
-      if (next != null) _onHost(next);
+      if (next == null) return;
+      _onHost(next);
+      reviewAfterGame(previous, next);
     });
 
     return Scaffold(
