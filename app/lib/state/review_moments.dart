@@ -16,9 +16,8 @@ import '../session/seat.dart';
 void reviewHappyMoment(String moment) =>
     Ol1nLiveOps.review.happyMoment(moment);
 
-/// The numeric App Store id (`apple_id` in StoreMetrics `apps.yaml`); null
-/// until the app is on the App Store.
-const String? kAppStoreId = null;
+/// The numeric App Store id (`apple_id` in StoreMetrics `apps.yaml`).
+const String? kAppStoreId = '6841283802';
 
 /// Whether "Rate the app" has a store page to open: iOS needs the id.
 bool get canOpenStorePage =>
