@@ -22,7 +22,7 @@ class _Platform implements ReviewPlatform {
 }
 
 /// The app reports its success; ol1n_liveops decides (its rules are tested
-/// there). Here: a won game after enough use asks once, a lost one holds it.
+/// there). Here: a won game after enough use asks once, a lost one does not ask.
 void main() {
   final start = DateTime(2026, 12, 19, 10);
   late DateTime now;
@@ -96,12 +96,15 @@ void main() {
     expect(metered, ['core_action', 'review_requested']);
   });
 
-  test('a lost game counts but holds the prompt back', () async {
+  test('a lost game counts, does not ask and does not mute a later win', () async {
     reviewAfterGame(update(), update(winner: 'p2'));
-    reviewAfterGame(update(), update(winner: 'p1'));
     await settle();
     expect(platform.asked, 0);
-    expect(metered, ['core_action', 'core_action']);
+    expect(metered, ['core_action']);
+
+    reviewAfterGame(update(), update(winner: 'p1'));
+    await settle();
+    expect(platform.asked, 1);
   });
 
   test('bots playing alone are nobody\'s success', () async {
