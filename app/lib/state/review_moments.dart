@@ -16,10 +16,6 @@ import '../session/seat.dart';
 void reviewHappyMoment(String moment) =>
     Ol1nLiveOps.review.happyMoment(moment);
 
-/// Something went wrong for the user: no review prompt for a while.
-void reviewNegative(String reason) =>
-    Ol1nLiveOps.review.negativeSignal(reason);
-
 /// The numeric App Store id (`apple_id` in StoreMetrics `apps.yaml`); null
 /// until the app is on the App Store.
 const String? kAppStoreId = null;
@@ -63,16 +59,13 @@ Future<void> startReviewPrompt() async {
 }
 
 /// A game just ended ([before] → [after]): a finished game counts, only a win
-/// of a human seat may ask for a review and a loss holds the prompt back.
-/// A game of bots alone is nobody's success.
+/// of a human seat may ask for a review. A loss is part of the game, not a
+/// negative signal (that would mute the prompt for 14 days). A game of bots
+/// alone is nobody's success.
 void reviewAfterGame(HostUpdate? before, HostUpdate after) {
   if (before == null || before.state.isOver || !after.state.isOver) return;
   if (!after.seats.values.any((s) => s.mode == SeatMode.human)) return;
   Ol1nLiveOps.coreAction('game_finished');
   final winner = after.seats[after.state.winnerId];
-  if (winner?.mode == SeatMode.human) {
-    reviewHappyMoment('game_won');
-  } else {
-    reviewNegative('game_lost');
-  }
+  if (winner?.mode == SeatMode.human) reviewHappyMoment('game_won');
 }
