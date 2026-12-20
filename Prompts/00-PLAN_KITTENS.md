@@ -1,7 +1,7 @@
 # PLAN.md — Speed karetní hra **Kittens**
 
 ## 1. Cíl
-Mobilní karetní hra ve stylu Výbušných koťátek, kde rozhoduje **rychlost hodu správné karty**.
+Mobilní karetní hra s bombami a doutnákem, kde rozhoduje **rychlost hodu správné karty**.
 Rychlé tahy s časovým limitem, přežití na životy, lokální multiplayer přes MultipeerConnectivity
 (peer-to-peer WiFi/BT bez sdílené sítě), lobby.
 
@@ -26,7 +26,7 @@ Prototyp v1 = ověřit *feel* (limit tahu, swipe, penalizace). Síť až po feel
 
 **Bomba**
 - Objeví se na vrchu → fuse = 3 tahy. Hráč na tahu, když fuse dojde → −2 životy. Bomba se zamíchá zpět.
-- Zneškodni: hoď během svého tahu, bomba se zamíchá zpět (kam chceš, jako u Koťátek – v1 náhodně).
+- Zneškodni: hoď během svého tahu, bomba se zamíchá zpět (kam chceš; v1 náhodně).
 - Odpal: bomba zůstává, fuse se nastaví na 1 a tah přeskočí na zvolený cíl.
 
 **Reakce** (kdykoliv v cizím tahu, swipe do strany na avatar)
@@ -188,7 +188,7 @@ Jedna aplikace, `LoopbackTransport`, N hráčů v jednom procesu. Já ovládám 
 ---
 
 ## 8. Otevřené otázky (dořešit během fáze 1)
-- Zneškodni: bomba náhodně zpět, nebo výběr pozice jako u Koťátek?
+- Zneškodni: bomba náhodně zpět, nebo výběr pozice hráčem?
 - Má se ruka při ≥ 10 kartách nějak trestat (např. kratší limit)?
 - Kradež: 2,0 s práh vs. 3,0 s limit – je okno 1 s dost?
 - Zkracování limitu po kolech – lineárně, nebo skokově po každé eliminaci?

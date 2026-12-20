@@ -38,7 +38,7 @@ class _FuseAppState extends ConsumerState<FuseApp> {
   Widget build(BuildContext context) {
     final inGame = ref.watch(sessionProvider.select((s) => s != null));
     return MaterialApp(
-      title: 'Kittens',
+      title: 'Doutnák',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
       home: inGame ? const TableScreen() : const SetupScreen(),

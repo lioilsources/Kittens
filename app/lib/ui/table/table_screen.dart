@@ -419,7 +419,7 @@ class _TableScreenState extends ConsumerState<TableScreen> {
         if (!_started && host.paused && !view.isOver)
           Positioned.fill(
             child: _StartOverlay(
-              title: session.title ?? 'Kittens',
+              title: session.title ?? 'Doutnák',
               description: session.description,
               onStart: () {
                 setState(() => _started = true);

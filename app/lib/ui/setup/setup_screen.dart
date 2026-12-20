@@ -67,7 +67,7 @@ class _SetupScreenState extends ConsumerState<SetupScreen> {
           .loadReplay(Replay.decode(data?.text ?? ''));
     } on Object {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Ve schránce není replay Kittens')),
+        const SnackBar(content: Text('Ve schránce není replay Doutnáku')),
       );
     }
   }
@@ -82,7 +82,7 @@ class _SetupScreenState extends ConsumerState<SetupScreen> {
             padding: const EdgeInsets.fromLTRB(20, 28, 20, 40),
             children: [
               const Text(
-                'Kittens',
+                'Doutnák',
                 style: TextStyle(
                   fontFamily: displayFont,
                   fontSize: 56,
