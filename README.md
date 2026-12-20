@@ -1,8 +1,10 @@
-# Kittens
+# Doutnák
 
-Mobilní speed karetní hra ve stylu Výbušných koťátek: rozhoduje rychlost hodu
+Doutnák: mobilní speed karetní hra s bombami a doutnákem. Rozhoduje rychlost hodu
 správné karty, tahy mají časový limit, hraje se na životy, později lokální multiplayer přes
 MultipeerConnectivity.
+
+Značka je **Doutnák**, v obchodech „Doutnák: Rychlá ruka“; část za dvojtečkou se překládá. Repo a balíček (`com.ol1n.kittens`) zůstávají pod původním pracovním názvem.
 
 | Složka | Obsah |
 |---|---|

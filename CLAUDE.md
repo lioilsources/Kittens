@@ -3,7 +3,7 @@
 <!-- Max 80 řádků. Co se nevejde, jde do docs/ a sem jeden odkaz. Veřejné repo: žádné LAN IP, domovské cesty, ID. -->
 
 ## Účel
-Mobilní speed karetní hra ve stylu Výbušných koťátek: rychlost hodu, časový limit tahu, hra na životy.
+Doutnák: mobilní speed karetní hra s bombami a doutnákem: rychlost hodu, časový limit tahu, hra na životy.
 Později lokální multiplayer přes MultipeerConnectivity.
 
 ## Build a test

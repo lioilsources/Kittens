@@ -59,7 +59,7 @@ class _DebugPanelState extends ConsumerState<DebugPanel> {
     try {
       replay = Replay.decode(data?.text ?? '');
     } on Object {
-      _snack('Ve schránce není replay Kittens');
+      _snack('Ve schránce není replay Doutnáku');
       return;
     }
     Navigator.of(context).pop();
