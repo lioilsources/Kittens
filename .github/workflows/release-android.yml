@@ -86,10 +86,14 @@ jobs:
           files: |
             app/build/app/outputs/bundle/release/app-release.aab
             app/build/app/outputs/flutter-apk/app-release.apk
-          name: Kittens ${{ github.ref_name }}
+          name: Doutnák ${{ github.ref_name }}
           tag_name: ${{ github.ref_name }}
           draft: false
-          prerelease: true
+          prerelease: ${{ contains(github.ref_name, 'alpha') || contains(github.ref_name, 'beta') || contains(github.ref_name, 'rc') }}
+
+      - name: Report missing Firebase distribution
+        if: env.FIREBASE_APP_ID == ''
+        run: echo "::warning::FIREBASE_ANDROID_APP_ID is empty, the APK was not sent to testers" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Upload to Firebase App Distribution
         if: env.FIREBASE_APP_ID != ''
@@ -97,6 +101,6 @@ jobs:
         with:
           appId: ${{ secrets.FIREBASE_ANDROID_APP_ID }}
           serviceCredentialsFileContent: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
-          groups: Alfa
-          releaseNotes: "Kittens ${{ github.ref_name }} (build ${{ github.run_number }})"
+          groups: alfa
+          releaseNotes: "Doutnák ${{ github.ref_name }} (build ${{ github.run_number }})"
           file: app/build/app/outputs/flutter-apk/app-release.apk
