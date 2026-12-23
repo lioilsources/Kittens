@@ -12,6 +12,7 @@ import '../../session/seat.dart';
 import '../../state/providers.dart';
 import '../../state/review_moments.dart';
 import '../common/controls.dart';
+import '../skin.dart';
 import '../theme.dart';
 
 class SetupScreen extends ConsumerStatefulWidget {
@@ -143,6 +144,17 @@ class _SetupScreenState extends ConsumerState<SetupScreen> {
                     ],
                   ),
                 ),
+              const SectionHeading('Vzhled'),
+              SegmentedButton<Skin>(
+                segments: [
+                  for (final s in Skin.values)
+                    ButtonSegment(value: s, label: Text(s.label)),
+                ],
+                selected: {ref.watch(skinProvider)},
+                showSelectedIcon: false,
+                onSelectionChanged: (s) =>
+                    ref.read(skinProvider.notifier).set(s.first),
+              ),
               const SectionHeading('Pravidla'),
               LabeledSlider(
                 label: 'Limit tahu v 1. kole',

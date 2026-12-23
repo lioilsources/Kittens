@@ -6,6 +6,7 @@ import 'autostart.dart';
 import 'state/providers.dart';
 import 'state/review_moments.dart';
 import 'ui/setup/setup_screen.dart';
+import 'ui/skin.dart';
 import 'ui/table/table_screen.dart';
 import 'ui/theme.dart';
 
@@ -13,7 +14,13 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
   await startReviewPrompt();
-  runApp(const ProviderScope(child: FuseApp()));
+  final skin = await loadSkin();
+  runApp(
+    ProviderScope(
+      overrides: [initialSkinProvider.overrideWithValue(skin)],
+      child: const FuseApp(),
+    ),
+  );
 }
 
 class FuseApp extends ConsumerStatefulWidget {
@@ -41,6 +48,8 @@ class _FuseAppState extends ConsumerState<FuseApp> {
       title: 'Doutnák',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
+      builder: (context, child) =>
+          SkinScope(skin: ref.watch(skinProvider), child: child!),
       home: inGame ? const TableScreen() : const SetupScreen(),
     );
   }

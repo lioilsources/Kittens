@@ -37,3 +37,20 @@ kreslí appka.
 
 - Koťátka: dnes ve hře žádná grafika koček není, „legacy“ je tedy současný vzhled s ikonami.
   Kočičí skin by se k bombě a doutnáku znovu přiblížil hře, od které se appka odlišuje.
+
+## Výběr (23. 12. 2026)
+
+Vygenerováno 144 PNG (Qwen-Image, 4 seedy na prompt). Vybraný seed ke každému id, převedeno
+na WebP (karty 416 px, stůl 540 px, avatary 256 px; celkem asi 580 kB):
+
+| id | unicorns | dinos |
+|---|---|---|
+| avatar_1..4 | 1, 1, 3, 2 | 4, 2, 3, 1 |
+| card_back | 1 | 1 |
+| card_blind / bomb / defuse / detonate | 1 / 2 / 3 / 2 | 2 / 2 / 1 / 2 |
+| card_nope / shield / steal / twist | 1 / 2 / 1 / 3 | 1 / 2 / 1 / 2 |
+| number_blue / green / red / yellow | 4 / 2 / 2 / 2 | 2 / 2 / 2 / 4 |
+| table | 2 | 3 |
+
+Originály zůstávají mimo git (L40S `/cold/kittens-reskin/`). Kód: `app/lib/ui/skin.dart`,
+volba „Vzhled“ na úvodní obrazovce, výchozí `unicorns`.
