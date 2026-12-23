@@ -29,6 +29,8 @@ flutter:
   uses-material-design: true
   assets:
     - assets/scenarios/
+    - assets/skins/unicorns/
+    - assets/skins/dinos/
   fonts:
     - family: AlfaSlabOne
       fonts:

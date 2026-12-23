@@ -15,6 +15,7 @@ import '../../state/review_moments.dart';
 import '../card_face.dart';
 import '../debug/debug_panel.dart';
 import '../hand/hand_view.dart';
+import '../skin.dart';
 import '../texts.dart';
 import '../theme.dart';
 import 'deck_view.dart';
@@ -226,15 +227,27 @@ class _TableScreenState extends ConsumerState<TableScreen> {
       reviewAfterGame(previous, next);
     });
 
+    final skin = SkinScope.of(context);
     return Scaffold(
       endDrawer: const DebugPanel(),
       body: DecoratedBox(
-        decoration: const BoxDecoration(
-          gradient: RadialGradient(
+        decoration: BoxDecoration(
+          gradient: const RadialGradient(
             center: Alignment(0, -0.15),
             radius: 1.15,
             colors: [Palette.table, Palette.tableDeep],
           ),
+          image: skin.hasArt
+              ? DecorationImage(
+                  image: AssetImage(skin.table),
+                  fit: BoxFit.cover,
+                  // Dim the art so cards, fuse and texts stay readable.
+                  colorFilter: ColorFilter.mode(
+                    Palette.tableDeep.withValues(alpha: 0.62),
+                    BlendMode.srcATop,
+                  ),
+                )
+              : null,
         ),
         child: SafeArea(
           child: session == null || host == null || snapshot == null

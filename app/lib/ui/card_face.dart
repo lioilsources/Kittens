@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart' hide Card;
 import 'package:fuse_core/fuse_core.dart';
 
+import 'skin.dart';
 import 'theme.dart';
 
 const cardAspect = 1.42;
@@ -26,6 +27,7 @@ class CardFace extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final height = width * cardAspect;
+    final skin = SkinScope.of(context);
     final radius = BorderRadius.circular(width * 0.09);
     return Container(
       width: width,
@@ -49,12 +51,117 @@ class CardFace extends StatelessWidget {
       ),
       child: ClipRRect(
         borderRadius: radius,
-        child: faceDown
+        child: skin.hasArt
+            ? _ArtFace(card: card, width: width, skin: skin, faceDown: faceDown)
+            : faceDown
             ? _Back(width: width)
             : card.isNumber
             ? _NumberFace(card: card, width: width)
             : _SpecialFace(card: card, width: width),
       ),
+    );
+  }
+}
+
+/// Illustrated face: the art fills the card, the app prints names and numbers.
+class _ArtFace extends StatelessWidget {
+  const _ArtFace({
+    required this.card,
+    required this.width,
+    required this.skin,
+    required this.faceDown,
+  });
+
+  final Card card;
+  final double width;
+  final Skin skin;
+  final bool faceDown;
+
+  @override
+  Widget build(BuildContext context) {
+    final art = Image.asset(
+      faceDown ? skin.cardBack : skin.cardArt(card),
+      fit: BoxFit.cover,
+      width: double.infinity,
+      height: double.infinity,
+      cacheWidth: (width * 3).round(),
+      errorBuilder: (_, _, _) => const ColoredBox(color: Palette.stock),
+    );
+    if (faceDown) return art;
+    final chip = BoxDecoration(
+      color: Colors.white.withValues(alpha: 0.88),
+      borderRadius: BorderRadius.circular(width * 0.08),
+    );
+    if (card.isNumber) {
+      final color = card.color!;
+      Widget corner() => Container(
+        padding: EdgeInsets.symmetric(
+          horizontal: width * 0.05,
+          vertical: width * 0.04,
+        ),
+        decoration: chip,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              '${card.number}',
+              style: TextStyle(
+                fontFamily: displayFont,
+                fontSize: width * 0.24,
+                height: 1,
+                color: color.ink,
+              ),
+            ),
+            SizedBox(height: width * 0.03),
+            ColorMark(color: color, size: width * 0.13),
+          ],
+        ),
+      );
+      return Stack(
+        fit: StackFit.expand,
+        children: [
+          art,
+          Positioned(left: width * 0.05, top: width * 0.05, child: corner()),
+          Positioned(
+            right: width * 0.05,
+            bottom: width * 0.05,
+            child: RotatedBox(quarterTurns: 2, child: corner()),
+          ),
+        ],
+      );
+    }
+    final kind = card.kind;
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        art,
+        Positioned(
+          left: 0,
+          right: 0,
+          top: 0,
+          child: Container(height: width * 0.1, color: kind.stripe),
+        ),
+        Positioned(
+          left: width * 0.05,
+          right: width * 0.05,
+          bottom: width * 0.06,
+          child: Container(
+            padding: EdgeInsets.symmetric(vertical: width * 0.03),
+            decoration: chip,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                kind.nameCs,
+                style: TextStyle(
+                  fontFamily: displayFont,
+                  fontSize: width * 0.17,
+                  color: Palette.ink,
+                ),
+              ),
+            ),
+          ),
+        ),
+      ],
     );
   }
 }
