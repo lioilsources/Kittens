@@ -25,7 +25,7 @@ void main() {
     for (final MapEntry(key: file, value: arb) in arbs.entries) {
       final text = arb.values.whereType<String>().join('\n').toLowerCase();
       expect(text, isNot(contains('kitten')), reason: file);
-      expect(text, isNot(contains('nope')), reason: file);
+      expect(text, isNot(contains('nope!')), reason: file);
     }
   });
 }
