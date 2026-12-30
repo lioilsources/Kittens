@@ -198,7 +198,6 @@ Jedna aplikace, `LoopbackTransport`, N hráčů v jednom procesu. Já ovládám 
 ---
 
 ## 8. Otevřené otázky (dořešit během fáze 1)
-- Placený obsah: který skin nebo co jiného?
 - Zneškodni: bomba náhodně zpět, nebo výběr pozice hráčem?
 - Má se ruka při ≥ 10 kartách nějak trestat (např. kratší limit)?
 - Kradež: 2,0 s práh vs. 3,0 s limit – je okno 1 s dost?
@@ -240,13 +239,17 @@ Bez účtů, bez serveru, bez internetu. Jeden telefon je host (drží engine), 
 
 ## 10. Co v plánu chybělo (kontrola 30. 12. 2026)
 
+Pořadí (rozhodnuto 30. 12. 2026): jazyky a úklid ladění, pak síť (fáze 3a).
+
 **Před vydáním do obchodů nutné**
 - [ ] Ladění pryč z vydané verze: DebugPanel, puppet lišta, scénáře a replay jsou dnes vidět všem
 - [ ] `docs/index.html`, `privacy.html`, `support.html` na GitHub Pages (dnes 404), včetně místní sítě
 - [ ] Lokalizace: PR #1 (45 jazyků) je otevřený a v konfliktu s `main`. Texty jsou natvrdo česky.
       Sloučit dřív než lobby, ať se nepřekládá dvakrát
 - [ ] Ol1n Pass, telemetrie a hodnocení podle společných pravidel (hodnocení už v appce je)
-- [ ] Co je placené: bez placeného obsahu nemá Pass co odemknout (otevřená otázka)
+- [ ] Nákupy (rozhodnuto 30. 12. 2026): Jednorožci a Klasika zdarma, každý další balíček
+      (první jsou Dinosauři) $0,99, celá hra $4,99 se slevou $1 za každý koupený balíček.
+      Ol1n Pass odemyká vše. ID `com.ol1n.kittens.pack.<packId>`
 - [ ] Dostupnost všude kromě pevninské Číny, cílová skupina 13+, nikdy Kids ani Families
 - [ ] Texty a screenshoty do obchodů s novým názvem a skiny; stránka na olin.now je ještě „Kittens“ s koťaty
 
