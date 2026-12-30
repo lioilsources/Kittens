@@ -430,4 +430,65 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get difficultyHard => '어려움';
+
+  @override
+  String get playWithFriends => '친구와 플레이';
+
+  @override
+  String get yourName => '내 이름';
+
+  @override
+  String playerDefaultName(int number) {
+    return '플레이어 $number';
+  }
+
+  @override
+  String get hostGame => '게임 만들기';
+
+  @override
+  String get joinGame => '게임 참가';
+
+  @override
+  String get nearbyGames => '주변 게임';
+
+  @override
+  String get lanHint =>
+      '모든 휴대폰이 같은 Wi-Fi 또는 한 휴대폰의 핫스팟에 연결되어 있어야 합니다. 요청이 나오면 로컬 네트워크 접근을 허용하세요.';
+
+  @override
+  String get waitingForPlayers => '다른 플레이어를 기다리는 중';
+
+  @override
+  String waitingForHost(String name) {
+    return '게임을 시작할 사람: $name';
+  }
+
+  @override
+  String get leaveGame => '게임 나가기';
+
+  @override
+  String get lanVersionMismatch => '휴대폰마다 게임 버전이 다릅니다. 업데이트하세요.';
+
+  @override
+  String get lanFull => '게임 인원이 가득 찼습니다';
+
+  @override
+  String get lanInProgress => '게임이 이미 진행 중입니다';
+
+  @override
+  String get lanConnectFailed => '연결하지 못했습니다';
+
+  @override
+  String get lanHostGone => '호스트와의 연결이 종료되었습니다';
+
+  @override
+  String waitingForReturn(String name) {
+    return '연결 끊김: $name';
+  }
+
+  @override
+  String get reconnecting => '연결이 끊겨 다시 연결하는 중';
+
+  @override
+  String get botsFillSeats => '빈자리는 봇이 채웁니다';
 }

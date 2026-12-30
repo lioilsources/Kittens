@@ -431,4 +431,66 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get difficultyHard => 'कठीण';
+
+  @override
+  String get playWithFriends => 'मित्रांसोबत खेळा';
+
+  @override
+  String get yourName => 'तुमचे नाव';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'खेळाडू $number';
+  }
+
+  @override
+  String get hostGame => 'खेळ तयार करा';
+
+  @override
+  String get joinGame => 'खेळात सामील व्हा';
+
+  @override
+  String get nearbyGames => 'जवळचे खेळ';
+
+  @override
+  String get lanHint =>
+      'सर्व फोन एकाच Wi-Fi वर किंवा एका फोनच्या हॉटस्पॉटवर असले पाहिजेत. विचारल्यावर लोकल नेटवर्कची परवानगी द्या.';
+
+  @override
+  String get waitingForPlayers => 'आणखी खेळाडूंची वाट पाहत आहे';
+
+  @override
+  String waitingForHost(String name) {
+    return 'खेळ सुरू करणार: $name';
+  }
+
+  @override
+  String get leaveGame => 'खेळ सोडा';
+
+  @override
+  String get lanVersionMismatch =>
+      'फोनमध्ये खेळाच्या वेगवेगळ्या आवृत्त्या आहेत. अपडेट करा.';
+
+  @override
+  String get lanFull => 'खेळ भरला आहे';
+
+  @override
+  String get lanInProgress => 'खेळ आधीच सुरू आहे';
+
+  @override
+  String get lanConnectFailed => 'कनेक्ट होता आले नाही';
+
+  @override
+  String get lanHostGone => 'होस्टशी असलेले कनेक्शन संपले';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'कनेक्शन तुटले: $name';
+  }
+
+  @override
+  String get reconnecting => 'कनेक्शन तुटले, पुन्हा जोडत आहे';
+
+  @override
+  String get botsFillSeats => 'रिकाम्या जागा बॉट घेतील';
 }

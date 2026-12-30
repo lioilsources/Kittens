@@ -1,24 +1,27 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fuse_core/fuse_core.dart';
 
+import '../lan/lan_controller.dart';
+import '../lan/lan_session.dart';
 import '../session/client_session.dart';
+import '../session/game_session.dart';
 import '../session/host_session.dart';
 import '../session/puppet_session.dart';
 import '../session/scenario.dart';
 import '../session/seat.dart';
 
-/// The running local game, or null on the setup screen.
-final sessionProvider = NotifierProvider<SessionNotifier, PuppetSession?>(
+/// The running game, or null outside of one.
+final sessionProvider = NotifierProvider<SessionNotifier, GameSession?>(
   SessionNotifier.new,
 );
 
-class SessionNotifier extends Notifier<PuppetSession?> {
-  PuppetSession? _current;
+class SessionNotifier extends Notifier<GameSession?> {
+  GameSession? _current;
   NewGameConfig? _lastConfig;
   Scenario? _lastScenario;
 
   @override
-  PuppetSession? build() {
+  GameSession? build() {
     ref.onDispose(() => _current?.dispose());
     return null;
   }
@@ -74,9 +77,22 @@ class SessionNotifier extends Notifier<PuppetSession?> {
     );
   }
 
-  bool get canPlayAgain => _lastConfig != null || _lastScenario != null;
+  /// Puts a game between phones on the table, or clears it.
+  void enter(LanSession? session) {
+    _lastConfig = null;
+    _lastScenario = null;
+    _replace(session);
+  }
+
+  bool get canPlayAgain => _current is LanSession
+      ? ref.read(lanProvider.notifier).canPlayAgain
+      : _lastConfig != null || _lastScenario != null;
 
   void playAgain() {
+    if (_current is LanSession) {
+      ref.read(lanProvider.notifier).playAgain();
+      return;
+    }
     final config = _lastConfig;
     final scenario = _lastScenario;
     if (config != null) {
@@ -86,9 +102,15 @@ class SessionNotifier extends Notifier<PuppetSession?> {
     }
   }
 
-  void quit() => _replace(null);
+  void quit() {
+    if (_current is LanSession) {
+      ref.read(lanProvider.notifier).quitGame();
+    } else {
+      _replace(null);
+    }
+  }
 
-  void _replace(PuppetSession? next) {
+  void _replace(GameSession? next) {
     final old = _current;
     _current = next;
     state = next;
@@ -96,7 +118,7 @@ class SessionNotifier extends Notifier<PuppetSession?> {
   }
 }
 
-/// Host-side snapshot for the puppet bar and the debug panel.
+/// Host-side snapshot; null when another phone is the host.
 final hostProvider = NotifierProvider<HostNotifier, HostUpdate?>(
   HostNotifier.new,
 );
@@ -105,10 +127,11 @@ class HostNotifier extends Notifier<HostUpdate?> {
   @override
   HostUpdate? build() {
     final session = ref.watch(sessionProvider);
-    if (session == null) return null;
-    final sub = session.host.updates.listen((u) => state = u);
+    final host = session?.host;
+    if (host == null) return null;
+    final sub = host.updates.listen((u) => state = u);
     ref.onDispose(sub.cancel);
-    return session.host.latest;
+    return host.latest;
   }
 }
 

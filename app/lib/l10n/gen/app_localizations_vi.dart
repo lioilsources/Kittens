@@ -431,4 +431,66 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Khó';
+
+  @override
+  String get playWithFriends => 'Chơi với bạn bè';
+
+  @override
+  String get yourName => 'Tên của bạn';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Người chơi $number';
+  }
+
+  @override
+  String get hostGame => 'Tạo trò chơi';
+
+  @override
+  String get joinGame => 'Tham gia trò chơi';
+
+  @override
+  String get nearbyGames => 'Trò chơi gần đây';
+
+  @override
+  String get lanHint =>
+      'Tất cả điện thoại phải dùng chung Wi-Fi hoặc điểm phát sóng của một máy. Hãy cho phép truy cập mạng cục bộ khi được hỏi.';
+
+  @override
+  String get waitingForPlayers => 'Đang chờ thêm người chơi';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Người bắt đầu trò chơi: $name';
+  }
+
+  @override
+  String get leaveGame => 'Rời trò chơi';
+
+  @override
+  String get lanVersionMismatch =>
+      'Các điện thoại có phiên bản trò chơi khác nhau. Hãy cập nhật.';
+
+  @override
+  String get lanFull => 'Trò chơi đã đầy';
+
+  @override
+  String get lanInProgress => 'Trò chơi đang diễn ra';
+
+  @override
+  String get lanConnectFailed => 'Không thể kết nối';
+
+  @override
+  String get lanHostGone => 'Kết nối với chủ phòng đã kết thúc';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Mất kết nối: $name';
+  }
+
+  @override
+  String get reconnecting => 'Mất kết nối, đang kết nối lại';
+
+  @override
+  String get botsFillSeats => 'Bot sẽ vào các chỗ trống';
 }

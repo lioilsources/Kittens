@@ -435,4 +435,66 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Trudny';
+
+  @override
+  String get playWithFriends => 'Graj ze znajomymi';
+
+  @override
+  String get yourName => 'Twoje imię';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Gracz $number';
+  }
+
+  @override
+  String get hostGame => 'Utwórz grę';
+
+  @override
+  String get joinGame => 'Dołącz do gry';
+
+  @override
+  String get nearbyGames => 'Gry w pobliżu';
+
+  @override
+  String get lanHint =>
+      'Wszystkie telefony muszą być w tej samej sieci Wi-Fi lub na hotspocie jednego z nich. Zezwól na dostęp do sieci lokalnej, gdy telefon zapyta.';
+
+  @override
+  String get waitingForPlayers => 'Czekamy na kolejnych graczy';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Grę rozpoczyna: $name';
+  }
+
+  @override
+  String get leaveGame => 'Opuść grę';
+
+  @override
+  String get lanVersionMismatch =>
+      'Telefony mają różne wersje gry. Zaktualizujcie ją.';
+
+  @override
+  String get lanFull => 'Gra jest pełna';
+
+  @override
+  String get lanInProgress => 'Gra już trwa';
+
+  @override
+  String get lanConnectFailed => 'Nie udało się połączyć';
+
+  @override
+  String get lanHostGone => 'Połączenie z gospodarzem zostało zakończone';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Utracono połączenie: $name';
+  }
+
+  @override
+  String get reconnecting => 'Utracono połączenie, łączę ponownie';
+
+  @override
+  String get botsFillSeats => 'Wolne miejsca zajmują boty';
 }

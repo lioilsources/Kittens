@@ -430,4 +430,65 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get difficultyHard => '強い';
+
+  @override
+  String get playWithFriends => '友だちと遊ぶ';
+
+  @override
+  String get yourName => 'あなたの名前';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'プレイヤー $number';
+  }
+
+  @override
+  String get hostGame => 'ゲームを作成';
+
+  @override
+  String get joinGame => 'ゲームに参加';
+
+  @override
+  String get nearbyGames => '近くのゲーム';
+
+  @override
+  String get lanHint =>
+      '全員のスマホを同じWi-Fi、または1台のテザリングに接続してください。確認が出たらローカルネットワークへのアクセスを許可してください。';
+
+  @override
+  String get waitingForPlayers => 'ほかのプレイヤーを待っています';
+
+  @override
+  String waitingForHost(String name) {
+    return 'ゲームを開始する人：$name';
+  }
+
+  @override
+  String get leaveGame => 'ゲームを抜ける';
+
+  @override
+  String get lanVersionMismatch => 'ゲームのバージョンが異なります。アップデートしてください。';
+
+  @override
+  String get lanFull => 'ゲームは満員です';
+
+  @override
+  String get lanInProgress => 'ゲームはすでに始まっています';
+
+  @override
+  String get lanConnectFailed => '接続できませんでした';
+
+  @override
+  String get lanHostGone => 'ホストとの接続が終了しました';
+
+  @override
+  String waitingForReturn(String name) {
+    return '接続が切れました：$name';
+  }
+
+  @override
+  String get reconnecting => '接続が切れました。再接続しています';
+
+  @override
+  String get botsFillSeats => '空いている席にはボットが入ります';
 }

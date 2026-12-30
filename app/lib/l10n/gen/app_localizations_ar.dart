@@ -436,4 +436,66 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get difficultyHard => 'صعب';
+
+  @override
+  String get playWithFriends => 'العب مع الأصدقاء';
+
+  @override
+  String get yourName => 'اسمك';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'اللاعب $number';
+  }
+
+  @override
+  String get hostGame => 'إنشاء لعبة';
+
+  @override
+  String get joinGame => 'الانضمام إلى لعبة';
+
+  @override
+  String get nearbyGames => 'ألعاب قريبة';
+
+  @override
+  String get lanHint =>
+      'يجب أن تكون كل الهواتف على شبكة Wi-Fi نفسها أو على نقطة اتصال أحدها. اسمح بالوصول إلى الشبكة المحلية عند الطلب.';
+
+  @override
+  String get waitingForPlayers => 'في انتظار لاعبين آخرين';
+
+  @override
+  String waitingForHost(String name) {
+    return 'سيبدأ اللعبة: $name';
+  }
+
+  @override
+  String get leaveGame => 'مغادرة اللعبة';
+
+  @override
+  String get lanVersionMismatch =>
+      'إصدارات اللعبة مختلفة على الهواتف. يرجى تحديثها.';
+
+  @override
+  String get lanFull => 'اللعبة ممتلئة';
+
+  @override
+  String get lanInProgress => 'اللعبة جارية بالفعل';
+
+  @override
+  String get lanConnectFailed => 'تعذّر الاتصال';
+
+  @override
+  String get lanHostGone => 'انتهى الاتصال بمضيف اللعبة';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'انقطع الاتصال: $name';
+  }
+
+  @override
+  String get reconnecting => 'انقطع الاتصال، جارٍ إعادة الاتصال';
+
+  @override
+  String get botsFillSeats => 'تشغل الروبوتات الأماكن الشاغرة';
 }

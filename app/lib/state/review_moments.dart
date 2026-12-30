@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import 'package:fuse_core/fuse_core.dart';
 import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -67,4 +68,11 @@ void reviewAfterGame(HostUpdate? before, HostUpdate after) {
   Ol1nLiveOps.coreAction('game_finished');
   final winner = after.seats[after.state.winnerId];
   if (winner?.mode == SeatMode.human) reviewHappyMoment('game_won');
+}
+
+/// The same for a game between phones, where only this phone's player counts.
+void reviewAfterLanGame(PlayerView? before, PlayerView after) {
+  if (before == null || before.isOver || !after.isOver) return;
+  Ol1nLiveOps.coreAction('game_finished');
+  if (after.winnerId == after.myId) reviewHappyMoment('game_won');
 }

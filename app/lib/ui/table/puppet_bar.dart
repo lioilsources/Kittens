@@ -45,8 +45,8 @@ class PuppetBar extends ConsumerWidget {
           IconButton(
             tooltip: host.paused ? context.l10n.resume : context.l10n.pause,
             onPressed: () => host.paused
-                ? ref.read(sessionProvider)?.host.resume()
-                : ref.read(sessionProvider)?.host.pause(),
+                ? ref.read(sessionProvider)?.resume()
+                : ref.read(sessionProvider)?.pause(),
             icon: Icon(host.paused ? Icons.play_arrow : Icons.pause),
           ),
           IconButton(

@@ -433,4 +433,66 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Teško';
+
+  @override
+  String get playWithFriends => 'Igraj s prijateljima';
+
+  @override
+  String get yourName => 'Tvoje ime';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Igrač $number';
+  }
+
+  @override
+  String get hostGame => 'Stvori igru';
+
+  @override
+  String get joinGame => 'Pridruži se igri';
+
+  @override
+  String get nearbyGames => 'Igre u blizini';
+
+  @override
+  String get lanHint =>
+      'Svi telefoni moraju biti na istom Wi-Fiju ili na pristupnoj točki jednog od njih. Dopusti pristup lokalnoj mreži kad te telefon pita.';
+
+  @override
+  String get waitingForPlayers => 'Čekamo još igrača';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Igru pokreće: $name';
+  }
+
+  @override
+  String get leaveGame => 'Napusti igru';
+
+  @override
+  String get lanVersionMismatch =>
+      'Telefoni imaju različite verzije igre. Ažurirajte je.';
+
+  @override
+  String get lanFull => 'Igra je puna';
+
+  @override
+  String get lanInProgress => 'Igra je već u tijeku';
+
+  @override
+  String get lanConnectFailed => 'Povezivanje nije uspjelo';
+
+  @override
+  String get lanHostGone => 'Veza s domaćinom je završila';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Veza je prekinuta: $name';
+  }
+
+  @override
+  String get reconnecting => 'Veza je prekinuta, ponovno povezivanje';
+
+  @override
+  String get botsFillSeats => 'Slobodna mjesta popunjavaju botovi';
 }

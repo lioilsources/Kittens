@@ -431,4 +431,65 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get difficultyHard => 'ยาก';
+
+  @override
+  String get playWithFriends => 'เล่นกับเพื่อน';
+
+  @override
+  String get yourName => 'ชื่อของคุณ';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'ผู้เล่น $number';
+  }
+
+  @override
+  String get hostGame => 'สร้างเกม';
+
+  @override
+  String get joinGame => 'เข้าร่วมเกม';
+
+  @override
+  String get nearbyGames => 'เกมใกล้เคียง';
+
+  @override
+  String get lanHint =>
+      'โทรศัพท์ทุกเครื่องต้องอยู่ใน Wi-Fi เดียวกันหรือฮอตสปอตของเครื่องใดเครื่องหนึ่ง อนุญาตให้เข้าถึงเครือข่ายท้องถิ่นเมื่อระบบถาม';
+
+  @override
+  String get waitingForPlayers => 'กำลังรอผู้เล่นเพิ่ม';
+
+  @override
+  String waitingForHost(String name) {
+    return 'ผู้เริ่มเกม: $name';
+  }
+
+  @override
+  String get leaveGame => 'ออกจากเกม';
+
+  @override
+  String get lanVersionMismatch => 'โทรศัพท์มีเกมคนละเวอร์ชัน โปรดอัปเดต';
+
+  @override
+  String get lanFull => 'เกมเต็มแล้ว';
+
+  @override
+  String get lanInProgress => 'เกมเริ่มไปแล้ว';
+
+  @override
+  String get lanConnectFailed => 'เชื่อมต่อไม่สำเร็จ';
+
+  @override
+  String get lanHostGone => 'การเชื่อมต่อกับโฮสต์สิ้นสุดแล้ว';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'การเชื่อมต่อหลุด: $name';
+  }
+
+  @override
+  String get reconnecting => 'การเชื่อมต่อหลุด กำลังเชื่อมต่อใหม่';
+
+  @override
+  String get botsFillSeats => 'บอตจะเล่นแทนที่ว่าง';
 }

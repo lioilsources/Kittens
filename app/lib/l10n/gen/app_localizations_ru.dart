@@ -434,4 +434,66 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Высокая';
+
+  @override
+  String get playWithFriends => 'Играть с друзьями';
+
+  @override
+  String get yourName => 'Твоё имя';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Игрок $number';
+  }
+
+  @override
+  String get hostGame => 'Создать игру';
+
+  @override
+  String get joinGame => 'Присоединиться к игре';
+
+  @override
+  String get nearbyGames => 'Игры рядом';
+
+  @override
+  String get lanHint =>
+      'Все телефоны должны быть в одной сети Wi-Fi или подключены к точке доступа одного из них. Разреши доступ к локальной сети, когда телефон спросит.';
+
+  @override
+  String get waitingForPlayers => 'Ждём других игроков';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Игру запускает: $name';
+  }
+
+  @override
+  String get leaveGame => 'Выйти из игры';
+
+  @override
+  String get lanVersionMismatch =>
+      'На телефонах разные версии игры. Обновите её.';
+
+  @override
+  String get lanFull => 'В игре нет мест';
+
+  @override
+  String get lanInProgress => 'Игра уже идёт';
+
+  @override
+  String get lanConnectFailed => 'Не удалось подключиться';
+
+  @override
+  String get lanHostGone => 'Соединение с создателем игры завершено';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Связь потеряна: $name';
+  }
+
+  @override
+  String get reconnecting => 'Связь потеряна, подключаемся снова';
+
+  @override
+  String get botsFillSeats => 'Свободные места займут боты';
 }

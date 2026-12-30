@@ -433,4 +433,66 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Nehéz';
+
+  @override
+  String get playWithFriends => 'Játék barátokkal';
+
+  @override
+  String get yourName => 'A neved';
+
+  @override
+  String playerDefaultName(int number) {
+    return '$number. játékos';
+  }
+
+  @override
+  String get hostGame => 'Játék létrehozása';
+
+  @override
+  String get joinGame => 'Csatlakozás játékhoz';
+
+  @override
+  String get nearbyGames => 'Közeli játékok';
+
+  @override
+  String get lanHint =>
+      'Minden telefonnak ugyanazon a Wi-Fin vagy az egyik telefon hotspotján kell lennie. Engedélyezd a helyi hálózat elérését, amikor a telefon kéri.';
+
+  @override
+  String get waitingForPlayers => 'Várakozás további játékosokra';
+
+  @override
+  String waitingForHost(String name) {
+    return 'A játékot indítja: $name';
+  }
+
+  @override
+  String get leaveGame => 'Kilépés a játékból';
+
+  @override
+  String get lanVersionMismatch =>
+      'A telefonokon a játék eltérő verziója van. Frissítsétek.';
+
+  @override
+  String get lanFull => 'A játék megtelt';
+
+  @override
+  String get lanInProgress => 'A játék már elkezdődött';
+
+  @override
+  String get lanConnectFailed => 'Nem sikerült csatlakozni';
+
+  @override
+  String get lanHostGone => 'Megszakadt a kapcsolat a házigazdával';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Megszakadt a kapcsolat: $name';
+  }
+
+  @override
+  String get reconnecting => 'Megszakadt a kapcsolat, újracsatlakozás';
+
+  @override
+  String get botsFillSeats => 'A szabad helyekre botok ülnek';
 }

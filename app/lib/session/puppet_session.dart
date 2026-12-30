@@ -2,6 +2,7 @@ import 'package:fuse_core/fuse_core.dart';
 
 import '../transport/loopback_transport.dart';
 import 'client_session.dart';
+import 'game_session.dart';
 import 'host_session.dart';
 import 'seat.dart';
 
@@ -30,7 +31,7 @@ final class NewGameConfig {
 
 /// A local game on one device (plan §6.2): the host plus one loopback client
 /// per seat. You can act as any seat; bots play the rest.
-final class PuppetSession {
+final class PuppetSession implements GameSession {
   PuppetSession._({
     required this.network,
     required this.host,
@@ -82,13 +83,28 @@ final class PuppetSession {
   }
 
   final LoopbackNetwork network;
+  @override
   final HostSession host;
+  @override
   final Map<String, ClientSession> clients;
+  @override
   final String viewAs;
+  @override
   final bool autoFollow;
+  @override
   final String? title;
+  @override
   final String? description;
 
+  @override
+  void pause() {
+    if (!host.state.isOver) host.pause();
+  }
+
+  @override
+  void resume() => host.resume();
+
+  @override
   Future<void> dispose() async {
     // The host goes first: its timer is cancelled synchronously, so nothing
     // can fire while the streams below are closing.

@@ -76,6 +76,12 @@
 	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_matchmatching._tcp</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Doutnák looks for your friends’ phones on the local network so you can play together.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

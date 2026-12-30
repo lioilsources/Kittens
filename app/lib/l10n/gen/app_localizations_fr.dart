@@ -435,4 +435,66 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Difficile';
+
+  @override
+  String get playWithFriends => 'Jouer avec des amis';
+
+  @override
+  String get yourName => 'Ton nom';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Joueur $number';
+  }
+
+  @override
+  String get hostGame => 'Créer une partie';
+
+  @override
+  String get joinGame => 'Rejoindre une partie';
+
+  @override
+  String get nearbyGames => 'Parties à proximité';
+
+  @override
+  String get lanHint =>
+      'Tous les téléphones doivent être sur le même Wi-Fi ou sur le partage de connexion de l\'un d\'eux. Autorise l\'accès au réseau local quand on te le demande.';
+
+  @override
+  String get waitingForPlayers => 'En attente d\'autres joueurs';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Lance la partie : $name';
+  }
+
+  @override
+  String get leaveGame => 'Quitter la partie';
+
+  @override
+  String get lanVersionMismatch =>
+      'Les téléphones ont des versions différentes du jeu. Mettez-le à jour.';
+
+  @override
+  String get lanFull => 'La partie est complète';
+
+  @override
+  String get lanInProgress => 'La partie a déjà commencé';
+
+  @override
+  String get lanConnectFailed => 'Connexion impossible';
+
+  @override
+  String get lanHostGone => 'La connexion avec l\'hôte est terminée';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Connexion perdue : $name';
+  }
+
+  @override
+  String get reconnecting => 'Connexion perdue, reconnexion en cours';
+
+  @override
+  String get botsFillSeats => 'Les bots prennent les places libres';
 }

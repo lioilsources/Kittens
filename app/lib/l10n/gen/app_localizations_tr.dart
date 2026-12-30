@@ -432,4 +432,66 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Zor';
+
+  @override
+  String get playWithFriends => 'Arkadaşlarla oyna';
+
+  @override
+  String get yourName => 'Adın';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Oyuncu $number';
+  }
+
+  @override
+  String get hostGame => 'Oyun kur';
+
+  @override
+  String get joinGame => 'Oyuna katıl';
+
+  @override
+  String get nearbyGames => 'Yakındaki oyunlar';
+
+  @override
+  String get lanHint =>
+      'Tüm telefonlar aynı Wi-Fi\'da ya da birinin erişim noktasında olmalı. Sorulduğunda yerel ağ erişimine izin ver.';
+
+  @override
+  String get waitingForPlayers => 'Başka oyuncular bekleniyor';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Oyunu başlatacak: $name';
+  }
+
+  @override
+  String get leaveGame => 'Oyundan ayrıl';
+
+  @override
+  String get lanVersionMismatch =>
+      'Telefonlarda oyunun farklı sürümleri var. Güncelleyin.';
+
+  @override
+  String get lanFull => 'Oyun dolu';
+
+  @override
+  String get lanInProgress => 'Oyun zaten başladı';
+
+  @override
+  String get lanConnectFailed => 'Bağlanılamadı';
+
+  @override
+  String get lanHostGone => 'Kurucuyla bağlantı sona erdi';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Bağlantı koptu: $name';
+  }
+
+  @override
+  String get reconnecting => 'Bağlantı koptu, yeniden bağlanılıyor';
+
+  @override
+  String get botsFillSeats => 'Boş yerleri botlar doldurur';
 }

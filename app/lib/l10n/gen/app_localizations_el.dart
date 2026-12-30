@@ -435,4 +435,66 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Δύσκολη';
+
+  @override
+  String get playWithFriends => 'Παίξε με φίλους';
+
+  @override
+  String get yourName => 'Το όνομά σου';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Παίκτης $number';
+  }
+
+  @override
+  String get hostGame => 'Δημιουργία παιχνιδιού';
+
+  @override
+  String get joinGame => 'Συμμετοχή σε παιχνίδι';
+
+  @override
+  String get nearbyGames => 'Κοντινά παιχνίδια';
+
+  @override
+  String get lanHint =>
+      'Όλα τα τηλέφωνα πρέπει να είναι στο ίδιο Wi-Fi ή στο hotspot ενός από αυτά. Επίτρεψε την πρόσβαση στο τοπικό δίκτυο όταν ζητηθεί.';
+
+  @override
+  String get waitingForPlayers => 'Αναμονή για άλλους παίκτες';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Ξεκινά το παιχνίδι: $name';
+  }
+
+  @override
+  String get leaveGame => 'Έξοδος από το παιχνίδι';
+
+  @override
+  String get lanVersionMismatch =>
+      'Τα τηλέφωνα έχουν διαφορετικές εκδόσεις του παιχνιδιού. Ενημερώστε το.';
+
+  @override
+  String get lanFull => 'Το παιχνίδι είναι γεμάτο';
+
+  @override
+  String get lanInProgress => 'Το παιχνίδι έχει ήδη ξεκινήσει';
+
+  @override
+  String get lanConnectFailed => 'Η σύνδεση απέτυχε';
+
+  @override
+  String get lanHostGone => 'Η σύνδεση με τον οικοδεσπότη τερματίστηκε';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Χάθηκε η σύνδεση: $name';
+  }
+
+  @override
+  String get reconnecting => 'Χάθηκε η σύνδεση, γίνεται επανασύνδεση';
+
+  @override
+  String get botsFillSeats => 'Τα μποτ παίρνουν τις κενές θέσεις';
 }

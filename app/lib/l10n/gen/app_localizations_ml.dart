@@ -434,4 +434,66 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get difficultyHard => 'കഠിനം';
+
+  @override
+  String get playWithFriends => 'കൂട്ടുകാർക്കൊപ്പം കളിക്കൂ';
+
+  @override
+  String get yourName => 'നിങ്ങളുടെ പേര്';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'കളിക്കാരൻ $number';
+  }
+
+  @override
+  String get hostGame => 'കളി തുടങ്ങിവയ്ക്കൂ';
+
+  @override
+  String get joinGame => 'കളിയിൽ ചേരൂ';
+
+  @override
+  String get nearbyGames => 'അടുത്തുള്ള കളികൾ';
+
+  @override
+  String get lanHint =>
+      'എല്ലാ ഫോണുകളും ഒരേ Wi-Fi-യിലോ ഒരു ഫോണിന്റെ ഹോട്ട്‌സ്പോട്ടിലോ ആയിരിക്കണം. ചോദിക്കുമ്പോൾ ലോക്കൽ നെറ്റ്‌വർക്ക് അനുവദിക്കുക.';
+
+  @override
+  String get waitingForPlayers => 'കൂടുതൽ കളിക്കാരെ കാത്തിരിക്കുന്നു';
+
+  @override
+  String waitingForHost(String name) {
+    return 'കളി തുടങ്ങുന്നത്: $name';
+  }
+
+  @override
+  String get leaveGame => 'കളി വിടുക';
+
+  @override
+  String get lanVersionMismatch =>
+      'ഫോണുകളിൽ കളിയുടെ വ്യത്യസ്ത പതിപ്പുകളാണ്. അപ്ഡേറ്റ് ചെയ്യൂ.';
+
+  @override
+  String get lanFull => 'കളിയിൽ ഇടമില്ല';
+
+  @override
+  String get lanInProgress => 'കളി നേരത്തേ തുടങ്ങി';
+
+  @override
+  String get lanConnectFailed => 'കണക്റ്റ് ചെയ്യാനായില്ല';
+
+  @override
+  String get lanHostGone => 'ഹോസ്റ്റുമായുള്ള കണക്ഷൻ അവസാനിച്ചു';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'കണക്ഷൻ പോയി: $name';
+  }
+
+  @override
+  String get reconnecting => 'കണക്ഷൻ പോയി, വീണ്ടും കണക്റ്റ് ചെയ്യുന്നു';
+
+  @override
+  String get botsFillSeats => 'ഒഴിവുള്ള സ്ഥാനങ്ങളിൽ ബോട്ടുകൾ കളിക്കും';
 }
