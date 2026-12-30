@@ -237,6 +237,24 @@ final class ActionRecord {
     lossBefore: lossBefore,
   );
 
+  /// For other players: card ids follow the printed deck order, so the ids a
+  /// victim drew would give their cards away.
+  ActionRecord withoutDrawnCards() => drawnCardIds.isEmpty
+      ? this
+      : ActionRecord(
+          seq: seq,
+          playerId: playerId,
+          card: card,
+          playedAt: playedAt,
+          turnSeq: turnSeq,
+          noped: noped,
+          targetPlayerId: targetPlayerId,
+          bombBefore: bombBefore,
+          modeBefore: modeBefore,
+          blindBefore: blindBefore,
+          lossBefore: lossBefore,
+        );
+
   Map<String, Object?> toJson() => {
     'seq': seq,
     'playerId': playerId,

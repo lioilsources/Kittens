@@ -179,7 +179,8 @@ Jedna aplikace, `LoopbackTransport`, N hráčů v jednom procesu. Já ovládám 
 
 **Fáze 3 – hra mezi telefony** (návrh v §9)
 - [ ] 3a: MatchMatching jako knihovna (dnes je to appka bez veřejného API), LAN backend, tag verze
-- [ ] 3a: JSON pro `PlayerView` a `HostEnvelope`, verze protokolu
+- [x] 3a: JSON pro `PlayerView` a `HostEnvelope`, události filtrované podle hráče
+- [ ] 3a: verze protokolu v handshaku
 - [ ] 3a: `LobbyTransport` + lobby (založit, připojit, připraven, jméno, avatar, boti na volná místa)
 - [ ] 3a: clock sync, latency injector, reconnect s resyncem celého stavu
 - [ ] 3a: oprávnění k místní síti na obou platformách a obrazovka, co dělat po odmítnutí

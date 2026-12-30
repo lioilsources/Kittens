@@ -27,6 +27,125 @@ sealed class GameEvent {
 
   Map<String, Object?> toJson() => {'type': type, 'ts': ts, ..._fields()};
 
+  /// Inverse of [toJson]; clients on other phones receive events this way.
+  static GameEvent fromJson(Map<String, Object?> j) {
+    final ts = (j['ts'] as num).toInt();
+    String s(String k) => j[k] as String;
+    int i(String k) => (j[k] as num).toInt();
+    Card card() => Card.fromJson(j['card']);
+    return switch (j['type']) {
+      'gameStarted' => GameStarted(
+        ts,
+        playerIds: (j['players'] as List<Object?>).cast<String>().toList(),
+        target: Card.fromJson(j['target']),
+      ),
+      'turnStarted' => TurnStarted(
+        ts,
+        playerId: s('playerId'),
+        seq: i('seq'),
+        round: i('round'),
+        limitMs: i('limitMs'),
+        reason: TurnStartReason.values.byName(s('reason')),
+      ),
+      'turnLimitChanged' => TurnLimitChanged(
+        ts,
+        limitMs: i('limitMs'),
+        round: i('round'),
+      ),
+      'cardThrown' => CardThrown(
+        ts,
+        playerId: s('playerId'),
+        card: card(),
+        throwMs: i('throwMs'),
+        draw: i('draw'),
+        targetPlayerId: j['target'] as String?,
+      ),
+      'invalidThrow' => InvalidThrow(
+        ts,
+        playerId: s('playerId'),
+        card: card(),
+        throwMs: i('throwMs'),
+      ),
+      'turnTimedOut' => TurnTimedOut(
+        ts,
+        playerId: s('playerId'),
+        handSize: i('handSize'),
+      ),
+      'cardsDrawn' => CardsDrawn(
+        ts,
+        playerId: s('playerId'),
+        cards: [for (final c in j['cards'] as List<Object?>) Card.fromJson(c)],
+        reason: DrawReason.values.byName(s('reason')),
+      ),
+      'deckReshuffled' => DeckReshuffled(ts, size: i('size')),
+      'bombSurfaced' => BombSurfaced(
+        ts,
+        drawnBy: j['drawnBy'] as String?,
+        fuse: i('fuse'),
+      ),
+      'bombReinserted' => BombReinserted(ts, index: i('index')),
+      'fuseTicked' => FuseTicked(ts, fuse: i('fuse')),
+      'bombDefused' => BombDefused(ts, playerId: s('playerId')),
+      'bombRedirected' => BombRedirected(
+        ts,
+        playerId: s('playerId'),
+        targetPlayerId: s('target'),
+      ),
+      'bombExploded' => BombExploded(ts, playerId: s('playerId')),
+      'lifeLossPending' => LifeLossPending(
+        ts,
+        loss: PendingLifeLoss.fromJson(j),
+      ),
+      'shieldUsed' => ShieldUsed(
+        ts,
+        playerId: s('playerId'),
+        lossId: i('lossId'),
+        saved: i('saved'),
+        remaining: i('remaining'),
+      ),
+      'lifeLost' => LifeLost(
+        ts,
+        playerId: s('playerId'),
+        amount: i('amount'),
+        cause: LifeLossCause.values.byName(s('cause')),
+        livesLeft: i('livesLeft'),
+      ),
+      'playerBecameGhost' => PlayerBecameGhost(ts, playerId: s('playerId')),
+      'actionNoped' => ActionNoped(
+        ts,
+        byPlayerId: s('by'),
+        actionPlayerId: s('actionPlayerId'),
+        actionKind: CardKind.fromCode(s('action')),
+        ghost: j['ghost'] as bool,
+      ),
+      'nopeFizzled' => NopeFizzled(
+        ts,
+        playerId: s('playerId'),
+        ghost: j['ghost'] as bool,
+      ),
+      'turnStolen' => TurnStolen(
+        ts,
+        byPlayerId: s('by'),
+        fromPlayerId: s('from'),
+        hesitationMs: i('hesitationMs'),
+        fuse: (j['fuse'] as num?)?.toInt(),
+      ),
+      'matchModeChanged' => MatchModeChanged(
+        ts,
+        mode: MatchMode.values.byName(s('mode')),
+      ),
+      'blindChanged' => BlindChanged(ts, turnsLeft: i('turnsLeft')),
+      'gameOver' => GameOver(ts, winnerId: j['winnerId'] as String?),
+      'commandRejected' => CommandRejected(
+        ts,
+        command: Command.fromJson(j['command'] as Map<String, Object?>),
+        reason: s('reason'),
+      ),
+      'debugApplied' => DebugApplied(ts, description: s('description')),
+      final other => throw FormatException('Unknown event type: $other'),
+    };
+  }
+
   @override
   String toString() {
     final f = _fields().entries.map((e) => '${e.key}=${e.value}').join(' ');
