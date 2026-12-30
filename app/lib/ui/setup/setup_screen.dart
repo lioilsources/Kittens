@@ -91,6 +91,14 @@ class _SetupScreenState extends ConsumerState<SetupScreen> {
                   color: Palette.sulfur,
                 ),
               ),
+              const Text(
+                'Třaskavá zvířátka',
+                style: TextStyle(
+                  fontFamily: displayFont,
+                  fontSize: 24,
+                  color: Palette.text,
+                ),
+              ),
               const SizedBox(height: 8),
               const Text(
                 'Hoď správnou kartu dřív, než dohoří doutnák.',
