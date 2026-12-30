@@ -19,6 +19,18 @@ enum ReactionPreset {
   final ReactionModel model;
 }
 
+/// How strong the bots are, in the player's words.
+enum BotDifficulty {
+  easy(BotIq.sloppy, ReactionPreset.slow),
+  medium(BotIq.firstValid, ReactionPreset.random),
+  hard(BotIq.smart, ReactionPreset.fast);
+
+  const BotDifficulty(this.iq, this.reaction);
+
+  final BotIq iq;
+  final ReactionPreset reaction;
+}
+
 final class SeatConfig {
   const SeatConfig({
     required this.id,

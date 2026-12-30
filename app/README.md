@@ -23,6 +23,9 @@ flutter run --dart-define=FUSE_AUTOSTART=02_dve_ne   # rovnou scénář (název 
 
 ## Puppet mode a ladění
 
+Hráč nic z toho nevidí. V debug buildu je ladění zapnuté, jinde ho zapne
+`--dart-define=DEV_TOOLS=true` (hráčský pohled v debug buildu: `DEV_TOOLS=false`).
+
 - **Lišta nahoře:** klepnutím na hráče vidíš jeho ruku a házíš za něj. Tečka značí hráče na tahu.
 - **Ladění** (ikona vpravo nahoře):
   - čas: pauza, krok na další událost, rychlost 0,1–2×, umělá latence
