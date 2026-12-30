@@ -43,6 +43,12 @@ extension L10nLabels on AppLocalizations {
     SeatMode.paused => seatModePaused,
   };
 
+  String difficultyName(BotDifficulty difficulty) => switch (difficulty) {
+    BotDifficulty.easy => difficultyEasy,
+    BotDifficulty.medium => difficultyMedium,
+    BotDifficulty.hard => difficultyHard,
+  };
+
   String botIqName(BotIq iq) => switch (iq) {
     BotIq.smart => botIqSmart,
     BotIq.firstValid => botIqFirstValid,

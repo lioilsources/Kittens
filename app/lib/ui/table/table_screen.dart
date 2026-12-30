@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fuse_core/fuse_core.dart';
 
+import '../../dev_tools.dart';
 import '../../l10n/l10n.dart';
 import '../../session/client_session.dart';
 import '../../session/host_session.dart';
@@ -50,8 +51,23 @@ class _TableScreenState extends ConsumerState<TableScreen> {
 
   GlobalKey _seatKey(String id) => _seatKeys.putIfAbsent(id, GlobalKey.new);
 
+  late final _lifecycle = AppLifecycleListener(onHide: _pause);
+
+  @override
+  void initState() {
+    super.initState();
+    _lifecycle;
+  }
+
+  /// The clock must not burn lives while nobody can see the table.
+  void _pause() {
+    final host = ref.read(sessionProvider)?.host;
+    if (host != null && !host.state.isOver) host.pause();
+  }
+
   @override
   void dispose() {
+    _lifecycle.dispose();
     _toastTimer?.cancel();
     super.dispose();
   }
@@ -221,6 +237,15 @@ class _TableScreenState extends ConsumerState<TableScreen> {
         _onSnapshot(next);
       }
     });
+    ref.listen(sessionProvider, (previous, next) {
+      // A new game on the same screen starts from its own start overlay.
+      _toastTimer?.cancel();
+      setState(() {
+        _started = false;
+        _toast = null;
+        _caption = null;
+      });
+    });
     ref.listen(hostProvider, (previous, next) {
       if (next == null) return;
       _onHost(next);
@@ -228,34 +253,40 @@ class _TableScreenState extends ConsumerState<TableScreen> {
     });
 
     final skin = SkinScope.of(context);
-    return Scaffold(
-      endDrawer: const DebugPanel(),
-      body: DecoratedBox(
-        decoration: BoxDecoration(
-          gradient: const RadialGradient(
-            center: Alignment(0, -0.15),
-            radius: 1.15,
-            colors: [Palette.table, Palette.tableDeep],
+    final devTools = ref.watch(devToolsProvider);
+    return PopScope(
+      canPop: false,
+      // Android back pauses the game instead of closing the app.
+      onPopInvokedWithResult: (_, _) => _pause(),
+      child: Scaffold(
+        endDrawer: devTools ? const DebugPanel() : null,
+        body: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: const RadialGradient(
+              center: Alignment(0, -0.15),
+              radius: 1.15,
+              colors: [Palette.table, Palette.tableDeep],
+            ),
+            image: skin.hasArt
+                ? DecorationImage(
+                    image: AssetImage(skin.table),
+                    fit: BoxFit.cover,
+                    // Dim the art so cards, fuse and texts stay readable.
+                    colorFilter: ColorFilter.mode(
+                      Palette.tableDeep.withValues(alpha: 0.62),
+                      BlendMode.srcATop,
+                    ),
+                  )
+                : null,
           ),
-          image: skin.hasArt
-              ? DecorationImage(
-                  image: AssetImage(skin.table),
-                  fit: BoxFit.cover,
-                  // Dim the art so cards, fuse and texts stay readable.
-                  colorFilter: ColorFilter.mode(
-                    Palette.tableDeep.withValues(alpha: 0.62),
-                    BlendMode.srcATop,
+          child: SafeArea(
+            child: session == null || host == null || snapshot == null
+                ? const Center(child: CircularProgressIndicator())
+                : LayoutBuilder(
+                    builder: (context, constraints) =>
+                        _table(session, host, snapshot, constraints.biggest),
                   ),
-                )
-              : null,
-        ),
-        child: SafeArea(
-          child: session == null || host == null || snapshot == null
-              ? const Center(child: CircularProgressIndicator())
-              : LayoutBuilder(
-                  builder: (context, constraints) =>
-                      _table(session, host, snapshot, constraints.biggest),
-                ),
+          ),
         ),
       ),
     );
@@ -419,7 +450,18 @@ class _TableScreenState extends ConsumerState<TableScreen> {
             shakeToken: _shakeToken,
           ),
         ),
-        const Positioned(top: 0, left: 0, right: 0, child: PuppetBar()),
+        if (ref.watch(devToolsProvider))
+          const Positioned(top: 0, left: 0, right: 0, child: PuppetBar())
+        else if (running)
+          PositionedDirectional(
+            top: 4,
+            end: 4,
+            child: IconButton(
+              tooltip: context.l10n.pause,
+              onPressed: _pause,
+              icon: const Icon(Icons.pause),
+            ),
+          ),
         if (_toast != null)
           Positioned(
             top: 58,
@@ -438,6 +480,16 @@ class _TableScreenState extends ConsumerState<TableScreen> {
                 setState(() => _started = true);
                 session.host.resume();
               },
+            ),
+          ),
+        if (_started &&
+            host.paused &&
+            !view.isOver &&
+            !ref.watch(devToolsProvider))
+          Positioned.fill(
+            child: _PauseOverlay(
+              onResume: session.host.resume,
+              onQuit: ref.read(sessionProvider.notifier).quit,
             ),
           ),
         if (view.isOver)
@@ -650,6 +702,38 @@ class _StartOverlay extends StatelessWidget {
   );
 }
 
+class _PauseOverlay extends StatelessWidget {
+  const _PauseOverlay({required this.onResume, required this.onQuit});
+
+  final VoidCallback onResume;
+  final VoidCallback onQuit;
+
+  @override
+  Widget build(BuildContext context) => ColoredBox(
+    // Opaque enough that a pause is no free look at the target card.
+    color: Palette.tableDeep.withValues(alpha: 0.97),
+    child: Center(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Text(
+            'Doutnák',
+            style: TextStyle(
+              fontFamily: displayFont,
+              fontSize: 34,
+              color: Palette.sulfur,
+            ),
+          ),
+          const SizedBox(height: 28),
+          FilledButton(onPressed: onResume, child: Text(context.l10n.resume)),
+          const SizedBox(height: 8),
+          TextButton(onPressed: onQuit, child: Text(context.l10n.endGame)),
+        ],
+      ),
+    ),
+  );
+}
+
 class _GameOverOverlay extends ConsumerWidget {
   const _GameOverOverlay({
     required this.winner,
@@ -692,19 +776,20 @@ class _GameOverOverlay extends ConsumerWidget {
                   child: Text(context.l10n.playAgain),
                 ),
               const SizedBox(height: 8),
-              OutlinedButton(
-                onPressed: () async {
-                  await Clipboard.setData(
-                    ClipboardData(text: session.host.replay.encode()),
-                  );
-                  if (context.mounted) {
-                    ScaffoldMessenger.of(context).showSnackBar(
-                      SnackBar(content: Text(context.l10n.replayCopied)),
+              if (ref.watch(devToolsProvider))
+                OutlinedButton(
+                  onPressed: () async {
+                    await Clipboard.setData(
+                      ClipboardData(text: session.host.replay.encode()),
                     );
-                  }
-                },
-                child: Text(context.l10n.copyReplay),
-              ),
+                    if (context.mounted) {
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        SnackBar(content: Text(context.l10n.replayCopied)),
+                      );
+                    }
+                  },
+                  child: Text(context.l10n.copyReplay),
+                ),
               TextButton(
                 onPressed: notifier.quit,
                 child: Text(context.l10n.gameSettings),
