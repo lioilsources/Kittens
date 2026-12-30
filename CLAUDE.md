@@ -3,8 +3,8 @@
 <!-- Max 80 řádků. Co se nevejde, jde do docs/ a sem jeden odkaz. Veřejné repo: žádné LAN IP, domovské cesty, ID. -->
 
 ## Účel
-Doutnák: mobilní speed karetní hra s bombami a doutnákem: rychlost hodu, časový limit tahu, hra na životy.
-Později lokální multiplayer přes MultipeerConnectivity.
+Doutnák: Třaskavá zvířátka, mobilní speed karetní hra s bombami a doutnákem: rychlost hodu, časový limit tahu, hra na životy.
+Chystá se hra mezi telefony na stejné Wi-Fi, bez účtů a serverů (plán §9).
 
 ## Build a test
 ```

@@ -1,9 +1,12 @@
-# PLAN.md — Speed karetní hra **Kittens**
+# PLAN.md — **Doutnák: Třaskavá zvířátka**
+
+Repo a balíček (`com.ol1n.kittens`) zůstávají pod pracovním názvem Kittens.
 
 ## 1. Cíl
 Mobilní karetní hra s bombami a doutnákem, kde rozhoduje **rychlost hodu správné karty**.
-Rychlé tahy s časovým limitem, přežití na životy, lokální multiplayer přes MultipeerConnectivity
-(peer-to-peer WiFi/BT bez sdílené sítě), lobby.
+Rychlé tahy s časovým limitem, přežití na životy, lobby a **hra mezi telefony na stejné Wi-Fi,
+bez účtů a serverů**. iPhone a Android hrají spolu. Bez společné Wi-Fi stačí hotspot jednoho
+z telefonů, případně přímé spojení stejných platforem (viz §9).
 
 Prototyp v1 = ověřit *feel* (limit tahu, swipe, penalizace). Síť až po feelu.
 
@@ -59,8 +62,8 @@ Prototyp v1 = ověřit *feel* (limit tahu, swipe, penalizace). Síť až po feel
 - **Herní logika = čistý Dart package** `fuse_core` bez Flutter závislostí → testovatelná unit testy,
   spustitelná v CLI simulaci.
 - Stav: `Riverpod` (nebo co používáš); engine je jediný zdroj pravdy.
-- Síť (fáze 3): `MultipeerConnectivity` přes plugin nebo vlastní platform channel (Swift).
-  Android až později (Nearby Connections), architektura na to připravená přes `Transport` abstrakci.
+- Síť (fáze 3): lobby a transporty z repa `lioilsources/MatchMatching`, schované za `Transport`.
+  Hlavní cesta je LAN (iOS i Android), Multipeer a Nearby jsou doplněk. Podrobně §9.
 
 ---
 
@@ -80,7 +83,7 @@ fuse_core/            čistý Dart
 app/                  Flutter
   transport/          Transport interface
                         LoopbackTransport   (in-process, N hráčů v jednom procesu)
-                        MpcTransport        (fáze 3)
+                        LobbyTransport      (fáze 3, nad MatchMatching: LAN / Multipeer / Nearby)
   session/            HostSession (drží engine, rozhodčí) / ClientSession (posílá commandy, přijímá state)
   ui/
     lobby/            create / join / ready
@@ -141,8 +144,8 @@ Jedna aplikace, `LoopbackTransport`, N hráčů v jednom procesu. Já ovládám 
   "dva hráči mají Ne!", "duch v kole" – jedním tapem načtu a hraju.
 
 ### 6.3 Více instancí (síť, fáze 3)
-- iOS Simulator × N + fyzický iPhone; MPC běží mezi simulátory a Macem na stejné síti
-  (ověřit hned na začátku fáze 3 – pokud ne, zůstává `LoopbackTransport` + jen 2 fyzická zařízení).
+- LAN: víc simulátorů a fyzické telefony na stejné Wi-Fi. Povinná dvojice je iPhone + Android.
+- Multipeer a Nearby jen na fyzických zařízeních (scénáře v `MatchMatching/docs/TEST-MATRIX.md`).
 - Host ve `puppet` režimu může stále ovládat boty; klienti jsou ostatní zařízení.
 - **Latency injector** v `Transport`: umělé zpoždění/jitter 0–300 ms, abych viděl remízová okna
   bez skutečné špatné sítě.
@@ -174,16 +177,23 @@ Jedna aplikace, `LoopbackTransport`, N hráčů v jednom procesu. Já ovládám 
 - [ ] duch, Slepá, Otoč
 - [ ] balanc přes CLI sim
 
-**Fáze 3 – síť**
-- [ ] MpcTransport (Swift platform channel nebo plugin), advertise/browse
-- [ ] lobby: create/join/ready, jména, avatary
-- [ ] clock sync (ping-pong offset), latency injector
-- [ ] resync celého stavu při reconnectu
-- [ ] test na 2–3 fyzických zařízeních
+**Fáze 3 – hra mezi telefony** (návrh v §9)
+- [ ] 3a: MatchMatching jako knihovna (dnes je to appka bez veřejného API), LAN backend, tag verze
+- [ ] 3a: JSON pro `PlayerView` a `HostEnvelope`, verze protokolu
+- [ ] 3a: `LobbyTransport` + lobby (založit, připojit, připraven, jméno, avatar, boti na volná místa)
+- [ ] 3a: clock sync, latency injector, reconnect s resyncem celého stavu
+- [ ] 3a: oprávnění k místní síti na obou platformách a obrazovka, co dělat po odmítnutí
+- [ ] 3a: test iPhone + Android na Wi-Fi i na hotspotu
+- [ ] 3b: bez Wi-Fi: Multipeer (iPhone–iPhone) a Nearby (Android–Android), nativní kód jako plugin
 
 **Fáze 4 – polish**
-- [ ] zvuky, vizuál karet, onboarding první partie
-- [ ] Android transport (Nearby Connections)
+- [ ] onboarding první partie (tutoriál s pomalými hodinami a scénáři)
+- [ ] zvuky a hudba s vypínačem (dnes je jen haptika)
+- [x] vizuál karet: skiny Jednorožci a Dinosauři (`01-RESKIN.md`)
+- [ ] nastavení hráče: jméno, avatar, skin, zvuk, haptika
+- [ ] přístupnost: pomalejší režim, omezení pohybu, popisky pro čtečku
+
+**Fáze 5 – vydání do obchodů** (viz §10)
 
 ---
 
@@ -193,3 +203,64 @@ Jedna aplikace, `LoopbackTransport`, N hráčů v jednom procesu. Já ovládám 
 - Kradež: 2,0 s práh vs. 3,0 s limit – je okno 1 s dost?
 - Zkracování limitu po kolech – lineárně, nebo skokově po každé eliminaci?
 - Migrace hosta při odpojení – v1 ne, ale nechat dveře otevřené (stav je serializovatelný).
+
+---
+
+## 9. Hra mezi telefony
+
+Bez účtů, bez serveru, bez internetu. Jeden telefon je host (drží engine), ostatní se připojí.
+
+| Cesta | Kdo s kým | Co potřebuje | Fáze |
+|---|---|---|---|
+| **LAN** (mDNS + TCP) | iPhone i Android dohromady | stejná Wi-Fi nebo hotspot jednoho telefonu | 3a, výchozí |
+| Multipeer | jen iPhone / iPad | nic, funguje i bez Wi-Fi | 3b |
+| Nearby Connections | jen Android | nic, funguje i bez Wi-Fi | 3b |
+
+- **Hráč cestu nevybírá.** Vidí jeden seznam her v okolí, appka hledá všemi dostupnými cestami.
+  Když jsou v místnosti obě platformy bez Wi-Fi, poradí zapnout hotspot.
+- **Celá partie jede jednou cestou.** Host nemíchá LAN a Multipeer hráče v jednom lobby.
+- **Základ je MatchMatching:** nalezení, handshake, seznam hráčů, reconnect i RTT už umí a má testy.
+  Protokol se nepíše znovu, herní zprávy se vezou v něm.
+- **Hledání na iOS jen přes mDNS.** UDP broadcast a multicast chtějí zvláštní oprávnění od Applu.
+- **Záloha, když síť hledání blokuje** (hotely, školy): QR kód s adresou hosta. Pokud síť izoluje
+  zařízení mezi sebou, nepomůže ani QR a zbývá hotspot.
+- **Oprávnění:** iOS `NSLocalNetworkUsageDescription` a `NSBonjourServices`, Android `MulticastLock`
+  a podle cílového SDK oprávnění k místní síti (ověřit při implementaci). Žádat až po klepnutí
+  na „Hrát s přáteli“, ne při startu.
+
+**Férovost a výpadky** (ve hře na desetiny sekundy rozhoduje)
+- Rychlost hodu se počítá z času na telefonu hráče po clock syncu. Host ho přijme jen v mezích
+  naměřené latence, jinak platí čas příchodu.
+- Remízové okno 80 ms (§4) zatím v enginu není, patří do fáze 2.
+- Hráč vypadne: hra se zastaví na 10 s, pak ho převezme bot. Po návratu dostane celý stav a místo zpět.
+- Host odejde nebo zamkne telefon: hra se pozastaví, po 30 s skončí s hláškou. Bez migrace hosta.
+- Různé verze appky: verze protokolu v handshaku, při neshodě srozumitelná výzva k aktualizaci.
+- Klient dostává jen `PlayerView`, cizí karty se po síti neposílají.
+
+## 10. Co v plánu chybělo (kontrola 30. 12. 2026)
+
+Pořadí (rozhodnuto 30. 12. 2026): jazyky a úklid ladění, pak síť (fáze 3a).
+
+**Před vydáním do obchodů nutné**
+- [ ] Ladění pryč z vydané verze: DebugPanel, puppet lišta, scénáře a replay jsou dnes vidět všem
+- [ ] `docs/index.html`, `privacy.html`, `support.html` na GitHub Pages (dnes 404), včetně místní sítě
+- [ ] Lokalizace: PR #1 (45 jazyků) je otevřený a v konfliktu s `main`. Texty jsou natvrdo česky.
+      Sloučit dřív než lobby, ať se nepřekládá dvakrát
+- [ ] Ol1n Pass, telemetrie a hodnocení podle společných pravidel (hodnocení už v appce je)
+- [ ] Nákupy (rozhodnuto 30. 12. 2026): Jednorožci a Klasika zdarma, každý další balíček
+      (první jsou Dinosauři) $0,99, celá hra $4,99 se slevou $1 za každý koupený balíček.
+      Ol1n Pass odemyká vše. ID `com.ol1n.kittens.pack.<packId>`
+- [ ] Dostupnost všude kromě pevninské Číny, cílová skupina 13+, nikdy Kids ani Families
+- [ ] Texty a screenshoty do obchodů s novým názvem a skiny; stránka na olin.now je ještě „Kittens“ s koťaty
+
+**Do hry**
+- [ ] Balanc přes CLI sim a rozhodnutí z §8
+- [ ] Obtížnost botů pro hráče (lehký / střední / těžký) místo posuvníků IQ a reakce
+- [ ] Statistiky po partii: nejrychlejší hod, přežité bomby
+
+## 11. Název
+
+- Obchody: **Doutnák: Třaskavá zvířátka** (26 znaků, limit je 30). Pod ikonou jen **Doutnák**.
+- „Doutnák“ se nepřekládá, část za dvojtečkou ano.
+- Překlady nesmí vyjít jako „Exploding Kittens“ ani „Výbušná koťátka“, ani v jiném jazyce:
+  žádné kotě a žádné slovo „vybuchující“. Totéž platí pro klíčová slova, popisy a screenshoty.
