@@ -3,16 +3,21 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fuse_core/fuse_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../l10n/l10n.dart';
+
 /// Visual skin of the cards, avatars and table. Rules never change with it.
 enum Skin {
-  unicorns('Jednorožci'),
-  dinos('Dinosauři'),
+  unicorns,
+  dinos,
 
   /// The original icon look, kept as a legacy choice.
-  classic('Klasika');
+  classic;
 
-  const Skin(this.label);
-  final String label;
+  String label(AppLocalizations l10n) => switch (this) {
+    unicorns => l10n.skinUnicorns,
+    dinos => l10n.skinDinos,
+    classic => l10n.skinClassic,
+  };
 
   static const fallback = Skin.unicorns;
 
