@@ -152,7 +152,7 @@ class _ArtFace extends StatelessWidget {
             child: FittedBox(
               fit: BoxFit.scaleDown,
               child: Text(
-                kind.nameCs,
+                context.l10n.kindName(kind),
                 style: TextStyle(
                   fontFamily: displayFont,
                   fontSize: width * 0.17,
