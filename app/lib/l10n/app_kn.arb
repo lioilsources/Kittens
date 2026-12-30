@@ -10,7 +10,7 @@
   "gameSpeed": "ಆಟದ ವೇಗ",
   "play": "ಆಡಿ",
   "loadReplayFromClipboard": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಿಂದ ರಿಪ್ಲೇ ಲೋಡ್ ಮಾಡಿ",
-  "noReplayInClipboard": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ Kittens ರಿಪ್ಲೇ ಇಲ್ಲ",
+  "noReplayInClipboard": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ Doutnák ರಿಪ್ಲೇ ಇಲ್ಲ",
   "replayCopied": "ರಿಪ್ಲೇ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿದೆ",
   "replayTitle": "ರಿಪ್ಲೇ",
   "seatYou": "ನೀವು",
@@ -107,5 +107,15 @@
   "sectionEvents": "ಘಟನೆಗಳು",
   "endGame": "ಆಟ ಮುಗಿಸಿ",
   "removeLife": "ಜೀವ ಕಡಿಮೆ ಮಾಡಿ",
-  "addLife": "ಜೀವ ಸೇರಿಸಿ"
+  "addLife": "ಜೀವ ಸೇರಿಸಿ",
+  "subtitle": "ಕಿಡಿಯ ಪ್ರಾಣಿಗಳು",
+  "sectionLook": "ನೋಟ",
+  "skinUnicorns": "ಯುನಿಕಾರ್ನ್‌ಗಳು",
+  "skinDinos": "ಡೈನೋಸಾರ್‌ಗಳು",
+  "skinClassic": "ಕ್ಲಾಸಿಕ್",
+  "rateApp": "ಆ್ಯಪ್ ರೇಟ್ ಮಾಡಿ",
+  "botDifficulty": "ಬಾಟ್ ಕಠಿಣತೆ",
+  "difficultyEasy": "ಸುಲಭ",
+  "difficultyMedium": "ಮಧ್ಯಮ",
+  "difficultyHard": "ಕಠಿಣ"
 }

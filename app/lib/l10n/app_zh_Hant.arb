@@ -10,7 +10,7 @@
   "gameSpeed": "遊戲速度",
   "play": "開始",
   "loadReplayFromClipboard": "從剪貼簿載入重播",
-  "noReplayInClipboard": "剪貼簿中沒有 Kittens 重播",
+  "noReplayInClipboard": "剪貼簿中沒有 Doutnák 重播",
   "replayCopied": "重播已拷貝到剪貼簿",
   "replayTitle": "重播",
   "seatYou": "你",
@@ -107,5 +107,15 @@
   "sectionEvents": "事件",
   "endGame": "結束遊戲",
   "removeLife": "扣一條命",
-  "addLife": "加一條命"
+  "addLife": "加一條命",
+  "subtitle": "噼啪小動物",
+  "sectionLook": "外觀",
+  "skinUnicorns": "獨角獸",
+  "skinDinos": "恐龍",
+  "skinClassic": "經典",
+  "rateApp": "為應用程式評分",
+  "botDifficulty": "機器人難度",
+  "difficultyEasy": "簡單",
+  "difficultyMedium": "中等",
+  "difficultyHard": "困難"
 }

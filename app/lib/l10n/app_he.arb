@@ -10,7 +10,7 @@
   "gameSpeed": "מהירות המשחק",
   "play": "שחק",
   "loadReplayFromClipboard": "טען הקלטה מהלוח",
-  "noReplayInClipboard": "אין הקלטת Kittens בלוח",
+  "noReplayInClipboard": "אין הקלטת Doutnák בלוח",
   "replayCopied": "ההקלטה בלוח",
   "replayTitle": "הקלטה",
   "seatYou": "אתה",
@@ -107,5 +107,15 @@
   "sectionEvents": "אירועים",
   "endGame": "סיים משחק",
   "removeLife": "הורד חיים",
-  "addLife": "הוסף חיים"
+  "addLife": "הוסף חיים",
+  "subtitle": "חיות מתפצפצות",
+  "sectionLook": "מראה",
+  "skinUnicorns": "חדי קרן",
+  "skinDinos": "דינוזאורים",
+  "skinClassic": "קלאסי",
+  "rateApp": "דרגו את האפליקציה",
+  "botDifficulty": "רמת הבוטים",
+  "difficultyEasy": "קל",
+  "difficultyMedium": "בינוני",
+  "difficultyHard": "קשה"
 }

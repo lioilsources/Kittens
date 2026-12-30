@@ -40,7 +40,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get loadReplayFromClipboard => 'Lataa uusinta leikepöydältä';
 
   @override
-  String get noReplayInClipboard => 'Leikepöydällä ei ole Kittens-uusintaa';
+  String get noReplayInClipboard => 'Leikepöydällä ei ole Doutnák-uusintaa';
 
   @override
   String get replayCopied => 'Uusinta kopioitu leikepöydälle';
@@ -403,4 +403,34 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get addLife => 'Lisää elämä';
+
+  @override
+  String get subtitle => 'Rätisevät otukset';
+
+  @override
+  String get sectionLook => 'Ulkoasu';
+
+  @override
+  String get skinUnicorns => 'Yksisarviset';
+
+  @override
+  String get skinDinos => 'Dinosaurukset';
+
+  @override
+  String get skinClassic => 'Klassinen';
+
+  @override
+  String get rateApp => 'Arvioi sovellus';
+
+  @override
+  String get botDifficulty => 'Bottien taso';
+
+  @override
+  String get difficultyEasy => 'Helppo';
+
+  @override
+  String get difficultyMedium => 'Keskitaso';
+
+  @override
+  String get difficultyHard => 'Vaikea';
 }

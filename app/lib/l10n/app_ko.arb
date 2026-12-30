@@ -10,7 +10,7 @@
   "gameSpeed": "게임 속도",
   "play": "플레이",
   "loadReplayFromClipboard": "클립보드에서 리플레이 불러오기",
-  "noReplayInClipboard": "클립보드에 Kittens 리플레이가 없습니다",
+  "noReplayInClipboard": "클립보드에 Doutnák 리플레이가 없습니다",
   "replayCopied": "리플레이가 클립보드에 있습니다",
   "replayTitle": "리플레이",
   "seatYou": "나",
@@ -107,5 +107,15 @@
   "sectionEvents": "이벤트",
   "endGame": "게임 종료",
   "removeLife": "목숨 빼기",
-  "addLife": "목숨 더하기"
+  "addLife": "목숨 더하기",
+  "subtitle": "타닥타닥 동물들",
+  "sectionLook": "테마",
+  "skinUnicorns": "유니콘",
+  "skinDinos": "공룡",
+  "skinClassic": "클래식",
+  "rateApp": "앱 평가하기",
+  "botDifficulty": "봇 난이도",
+  "difficultyEasy": "쉬움",
+  "difficultyMedium": "보통",
+  "difficultyHard": "어려움"
 }

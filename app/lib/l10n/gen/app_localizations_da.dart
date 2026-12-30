@@ -40,7 +40,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get noReplayInClipboard =>
-      'Der er ingen Kittens-replay i udklipsholderen';
+      'Der er ingen Doutnák-replay i udklipsholderen';
 
   @override
   String get replayCopied => 'Replay kopieret til udklipsholderen';
@@ -403,4 +403,34 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get addLife => 'Tilføj et liv';
+
+  @override
+  String get subtitle => 'Knitrende smådyr';
+
+  @override
+  String get sectionLook => 'Udseende';
+
+  @override
+  String get skinUnicorns => 'Enhjørninger';
+
+  @override
+  String get skinDinos => 'Dinosaurer';
+
+  @override
+  String get skinClassic => 'Klassisk';
+
+  @override
+  String get rateApp => 'Bedøm appen';
+
+  @override
+  String get botDifficulty => 'Botternes niveau';
+
+  @override
+  String get difficultyEasy => 'Let';
+
+  @override
+  String get difficultyMedium => 'Mellem';
+
+  @override
+  String get difficultyHard => 'Svær';
 }

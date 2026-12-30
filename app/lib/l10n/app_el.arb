@@ -10,7 +10,7 @@
   "gameSpeed": "Ταχύτητα παιχνιδιού",
   "play": "Παίξε",
   "loadReplayFromClipboard": "Φόρτωση επανάληψης από το πρόχειρο",
-  "noReplayInClipboard": "Δεν υπάρχει επανάληψη Kittens στο πρόχειρο",
+  "noReplayInClipboard": "Δεν υπάρχει επανάληψη Doutnák στο πρόχειρο",
   "replayCopied": "Η επανάληψη είναι στο πρόχειρο",
   "replayTitle": "Επανάληψη",
   "seatYou": "Εσύ",
@@ -107,5 +107,15 @@
   "sectionEvents": "Συμβάντα",
   "endGame": "Τέλος παιχνιδιού",
   "removeLife": "Αφαίρεση ζωής",
-  "addLife": "Προσθήκη ζωής"
+  "addLife": "Προσθήκη ζωής",
+  "subtitle": "Σπινθηροβόλα ζωάκια",
+  "sectionLook": "Εμφάνιση",
+  "skinUnicorns": "Μονόκεροι",
+  "skinDinos": "Δεινόσαυροι",
+  "skinClassic": "Κλασικό",
+  "rateApp": "Βαθμολόγησε την εφαρμογή",
+  "botDifficulty": "Δυσκολία των μποτ",
+  "difficultyEasy": "Εύκολη",
+  "difficultyMedium": "Μέτρια",
+  "difficultyHard": "Δύσκολη"
 }

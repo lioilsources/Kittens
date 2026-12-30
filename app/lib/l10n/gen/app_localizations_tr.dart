@@ -39,7 +39,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get loadReplayFromClipboard => 'Tekrarı panodan yükle';
 
   @override
-  String get noReplayInClipboard => 'Panoda Kittens tekrarı yok';
+  String get noReplayInClipboard => 'Panoda Doutnák tekrarı yok';
 
   @override
   String get replayCopied => 'Tekrar panoda';
@@ -402,4 +402,34 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get addLife => 'Can ekle';
+
+  @override
+  String get subtitle => 'Kıvılcımlı Hayvanlar';
+
+  @override
+  String get sectionLook => 'Görünüm';
+
+  @override
+  String get skinUnicorns => 'Tek boynuzlular';
+
+  @override
+  String get skinDinos => 'Dinozorlar';
+
+  @override
+  String get skinClassic => 'Klasik';
+
+  @override
+  String get rateApp => 'Uygulamayı değerlendir';
+
+  @override
+  String get botDifficulty => 'Bot zorluğu';
+
+  @override
+  String get difficultyEasy => 'Kolay';
+
+  @override
+  String get difficultyMedium => 'Orta';
+
+  @override
+  String get difficultyHard => 'Zor';
 }

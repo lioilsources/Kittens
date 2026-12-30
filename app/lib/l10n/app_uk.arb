@@ -10,7 +10,7 @@
   "gameSpeed": "Швидкість гри",
   "play": "Грати",
   "loadReplayFromClipboard": "Завантажити повтор з буфера",
-  "noReplayInClipboard": "У буфері немає повтору Kittens",
+  "noReplayInClipboard": "У буфері немає повтору Doutnák",
   "replayCopied": "Повтор скопійовано в буфер",
   "replayTitle": "Повтор",
   "seatYou": "Ти",
@@ -107,5 +107,15 @@
   "sectionEvents": "Події",
   "endGame": "Завершити гру",
   "removeLife": "Забрати життя",
-  "addLife": "Додати життя"
+  "addLife": "Додати життя",
+  "subtitle": "Іскристі звірята",
+  "sectionLook": "Вигляд",
+  "skinUnicorns": "Єдинороги",
+  "skinDinos": "Динозаври",
+  "skinClassic": "Класика",
+  "rateApp": "Оцінити застосунок",
+  "botDifficulty": "Складність ботів",
+  "difficultyEasy": "Легка",
+  "difficultyMedium": "Середня",
+  "difficultyHard": "Висока"
 }

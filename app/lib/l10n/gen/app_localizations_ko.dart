@@ -39,7 +39,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get loadReplayFromClipboard => '클립보드에서 리플레이 불러오기';
 
   @override
-  String get noReplayInClipboard => '클립보드에 Kittens 리플레이가 없습니다';
+  String get noReplayInClipboard => '클립보드에 Doutnák 리플레이가 없습니다';
 
   @override
   String get replayCopied => '리플레이가 클립보드에 있습니다';
@@ -400,4 +400,34 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get addLife => '목숨 더하기';
+
+  @override
+  String get subtitle => '타닥타닥 동물들';
+
+  @override
+  String get sectionLook => '테마';
+
+  @override
+  String get skinUnicorns => '유니콘';
+
+  @override
+  String get skinDinos => '공룡';
+
+  @override
+  String get skinClassic => '클래식';
+
+  @override
+  String get rateApp => '앱 평가하기';
+
+  @override
+  String get botDifficulty => '봇 난이도';
+
+  @override
+  String get difficultyEasy => '쉬움';
+
+  @override
+  String get difficultyMedium => '보통';
+
+  @override
+  String get difficultyHard => '어려움';
 }

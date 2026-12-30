@@ -42,7 +42,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get noReplayInClipboard =>
-      'No hi ha cap repetició de Kittens al porta-retalls';
+      'No hi ha cap repetició de Doutnák al porta-retalls';
 
   @override
   String get replayCopied => 'Repetició copiada al porta-retalls';
@@ -405,4 +405,34 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get addLife => 'Afegeix una vida';
+
+  @override
+  String get subtitle => 'Bestioles espurnejants';
+
+  @override
+  String get sectionLook => 'Aspecte';
+
+  @override
+  String get skinUnicorns => 'Unicorns';
+
+  @override
+  String get skinDinos => 'Dinosaures';
+
+  @override
+  String get skinClassic => 'Clàssic';
+
+  @override
+  String get rateApp => 'Valora l’app';
+
+  @override
+  String get botDifficulty => 'Dificultat dels bots';
+
+  @override
+  String get difficultyEasy => 'Fàcil';
+
+  @override
+  String get difficultyMedium => 'Mitjana';
+
+  @override
+  String get difficultyHard => 'Difícil';
 }

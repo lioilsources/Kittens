@@ -41,7 +41,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get noReplayInClipboard =>
-      'Tiada ulang tayang Kittens dalam papan keratan';
+      'Tiada ulang tayang Doutnák dalam papan keratan';
 
   @override
   String get replayCopied => 'Ulang tayang ada dalam papan keratan';
@@ -403,4 +403,34 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get addLife => 'Tambah nyawa';
+
+  @override
+  String get subtitle => 'Haiwan Berpercik';
+
+  @override
+  String get sectionLook => 'Rupa';
+
+  @override
+  String get skinUnicorns => 'Unikorn';
+
+  @override
+  String get skinDinos => 'Dinosaur';
+
+  @override
+  String get skinClassic => 'Klasik';
+
+  @override
+  String get rateApp => 'Nilai aplikasi';
+
+  @override
+  String get botDifficulty => 'Tahap bot';
+
+  @override
+  String get difficultyEasy => 'Mudah';
+
+  @override
+  String get difficultyMedium => 'Sederhana';
+
+  @override
+  String get difficultyHard => 'Sukar';
 }

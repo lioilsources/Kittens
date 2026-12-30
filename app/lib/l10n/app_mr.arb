@@ -10,7 +10,7 @@
   "gameSpeed": "खेळाची गती",
   "play": "खेळा",
   "loadReplayFromClipboard": "क्लिपबोर्डवरून रिप्ले लोड करा",
-  "noReplayInClipboard": "क्लिपबोर्डमध्ये Kittens रिप्ले नाही",
+  "noReplayInClipboard": "क्लिपबोर्डमध्ये Doutnák रिप्ले नाही",
   "replayCopied": "रिप्ले क्लिपबोर्डमध्ये आहे",
   "replayTitle": "रिप्ले",
   "seatYou": "तुम्ही",
@@ -107,5 +107,15 @@
   "sectionEvents": "घटना",
   "endGame": "खेळ संपवा",
   "removeLife": "जीव कमी करा",
-  "addLife": "जीव वाढवा"
+  "addLife": "जीव वाढवा",
+  "subtitle": "ठिणगीदार प्राणी",
+  "sectionLook": "रूप",
+  "skinUnicorns": "युनिकॉर्न",
+  "skinDinos": "डायनासोर",
+  "skinClassic": "क्लासिक",
+  "rateApp": "अ‍ॅपला रेट करा",
+  "botDifficulty": "बॉटची काठिण्यपातळी",
+  "difficultyEasy": "सोपी",
+  "difficultyMedium": "मध्यम",
+  "difficultyHard": "कठीण"
 }

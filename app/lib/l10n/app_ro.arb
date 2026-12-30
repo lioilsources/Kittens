@@ -10,7 +10,7 @@
   "gameSpeed": "Viteza jocului",
   "play": "Joacă",
   "loadReplayFromClipboard": "Încarcă reluarea din clipboard",
-  "noReplayInClipboard": "Nu există nicio reluare Kittens în clipboard",
+  "noReplayInClipboard": "Nu există nicio reluare Doutnák în clipboard",
   "replayCopied": "Reluarea e în clipboard",
   "replayTitle": "Reluare",
   "seatYou": "Tu",
@@ -107,5 +107,15 @@
   "sectionEvents": "Evenimente",
   "endGame": "Încheie jocul",
   "removeLife": "Ia o viață",
-  "addLife": "Adaugă o viață"
+  "addLife": "Adaugă o viață",
+  "subtitle": "Animăluțe scânteietoare",
+  "sectionLook": "Aspect",
+  "skinUnicorns": "Unicorni",
+  "skinDinos": "Dinozauri",
+  "skinClassic": "Clasic",
+  "rateApp": "Evaluează aplicația",
+  "botDifficulty": "Dificultatea boților",
+  "difficultyEasy": "Ușor",
+  "difficultyMedium": "Mediu",
+  "difficultyHard": "Greu"
 }

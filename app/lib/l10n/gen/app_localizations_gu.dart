@@ -39,7 +39,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get loadReplayFromClipboard => 'ક્લિપબોર્ડમાંથી રિપ્લે લોડ કરો';
 
   @override
-  String get noReplayInClipboard => 'ક્લિપબોર્ડમાં Kittens રિપ્લે નથી';
+  String get noReplayInClipboard => 'ક્લિપબોર્ડમાં Doutnák રિપ્લે નથી';
 
   @override
   String get replayCopied => 'રિપ્લે ક્લિપબોર્ડમાં છે';
@@ -401,4 +401,34 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get addLife => 'જીવ ઉમેરો';
+
+  @override
+  String get subtitle => 'તડતડતાં પ્રાણીઓ';
+
+  @override
+  String get sectionLook => 'દેખાવ';
+
+  @override
+  String get skinUnicorns => 'યુનિકોર્ન';
+
+  @override
+  String get skinDinos => 'ડાયનાસોર';
+
+  @override
+  String get skinClassic => 'ક્લાસિક';
+
+  @override
+  String get rateApp => 'ઍપને રેટ કરો';
+
+  @override
+  String get botDifficulty => 'બૉટની મુશ્કેલી';
+
+  @override
+  String get difficultyEasy => 'સરળ';
+
+  @override
+  String get difficultyMedium => 'મધ્યમ';
+
+  @override
+  String get difficultyHard => 'મુશ્કેલ';
 }

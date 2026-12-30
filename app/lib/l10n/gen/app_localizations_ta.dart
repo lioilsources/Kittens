@@ -39,7 +39,7 @@ class AppLocalizationsTa extends AppLocalizations {
   String get loadReplayFromClipboard => 'கிளிப்போர்டிலிருந்து ரீப்ளேயை ஏற்று';
 
   @override
-  String get noReplayInClipboard => 'கிளிப்போர்டில் Kittens ரீப்ளே இல்லை';
+  String get noReplayInClipboard => 'கிளிப்போர்டில் Doutnák ரீப்ளே இல்லை';
 
   @override
   String get replayCopied => 'ரீப்ளே கிளிப்போர்டில் உள்ளது';
@@ -404,4 +404,34 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get addLife => 'உயிரைக் கூட்டு';
+
+  @override
+  String get subtitle => 'தீப்பொறி விலங்குகள்';
+
+  @override
+  String get sectionLook => 'தோற்றம்';
+
+  @override
+  String get skinUnicorns => 'யூனிகார்ன்கள்';
+
+  @override
+  String get skinDinos => 'டைனோசர்கள்';
+
+  @override
+  String get skinClassic => 'கிளாசிக்';
+
+  @override
+  String get rateApp => 'ஆப்பை மதிப்பிடு';
+
+  @override
+  String get botDifficulty => 'பாட் கடினம்';
+
+  @override
+  String get difficultyEasy => 'எளிது';
+
+  @override
+  String get difficultyMedium => 'நடுத்தரம்';
+
+  @override
+  String get difficultyHard => 'கடினம்';
 }

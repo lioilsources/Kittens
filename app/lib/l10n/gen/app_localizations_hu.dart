@@ -39,7 +39,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get loadReplayFromClipboard => 'Visszajátszás betöltése a vágólapról';
 
   @override
-  String get noReplayInClipboard => 'A vágólapon nincs Kittens-visszajátszás';
+  String get noReplayInClipboard => 'A vágólapon nincs Doutnák-visszajátszás';
 
   @override
   String get replayCopied => 'A visszajátszás a vágólapon van';
@@ -403,4 +403,34 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get addLife => 'Élet hozzáadása';
+
+  @override
+  String get subtitle => 'Sziporkázó állatkák';
+
+  @override
+  String get sectionLook => 'Megjelenés';
+
+  @override
+  String get skinUnicorns => 'Unikornisok';
+
+  @override
+  String get skinDinos => 'Dinoszauruszok';
+
+  @override
+  String get skinClassic => 'Klasszikus';
+
+  @override
+  String get rateApp => 'Alkalmazás értékelése';
+
+  @override
+  String get botDifficulty => 'Botok nehézsége';
+
+  @override
+  String get difficultyEasy => 'Könnyű';
+
+  @override
+  String get difficultyMedium => 'Közepes';
+
+  @override
+  String get difficultyHard => 'Nehéz';
 }

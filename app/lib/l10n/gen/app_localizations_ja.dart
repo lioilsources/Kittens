@@ -39,7 +39,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get loadReplayFromClipboard => 'クリップボードからリプレイを読み込む';
 
   @override
-  String get noReplayInClipboard => 'クリップボードにKittensのリプレイがありません';
+  String get noReplayInClipboard => 'クリップボードにDoutnákのリプレイがありません';
 
   @override
   String get replayCopied => 'リプレイをクリップボードにコピーしました';
@@ -400,4 +400,34 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get addLife => 'ライフを増やす';
+
+  @override
+  String get subtitle => 'パチパチどうぶつ';
+
+  @override
+  String get sectionLook => 'デザイン';
+
+  @override
+  String get skinUnicorns => 'ユニコーン';
+
+  @override
+  String get skinDinos => '恐竜';
+
+  @override
+  String get skinClassic => 'クラシック';
+
+  @override
+  String get rateApp => 'アプリを評価';
+
+  @override
+  String get botDifficulty => 'ボットの強さ';
+
+  @override
+  String get difficultyEasy => '弱い';
+
+  @override
+  String get difficultyMedium => 'ふつう';
+
+  @override
+  String get difficultyHard => '強い';
 }

@@ -10,7 +10,7 @@
   "gameSpeed": "Spieltempo",
   "play": "Spielen",
   "loadReplayFromClipboard": "Replay aus der Zwischenablage laden",
-  "noReplayInClipboard": "Kein Kittens-Replay in der Zwischenablage",
+  "noReplayInClipboard": "Kein Doutnák-Replay in der Zwischenablage",
   "replayCopied": "Replay in die Zwischenablage kopiert",
   "replayTitle": "Replay",
   "seatYou": "Du",
@@ -107,5 +107,15 @@
   "sectionEvents": "Ereignisse",
   "endGame": "Spiel beenden",
   "removeLife": "Leben abziehen",
-  "addLife": "Leben hinzufügen"
+  "addLife": "Leben hinzufügen",
+  "subtitle": "Knisternde Tierchen",
+  "sectionLook": "Aussehen",
+  "skinUnicorns": "Einhörner",
+  "skinDinos": "Dinos",
+  "skinClassic": "Klassisch",
+  "rateApp": "App bewerten",
+  "botDifficulty": "Bot-Stärke",
+  "difficultyEasy": "Leicht",
+  "difficultyMedium": "Mittel",
+  "difficultyHard": "Schwer"
 }

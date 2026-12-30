@@ -39,7 +39,7 @@ class AppLocalizationsTh extends AppLocalizations {
   String get loadReplayFromClipboard => 'โหลดรีเพลย์จากคลิปบอร์ด';
 
   @override
-  String get noReplayInClipboard => 'ไม่มีรีเพลย์ Kittens ในคลิปบอร์ด';
+  String get noReplayInClipboard => 'ไม่มีรีเพลย์ Doutnák ในคลิปบอร์ด';
 
   @override
   String get replayCopied => 'รีเพลย์อยู่ในคลิปบอร์ดแล้ว';
@@ -401,4 +401,34 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get addLife => 'เพิ่มชีวิต';
+
+  @override
+  String get subtitle => 'สัตว์น้อยประกายไฟ';
+
+  @override
+  String get sectionLook => 'รูปลักษณ์';
+
+  @override
+  String get skinUnicorns => 'ยูนิคอร์น';
+
+  @override
+  String get skinDinos => 'ไดโนเสาร์';
+
+  @override
+  String get skinClassic => 'คลาสสิก';
+
+  @override
+  String get rateApp => 'ให้คะแนนแอป';
+
+  @override
+  String get botDifficulty => 'ความยากของบอต';
+
+  @override
+  String get difficultyEasy => 'ง่าย';
+
+  @override
+  String get difficultyMedium => 'ปานกลาง';
+
+  @override
+  String get difficultyHard => 'ยาก';
 }

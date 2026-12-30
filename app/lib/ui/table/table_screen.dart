@@ -12,9 +12,11 @@ import '../../session/host_session.dart';
 import '../../session/puppet_session.dart';
 import '../../session/seat.dart';
 import '../../state/providers.dart';
+import '../../state/review_moments.dart';
 import '../card_face.dart';
 import '../debug/debug_panel.dart';
 import '../hand/hand_view.dart';
+import '../skin.dart';
 import '../texts.dart';
 import '../theme.dart';
 import 'deck_view.dart';
@@ -220,18 +222,32 @@ class _TableScreenState extends ConsumerState<TableScreen> {
       }
     });
     ref.listen(hostProvider, (previous, next) {
-      if (next != null) _onHost(next);
+      if (next == null) return;
+      _onHost(next);
+      reviewAfterGame(previous, next);
     });
 
+    final skin = SkinScope.of(context);
     return Scaffold(
       endDrawer: const DebugPanel(),
       body: DecoratedBox(
-        decoration: const BoxDecoration(
-          gradient: RadialGradient(
+        decoration: BoxDecoration(
+          gradient: const RadialGradient(
             center: Alignment(0, -0.15),
             radius: 1.15,
             colors: [Palette.table, Palette.tableDeep],
           ),
+          image: skin.hasArt
+              ? DecorationImage(
+                  image: AssetImage(skin.table),
+                  fit: BoxFit.cover,
+                  // Dim the art so cards, fuse and texts stay readable.
+                  colorFilter: ColorFilter.mode(
+                    Palette.tableDeep.withValues(alpha: 0.62),
+                    BlendMode.srcATop,
+                  ),
+                )
+              : null,
         ),
         child: SafeArea(
           child: session == null || host == null || snapshot == null
@@ -416,7 +432,7 @@ class _TableScreenState extends ConsumerState<TableScreen> {
         if (!_started && host.paused && !view.isOver)
           Positioned.fill(
             child: _StartOverlay(
-              title: session.title ?? 'Kittens',
+              title: session.title ?? 'Doutnák',
               description: session.description,
               onStart: () {
                 setState(() => _started = true);

@@ -39,7 +39,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get loadReplayFromClipboard => '从剪贴板载入回放';
 
   @override
-  String get noReplayInClipboard => '剪贴板中没有 Kittens 回放';
+  String get noReplayInClipboard => '剪贴板中没有 Doutnák 回放';
 
   @override
   String get replayCopied => '回放已复制到剪贴板';
@@ -399,6 +399,36 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get addLife => '加一条命';
+
+  @override
+  String get subtitle => '噼啪小动物';
+
+  @override
+  String get sectionLook => '外观';
+
+  @override
+  String get skinUnicorns => '独角兽';
+
+  @override
+  String get skinDinos => '恐龙';
+
+  @override
+  String get skinClassic => '经典';
+
+  @override
+  String get rateApp => '给应用评分';
+
+  @override
+  String get botDifficulty => '机器人难度';
+
+  @override
+  String get difficultyEasy => '简单';
+
+  @override
+  String get difficultyMedium => '中等';
+
+  @override
+  String get difficultyHard => '困难';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -436,7 +466,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get loadReplayFromClipboard => '從剪貼簿載入重播';
 
   @override
-  String get noReplayInClipboard => '剪貼簿中沒有 Kittens 重播';
+  String get noReplayInClipboard => '剪貼簿中沒有 Doutnák 重播';
 
   @override
   String get replayCopied => '重播已拷貝到剪貼簿';
@@ -796,4 +826,34 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get addLife => '加一條命';
+
+  @override
+  String get subtitle => '噼啪小動物';
+
+  @override
+  String get sectionLook => '外觀';
+
+  @override
+  String get skinUnicorns => '獨角獸';
+
+  @override
+  String get skinDinos => '恐龍';
+
+  @override
+  String get skinClassic => '經典';
+
+  @override
+  String get rateApp => '為應用程式評分';
+
+  @override
+  String get botDifficulty => '機器人難度';
+
+  @override
+  String get difficultyEasy => '簡單';
+
+  @override
+  String get difficultyMedium => '中等';
+
+  @override
+  String get difficultyHard => '困難';
 }

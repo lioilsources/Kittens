@@ -41,7 +41,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get noReplayInClipboard =>
-      'Não há replay do Kittens na área de transferência';
+      'Não há replay do Doutnák na área de transferência';
 
   @override
   String get replayCopied => 'Replay copiado para a área de transferência';
@@ -405,6 +405,36 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get addLife => 'Adicionar uma vida';
+
+  @override
+  String get subtitle => 'Bichinhos faiscantes';
+
+  @override
+  String get sectionLook => 'Visual';
+
+  @override
+  String get skinUnicorns => 'Unicórnios';
+
+  @override
+  String get skinDinos => 'Dinossauros';
+
+  @override
+  String get skinClassic => 'Clássico';
+
+  @override
+  String get rateApp => 'Avaliar o app';
+
+  @override
+  String get botDifficulty => 'Dificuldade dos bots';
+
+  @override
+  String get difficultyEasy => 'Fácil';
+
+  @override
+  String get difficultyMedium => 'Média';
+
+  @override
+  String get difficultyHard => 'Difícil';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).
@@ -445,7 +475,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get noReplayInClipboard =>
-      'Não há nenhuma repetição do Kittens na área de transferência';
+      'Não há nenhuma repetição do Doutnák na área de transferência';
 
   @override
   String get replayCopied => 'Repetição copiada para a área de transferência';
@@ -808,4 +838,34 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get addLife => 'Adicionar uma vida';
+
+  @override
+  String get subtitle => 'Bichinhos faiscantes';
+
+  @override
+  String get sectionLook => 'Aspeto';
+
+  @override
+  String get skinUnicorns => 'Unicórnios';
+
+  @override
+  String get skinDinos => 'Dinossauros';
+
+  @override
+  String get skinClassic => 'Clássico';
+
+  @override
+  String get rateApp => 'Avaliar a app';
+
+  @override
+  String get botDifficulty => 'Dificuldade dos bots';
+
+  @override
+  String get difficultyEasy => 'Fácil';
+
+  @override
+  String get difficultyMedium => 'Média';
+
+  @override
+  String get difficultyHard => 'Difícil';
 }

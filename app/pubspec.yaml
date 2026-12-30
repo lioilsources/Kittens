@@ -15,6 +15,12 @@ dependencies:
   fuse_core:
     path: ../fuse_core
   intl: any
+  shared_preferences: ^2.5.6
+  # Shared review prompt rules (one limit for every ol1n app).
+  ol1n_liveops:
+    git:
+      url: https://github.com/lioilsources/ol1n_liveops.git
+      ref: v0.1.0
 
 dev_dependencies:
   fake_async: ^1.3.3
@@ -27,6 +33,8 @@ flutter:
   uses-material-design: true
   assets:
     - assets/scenarios/
+    - assets/skins/unicorns/
+    - assets/skins/dinos/
   fonts:
     - family: AlfaSlabOne
       fonts:

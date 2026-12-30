@@ -10,7 +10,7 @@
   "gameSpeed": "Velocitat del joc",
   "play": "Jugar",
   "loadReplayFromClipboard": "Carrega la repetició del porta-retalls",
-  "noReplayInClipboard": "No hi ha cap repetició de Kittens al porta-retalls",
+  "noReplayInClipboard": "No hi ha cap repetició de Doutnák al porta-retalls",
   "replayCopied": "Repetició copiada al porta-retalls",
   "replayTitle": "Repetició",
   "seatYou": "Tu",
@@ -107,5 +107,15 @@
   "sectionEvents": "Esdeveniments",
   "endGame": "Acaba la partida",
   "removeLife": "Treu una vida",
-  "addLife": "Afegeix una vida"
+  "addLife": "Afegeix una vida",
+  "subtitle": "Bestioles espurnejants",
+  "sectionLook": "Aspecte",
+  "skinUnicorns": "Unicorns",
+  "skinDinos": "Dinosaures",
+  "skinClassic": "Clàssic",
+  "rateApp": "Valora l’app",
+  "botDifficulty": "Dificultat dels bots",
+  "difficultyEasy": "Fàcil",
+  "difficultyMedium": "Mitjana",
+  "difficultyHard": "Difícil"
 }

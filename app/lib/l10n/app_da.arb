@@ -10,7 +10,7 @@
   "gameSpeed": "Spilhastighed",
   "play": "Spil",
   "loadReplayFromClipboard": "Indlæs replay fra udklipsholderen",
-  "noReplayInClipboard": "Der er ingen Kittens-replay i udklipsholderen",
+  "noReplayInClipboard": "Der er ingen Doutnák-replay i udklipsholderen",
   "replayCopied": "Replay kopieret til udklipsholderen",
   "replayTitle": "Replay",
   "seatYou": "Dig",
@@ -107,5 +107,15 @@
   "sectionEvents": "Hændelser",
   "endGame": "Afslut spil",
   "removeLife": "Fjern et liv",
-  "addLife": "Tilføj et liv"
+  "addLife": "Tilføj et liv",
+  "subtitle": "Knitrende smådyr",
+  "sectionLook": "Udseende",
+  "skinUnicorns": "Enhjørninger",
+  "skinDinos": "Dinosaurer",
+  "skinClassic": "Klassisk",
+  "rateApp": "Bedøm appen",
+  "botDifficulty": "Botternes niveau",
+  "difficultyEasy": "Let",
+  "difficultyMedium": "Mellem",
+  "difficultyHard": "Svær"
 }

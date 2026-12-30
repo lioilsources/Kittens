@@ -10,7 +10,7 @@
   "gameSpeed": "ஆட்ட வேகம்",
   "play": "விளையாடு",
   "loadReplayFromClipboard": "கிளிப்போர்டிலிருந்து ரீப்ளேயை ஏற்று",
-  "noReplayInClipboard": "கிளிப்போர்டில் Kittens ரீப்ளே இல்லை",
+  "noReplayInClipboard": "கிளிப்போர்டில் Doutnák ரீப்ளே இல்லை",
   "replayCopied": "ரீப்ளே கிளிப்போர்டில் உள்ளது",
   "replayTitle": "ரீப்ளே",
   "seatYou": "நீங்கள்",
@@ -107,5 +107,15 @@
   "sectionEvents": "நிகழ்வுகள்",
   "endGame": "ஆட்டத்தை முடி",
   "removeLife": "உயிரைக் குறை",
-  "addLife": "உயிரைக் கூட்டு"
+  "addLife": "உயிரைக் கூட்டு",
+  "subtitle": "தீப்பொறி விலங்குகள்",
+  "sectionLook": "தோற்றம்",
+  "skinUnicorns": "யூனிகார்ன்கள்",
+  "skinDinos": "டைனோசர்கள்",
+  "skinClassic": "கிளாசிக்",
+  "rateApp": "ஆப்பை மதிப்பிடு",
+  "botDifficulty": "பாட் கடினம்",
+  "difficultyEasy": "எளிது",
+  "difficultyMedium": "நடுத்தரம்",
+  "difficultyHard": "கடினம்"
 }

@@ -41,7 +41,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get noReplayInClipboard =>
-      'Nu există nicio reluare Kittens în clipboard';
+      'Nu există nicio reluare Doutnák în clipboard';
 
   @override
   String get replayCopied => 'Reluarea e în clipboard';
@@ -405,4 +405,34 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get addLife => 'Adaugă o viață';
+
+  @override
+  String get subtitle => 'Animăluțe scânteietoare';
+
+  @override
+  String get sectionLook => 'Aspect';
+
+  @override
+  String get skinUnicorns => 'Unicorni';
+
+  @override
+  String get skinDinos => 'Dinozauri';
+
+  @override
+  String get skinClassic => 'Clasic';
+
+  @override
+  String get rateApp => 'Evaluează aplicația';
+
+  @override
+  String get botDifficulty => 'Dificultatea boților';
+
+  @override
+  String get difficultyEasy => 'Ușor';
+
+  @override
+  String get difficultyMedium => 'Mediu';
+
+  @override
+  String get difficultyHard => 'Greu';
 }

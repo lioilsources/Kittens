@@ -10,7 +10,7 @@
   "gameSpeed": "Oyun hızı",
   "play": "Oyna",
   "loadReplayFromClipboard": "Tekrarı panodan yükle",
-  "noReplayInClipboard": "Panoda Kittens tekrarı yok",
+  "noReplayInClipboard": "Panoda Doutnák tekrarı yok",
   "replayCopied": "Tekrar panoda",
   "replayTitle": "Tekrar",
   "seatYou": "Sen",
@@ -107,5 +107,15 @@
   "sectionEvents": "Olaylar",
   "endGame": "Oyunu bitir",
   "removeLife": "Can al",
-  "addLife": "Can ekle"
+  "addLife": "Can ekle",
+  "subtitle": "Kıvılcımlı Hayvanlar",
+  "sectionLook": "Görünüm",
+  "skinUnicorns": "Tek boynuzlular",
+  "skinDinos": "Dinozorlar",
+  "skinClassic": "Klasik",
+  "rateApp": "Uygulamayı değerlendir",
+  "botDifficulty": "Bot zorluğu",
+  "difficultyEasy": "Kolay",
+  "difficultyMedium": "Orta",
+  "difficultyHard": "Zor"
 }

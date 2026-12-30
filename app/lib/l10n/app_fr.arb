@@ -10,7 +10,7 @@
   "gameSpeed": "Vitesse du jeu",
   "play": "Jouer",
   "loadReplayFromClipboard": "Charger le replay depuis le presse-papiers",
-  "noReplayInClipboard": "Aucun replay Kittens dans le presse-papiers",
+  "noReplayInClipboard": "Aucun replay Doutnák dans le presse-papiers",
   "replayCopied": "Replay copié dans le presse-papiers",
   "replayTitle": "Replay",
   "seatYou": "Toi",
@@ -107,5 +107,15 @@
   "sectionEvents": "Événements",
   "endGame": "Terminer la partie",
   "removeLife": "Retirer une vie",
-  "addLife": "Ajouter une vie"
+  "addLife": "Ajouter une vie",
+  "subtitle": "Petites bêtes crépitantes",
+  "sectionLook": "Apparence",
+  "skinUnicorns": "Licornes",
+  "skinDinos": "Dinosaures",
+  "skinClassic": "Classique",
+  "rateApp": "Noter l’app",
+  "botDifficulty": "Difficulté des bots",
+  "difficultyEasy": "Facile",
+  "difficultyMedium": "Moyenne",
+  "difficultyHard": "Difficile"
 }

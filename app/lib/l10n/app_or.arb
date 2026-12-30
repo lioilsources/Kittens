@@ -10,7 +10,7 @@
   "gameSpeed": "ଖେଳର ଗତି",
   "play": "ଖେଳନ୍ତୁ",
   "loadReplayFromClipboard": "କ୍ଲିପ୍‌ବୋର୍ଡରୁ ରିପ୍ଲେ ଲୋଡ୍ କରନ୍ତୁ",
-  "noReplayInClipboard": "କ୍ଲିପ୍‌ବୋର୍ଡରେ Kittens ରିପ୍ଲେ ନାହିଁ",
+  "noReplayInClipboard": "କ୍ଲିପ୍‌ବୋର୍ଡରେ Doutnák ରିପ୍ଲେ ନାହିଁ",
   "replayCopied": "ରିପ୍ଲେ କ୍ଲିପ୍‌ବୋର୍ଡରେ ଅଛି",
   "replayTitle": "ରିପ୍ଲେ",
   "seatYou": "ଆପଣ",
@@ -107,5 +107,15 @@
   "sectionEvents": "ଘଟଣା",
   "endGame": "ଖେଳ ଶେଷ କରନ୍ତୁ",
   "removeLife": "ଜୀବନ କମାନ୍ତୁ",
-  "addLife": "ଜୀବନ ବଢ଼ାନ୍ତୁ"
+  "addLife": "ଜୀବନ ବଢ଼ାନ୍ତୁ",
+  "subtitle": "ଝଟପଟ ପ୍ରାଣୀ",
+  "sectionLook": "ରୂପ",
+  "skinUnicorns": "ୟୁନିକର୍ଣ୍ଣ",
+  "skinDinos": "ଡାଇନୋସର",
+  "skinClassic": "କ୍ଲାସିକ୍",
+  "rateApp": "ଆପ୍‌କୁ ରେଟ୍ କରନ୍ତୁ",
+  "botDifficulty": "ବଟ୍‌ର କଠିନତା",
+  "difficultyEasy": "ସହଜ",
+  "difficultyMedium": "ମଧ୍ୟମ",
+  "difficultyHard": "କଠିନ"
 }

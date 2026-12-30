@@ -39,7 +39,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get loadReplayFromClipboard => 'Replay van klembord laden';
 
   @override
-  String get noReplayInClipboard => 'Geen Kittens-replay op het klembord';
+  String get noReplayInClipboard => 'Geen Doutnák-replay op het klembord';
 
   @override
   String get replayCopied => 'Replay naar klembord gekopieerd';
@@ -402,4 +402,34 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get addLife => 'Leven toevoegen';
+
+  @override
+  String get subtitle => 'Knetterende beestjes';
+
+  @override
+  String get sectionLook => 'Uiterlijk';
+
+  @override
+  String get skinUnicorns => 'Eenhoorns';
+
+  @override
+  String get skinDinos => 'Dinosaurussen';
+
+  @override
+  String get skinClassic => 'Klassiek';
+
+  @override
+  String get rateApp => 'Beoordeel de app';
+
+  @override
+  String get botDifficulty => 'Niveau van de bots';
+
+  @override
+  String get difficultyEasy => 'Makkelijk';
+
+  @override
+  String get difficultyMedium => 'Gemiddeld';
+
+  @override
+  String get difficultyHard => 'Moeilijk';
 }

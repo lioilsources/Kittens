@@ -39,7 +39,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get loadReplayFromClipboard => 'Tải bản phát lại từ bộ nhớ tạm';
 
   @override
-  String get noReplayInClipboard => 'Bộ nhớ tạm không có bản phát lại Kittens';
+  String get noReplayInClipboard => 'Bộ nhớ tạm không có bản phát lại Doutnák';
 
   @override
   String get replayCopied => 'Bản phát lại đã vào bộ nhớ tạm';
@@ -401,4 +401,34 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get addLife => 'Thêm một mạng';
+
+  @override
+  String get subtitle => 'Thú Nhỏ Tí Tách';
+
+  @override
+  String get sectionLook => 'Giao diện';
+
+  @override
+  String get skinUnicorns => 'Kỳ lân';
+
+  @override
+  String get skinDinos => 'Khủng long';
+
+  @override
+  String get skinClassic => 'Cổ điển';
+
+  @override
+  String get rateApp => 'Đánh giá ứng dụng';
+
+  @override
+  String get botDifficulty => 'Độ khó của bot';
+
+  @override
+  String get difficultyEasy => 'Dễ';
+
+  @override
+  String get difficultyMedium => 'Vừa';
+
+  @override
+  String get difficultyHard => 'Khó';
 }

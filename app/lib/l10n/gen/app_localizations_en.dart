@@ -39,7 +39,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get loadReplayFromClipboard => 'Load replay from clipboard';
 
   @override
-  String get noReplayInClipboard => 'No Kittens replay in the clipboard';
+  String get noReplayInClipboard => 'No Doutnák replay in the clipboard';
 
   @override
   String get replayCopied => 'Replay copied to clipboard';
@@ -105,13 +105,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cardBomb => 'Bomb';
 
   @override
-  String get cardDefuse => 'Defuse';
+  String get cardDefuse => 'Snuff';
 
   @override
   String get cardDetonate => 'Detonate';
 
   @override
-  String get cardNope => 'Nope!';
+  String get cardNope => 'No way!';
 
   @override
   String get cardShield => 'Shield';
@@ -138,16 +138,17 @@ class AppLocalizationsEn extends AppLocalizations {
   String get rejectNotAReaction => 'This card goes on the deck';
 
   @override
-  String get rejectGhost => 'A ghost can only play Nope!';
+  String get rejectGhost => 'A ghost can only play No way!';
 
   @override
-  String get rejectNotGhost => 'Only a ghost gets Nope! without a card';
+  String get rejectNotGhost => 'Only a ghost gets No way! without a card';
 
   @override
-  String get rejectGhostNopeUsed => 'The ghost\'s Nope! is used up this round';
+  String get rejectGhostNopeUsed =>
+      'The ghost\'s No way! is used up this round';
 
   @override
-  String get rejectGhostNeedsCard => 'The ghost needs a Nope! card';
+  String get rejectGhostNeedsCard => 'The ghost needs a No way! card';
 
   @override
   String get rejectNothingToNope => 'Nothing to cancel';
@@ -201,12 +202,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String captionNoped(String player, String card) {
-    return '$player: Nope! on $card';
+    return '$player: No way! on $card';
   }
 
   @override
   String captionNopeFizzled(String player) {
-    return '$player: Nope! fizzled';
+    return '$player: No way! fizzled';
   }
 
   @override
@@ -221,7 +222,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String captionDefused(String player) {
-    return '$player: Defuse';
+    return '$player: Snuff';
   }
 
   @override
@@ -269,7 +270,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get toastNopeReturns => 'Nope! returns the turn to you';
+  String get toastNopeReturns => 'No way! returns the turn to you';
 
   @override
   String get yourTurn => 'Your turn';
@@ -290,11 +291,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get ghostNope => 'Ghost Nope!';
+  String get ghostNope => 'Ghost No way!';
 
   @override
   String get startHelp =>
-      'Throw a card of the same color or number across the line above the deck. Swipe Nope! and Shield to the side, drag Detonate and Steal onto a player.';
+      'Throw a card of the same color or number across the line above the deck. Swipe No way! and Shield to the side, drag Detonate and Steal onto a player.';
 
   @override
   String get start => 'Start';
@@ -401,4 +402,34 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get addLife => 'Add a life';
+
+  @override
+  String get subtitle => 'Crackling Critters';
+
+  @override
+  String get sectionLook => 'Look';
+
+  @override
+  String get skinUnicorns => 'Unicorns';
+
+  @override
+  String get skinDinos => 'Dinosaurs';
+
+  @override
+  String get skinClassic => 'Classic';
+
+  @override
+  String get rateApp => 'Rate the app';
+
+  @override
+  String get botDifficulty => 'Bot difficulty';
+
+  @override
+  String get difficultyEasy => 'Easy';
+
+  @override
+  String get difficultyMedium => 'Medium';
+
+  @override
+  String get difficultyHard => 'Hard';
 }

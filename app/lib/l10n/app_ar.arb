@@ -10,7 +10,7 @@
   "gameSpeed": "سرعة اللعبة",
   "play": "العب",
   "loadReplayFromClipboard": "تحميل الإعادة من الحافظة",
-  "noReplayInClipboard": "لا توجد إعادة Kittens في الحافظة",
+  "noReplayInClipboard": "لا توجد إعادة Doutnák في الحافظة",
   "replayCopied": "الإعادة في الحافظة",
   "replayTitle": "إعادة",
   "seatYou": "أنت",
@@ -107,5 +107,15 @@
   "sectionEvents": "الأحداث",
   "endGame": "إنهاء اللعبة",
   "removeLife": "إنقاص حياة",
-  "addLife": "إضافة حياة"
+  "addLife": "إضافة حياة",
+  "subtitle": "حيوانات متوهّجة",
+  "sectionLook": "المظهر",
+  "skinUnicorns": "وحيدات القرن",
+  "skinDinos": "ديناصورات",
+  "skinClassic": "كلاسيكي",
+  "rateApp": "قيّم التطبيق",
+  "botDifficulty": "صعوبة الروبوتات",
+  "difficultyEasy": "سهل",
+  "difficultyMedium": "متوسط",
+  "difficultyHard": "صعب"
 }

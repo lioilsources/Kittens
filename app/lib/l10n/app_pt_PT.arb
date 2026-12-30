@@ -10,7 +10,7 @@
   "gameSpeed": "Velocidade do jogo",
   "play": "Jogar",
   "loadReplayFromClipboard": "Carregar repetição da área de transferência",
-  "noReplayInClipboard": "Não há nenhuma repetição do Kittens na área de transferência",
+  "noReplayInClipboard": "Não há nenhuma repetição do Doutnák na área de transferência",
   "replayCopied": "Repetição copiada para a área de transferência",
   "replayTitle": "Repetição",
   "seatYou": "Tu",
@@ -107,5 +107,15 @@
   "sectionEvents": "Eventos",
   "endGame": "Terminar jogo",
   "removeLife": "Tirar uma vida",
-  "addLife": "Adicionar uma vida"
+  "addLife": "Adicionar uma vida",
+  "subtitle": "Bichinhos faiscantes",
+  "sectionLook": "Aspeto",
+  "skinUnicorns": "Unicórnios",
+  "skinDinos": "Dinossauros",
+  "skinClassic": "Clássico",
+  "rateApp": "Avaliar a app",
+  "botDifficulty": "Dificuldade dos bots",
+  "difficultyEasy": "Fácil",
+  "difficultyMedium": "Média",
+  "difficultyHard": "Difícil"
 }

@@ -119,8 +119,7 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -128,9 +127,7 @@ abstract class AppLocalizations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
         delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
       ];
 
   /// A list of this localizations delegate's supported locales.
@@ -242,10 +239,10 @@ abstract class AppLocalizations {
   /// **'Načíst replay ze schránky'**
   String get loadReplayFromClipboard;
 
-  /// Kittens is the game name; keep it untranslated.
+  /// Doutnák is the game name; keep it untranslated.
   ///
   /// In cs, this message translates to:
-  /// **'Ve schránce není replay Kittens'**
+  /// **'Ve schránce není replay Doutnák'**
   String get noReplayInClipboard;
 
   /// No description provided for @replayCopied.
@@ -834,6 +831,66 @@ abstract class AppLocalizations {
   /// In cs, this message translates to:
   /// **'Přidat život'**
   String get addLife;
+
+  /// Second half of the game name, after Doutnák. Fizzing or sparkling little animals. Never kittens, never exploding.
+  ///
+  /// In cs, this message translates to:
+  /// **'Třaskavá zvířátka'**
+  String get subtitle;
+
+  /// No description provided for @sectionLook.
+  ///
+  /// In cs, this message translates to:
+  /// **'Vzhled'**
+  String get sectionLook;
+
+  /// No description provided for @skinUnicorns.
+  ///
+  /// In cs, this message translates to:
+  /// **'Jednorožci'**
+  String get skinUnicorns;
+
+  /// No description provided for @skinDinos.
+  ///
+  /// In cs, this message translates to:
+  /// **'Dinosauři'**
+  String get skinDinos;
+
+  /// No description provided for @skinClassic.
+  ///
+  /// In cs, this message translates to:
+  /// **'Klasika'**
+  String get skinClassic;
+
+  /// No description provided for @rateApp.
+  ///
+  /// In cs, this message translates to:
+  /// **'Ohodnotit appku'**
+  String get rateApp;
+
+  /// No description provided for @botDifficulty.
+  ///
+  /// In cs, this message translates to:
+  /// **'Obtížnost botů'**
+  String get botDifficulty;
+
+  /// No description provided for @difficultyEasy.
+  ///
+  /// In cs, this message translates to:
+  /// **'Lehká'**
+  String get difficultyEasy;
+
+  /// No description provided for @difficultyMedium.
+  ///
+  /// In cs, this message translates to:
+  /// **'Střední'**
+  String get difficultyMedium;
+
+  /// No description provided for @difficultyHard.
+  ///
+  /// In cs, this message translates to:
+  /// **'Těžká'**
+  String get difficultyHard;
 }
 
 class _AppLocalizationsDelegate

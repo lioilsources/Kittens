@@ -10,7 +10,7 @@
   "gameSpeed": "കളിയുടെ വേഗത",
   "play": "കളിക്കൂ",
   "loadReplayFromClipboard": "ക്ലിപ്ബോർഡിൽ നിന്ന് റീപ്ലേ ലോഡ് ചെയ്യൂ",
-  "noReplayInClipboard": "ക്ലിപ്ബോർഡിൽ Kittens റീപ്ലേ ഇല്ല",
+  "noReplayInClipboard": "ക്ലിപ്ബോർഡിൽ Doutnák റീപ്ലേ ഇല്ല",
   "replayCopied": "റീപ്ലേ ക്ലിപ്ബോർഡിലുണ്ട്",
   "replayTitle": "റീപ്ലേ",
   "seatYou": "നിങ്ങൾ",
@@ -107,5 +107,15 @@
   "sectionEvents": "സംഭവങ്ങൾ",
   "endGame": "കളി അവസാനിപ്പിക്കൂ",
   "removeLife": "ജീവൻ കുറയ്ക്കൂ",
-  "addLife": "ജീവൻ കൂട്ടൂ"
+  "addLife": "ജീവൻ കൂട്ടൂ",
+  "subtitle": "തീപ്പൊരി മൃഗങ്ങൾ",
+  "sectionLook": "രൂപം",
+  "skinUnicorns": "യൂണികോണുകൾ",
+  "skinDinos": "ദിനോസറുകൾ",
+  "skinClassic": "ക്ലാസിക്",
+  "rateApp": "ആപ്പ് റേറ്റ് ചെയ്യൂ",
+  "botDifficulty": "ബോട്ടിന്റെ കാഠിന്യം",
+  "difficultyEasy": "എളുപ്പം",
+  "difficultyMedium": "ഇടത്തരം",
+  "difficultyHard": "കഠിനം"
 }

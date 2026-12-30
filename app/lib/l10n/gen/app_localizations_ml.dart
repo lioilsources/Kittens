@@ -40,7 +40,7 @@ class AppLocalizationsMl extends AppLocalizations {
       'ക്ലിപ്ബോർഡിൽ നിന്ന് റീപ്ലേ ലോഡ് ചെയ്യൂ';
 
   @override
-  String get noReplayInClipboard => 'ക്ലിപ്ബോർഡിൽ Kittens റീപ്ലേ ഇല്ല';
+  String get noReplayInClipboard => 'ക്ലിപ്ബോർഡിൽ Doutnák റീപ്ലേ ഇല്ല';
 
   @override
   String get replayCopied => 'റീപ്ലേ ക്ലിപ്ബോർഡിലുണ്ട്';
@@ -404,4 +404,34 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get addLife => 'ജീവൻ കൂട്ടൂ';
+
+  @override
+  String get subtitle => 'തീപ്പൊരി മൃഗങ്ങൾ';
+
+  @override
+  String get sectionLook => 'രൂപം';
+
+  @override
+  String get skinUnicorns => 'യൂണികോണുകൾ';
+
+  @override
+  String get skinDinos => 'ദിനോസറുകൾ';
+
+  @override
+  String get skinClassic => 'ക്ലാസിക്';
+
+  @override
+  String get rateApp => 'ആപ്പ് റേറ്റ് ചെയ്യൂ';
+
+  @override
+  String get botDifficulty => 'ബോട്ടിന്റെ കാഠിന്യം';
+
+  @override
+  String get difficultyEasy => 'എളുപ്പം';
+
+  @override
+  String get difficultyMedium => 'ഇടത്തരം';
+
+  @override
+  String get difficultyHard => 'കഠിനം';
 }

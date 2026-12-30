@@ -10,7 +10,7 @@
   "gameSpeed": "ความเร็วเกม",
   "play": "เล่น",
   "loadReplayFromClipboard": "โหลดรีเพลย์จากคลิปบอร์ด",
-  "noReplayInClipboard": "ไม่มีรีเพลย์ Kittens ในคลิปบอร์ด",
+  "noReplayInClipboard": "ไม่มีรีเพลย์ Doutnák ในคลิปบอร์ด",
   "replayCopied": "รีเพลย์อยู่ในคลิปบอร์ดแล้ว",
   "replayTitle": "รีเพลย์",
   "seatYou": "คุณ",
@@ -107,5 +107,15 @@
   "sectionEvents": "เหตุการณ์",
   "endGame": "จบเกม",
   "removeLife": "ลดชีวิต",
-  "addLife": "เพิ่มชีวิต"
+  "addLife": "เพิ่มชีวิต",
+  "subtitle": "สัตว์น้อยประกายไฟ",
+  "sectionLook": "รูปลักษณ์",
+  "skinUnicorns": "ยูนิคอร์น",
+  "skinDinos": "ไดโนเสาร์",
+  "skinClassic": "คลาสสิก",
+  "rateApp": "ให้คะแนนแอป",
+  "botDifficulty": "ความยากของบอต",
+  "difficultyEasy": "ง่าย",
+  "difficultyMedium": "ปานกลาง",
+  "difficultyHard": "ยาก"
 }

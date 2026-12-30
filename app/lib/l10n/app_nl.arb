@@ -10,7 +10,7 @@
   "gameSpeed": "Spelsnelheid",
   "play": "Spelen",
   "loadReplayFromClipboard": "Replay van klembord laden",
-  "noReplayInClipboard": "Geen Kittens-replay op het klembord",
+  "noReplayInClipboard": "Geen Doutnák-replay op het klembord",
   "replayCopied": "Replay naar klembord gekopieerd",
   "replayTitle": "Replay",
   "seatYou": "Jij",
@@ -107,5 +107,15 @@
   "sectionEvents": "Gebeurtenissen",
   "endGame": "Spel beëindigen",
   "removeLife": "Leven afnemen",
-  "addLife": "Leven toevoegen"
+  "addLife": "Leven toevoegen",
+  "subtitle": "Knetterende beestjes",
+  "sectionLook": "Uiterlijk",
+  "skinUnicorns": "Eenhoorns",
+  "skinDinos": "Dinosaurussen",
+  "skinClassic": "Klassiek",
+  "rateApp": "Beoordeel de app",
+  "botDifficulty": "Niveau van de bots",
+  "difficultyEasy": "Makkelijk",
+  "difficultyMedium": "Gemiddeld",
+  "difficultyHard": "Moeilijk"
 }

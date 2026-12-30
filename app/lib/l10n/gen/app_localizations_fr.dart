@@ -41,7 +41,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get noReplayInClipboard =>
-      'Aucun replay Kittens dans le presse-papiers';
+      'Aucun replay Doutnák dans le presse-papiers';
 
   @override
   String get replayCopied => 'Replay copié dans le presse-papiers';
@@ -405,4 +405,34 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get addLife => 'Ajouter une vie';
+
+  @override
+  String get subtitle => 'Petites bêtes crépitantes';
+
+  @override
+  String get sectionLook => 'Apparence';
+
+  @override
+  String get skinUnicorns => 'Licornes';
+
+  @override
+  String get skinDinos => 'Dinosaures';
+
+  @override
+  String get skinClassic => 'Classique';
+
+  @override
+  String get rateApp => 'Noter l’app';
+
+  @override
+  String get botDifficulty => 'Difficulté des bots';
+
+  @override
+  String get difficultyEasy => 'Facile';
+
+  @override
+  String get difficultyMedium => 'Moyenne';
+
+  @override
+  String get difficultyHard => 'Difficile';
 }

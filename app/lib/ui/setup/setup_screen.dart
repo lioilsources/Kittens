@@ -4,13 +4,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fuse_core/fuse_core.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 
 import '../../l10n/l10n.dart';
 import '../../session/puppet_session.dart';
 import '../../session/scenario.dart';
 import '../../session/seat.dart';
 import '../../state/providers.dart';
+import '../../state/review_moments.dart';
 import '../common/controls.dart';
+import '../skin.dart';
 import '../theme.dart';
 
 class SetupScreen extends ConsumerStatefulWidget {
@@ -95,12 +98,20 @@ class _SetupScreenState extends ConsumerState<SetupScreen> {
             padding: const EdgeInsets.fromLTRB(20, 28, 20, 40),
             children: [
               const Text(
-                'Kittens',
+                'Doutnák',
                 style: TextStyle(
                   fontFamily: displayFont,
                   fontSize: 56,
                   height: 1,
                   color: Palette.sulfur,
+                ),
+              ),
+              Text(
+                context.l10n.subtitle,
+                style: const TextStyle(
+                  fontFamily: displayFont,
+                  fontSize: 24,
+                  color: Palette.text,
                 ),
               ),
               const SizedBox(height: 8),
@@ -153,6 +164,17 @@ class _SetupScreenState extends ConsumerState<SetupScreen> {
                     ],
                   ),
                 ),
+              SectionHeading(context.l10n.sectionLook),
+              SegmentedButton<Skin>(
+                segments: [
+                  for (final s in Skin.values)
+                    ButtonSegment(value: s, label: Text(s.label(context.l10n))),
+                ],
+                selected: {ref.watch(skinProvider)},
+                showSelectedIcon: false,
+                onSelectionChanged: (s) =>
+                    ref.read(skinProvider.notifier).set(s.first),
+              ),
               SectionHeading(context.l10n.sectionRules),
               LabeledSlider(
                 label: context.l10n.ruleTurnLimit,
@@ -207,6 +229,13 @@ class _SetupScreenState extends ConsumerState<SetupScreen> {
                 icon: const Icon(Icons.content_paste),
                 label: Text(context.l10n.loadReplayFromClipboard),
               ),
+              // Opens the store page, never the native review dialog.
+              if (canOpenStorePage)
+                TextButton.icon(
+                  onPressed: Ol1nLiveOps.review.openStorePage,
+                  icon: const Icon(Icons.star_outline),
+                  label: Text(context.l10n.rateApp),
+                ),
               SectionHeading(context.l10n.sectionScenarios),
               FutureBuilder<List<Scenario>>(
                 future: _scenarios,

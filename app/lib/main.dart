@@ -6,14 +6,23 @@ import 'package:intl/intl.dart';
 import 'autostart.dart';
 import 'l10n/l10n.dart';
 import 'state/providers.dart';
+import 'state/review_moments.dart';
 import 'ui/setup/setup_screen.dart';
+import 'ui/skin.dart';
 import 'ui/table/table_screen.dart';
 import 'ui/theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-  runApp(const ProviderScope(child: FuseApp()));
+  await startReviewPrompt();
+  final skin = await loadSkin();
+  runApp(
+    ProviderScope(
+      overrides: [initialSkinProvider.overrideWithValue(skin)],
+      child: const FuseApp(),
+    ),
+  );
 }
 
 class FuseApp extends ConsumerStatefulWidget {
@@ -38,14 +47,14 @@ class _FuseAppState extends ConsumerState<FuseApp> {
   Widget build(BuildContext context) {
     final inGame = ref.watch(sessionProvider.select((s) => s != null));
     return MaterialApp(
-      title: 'Kittens',
+      title: 'Doutnák',
       debugShowCheckedModeBanner: false,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       builder: (context, child) {
         // Number formatting in seconds()/factor() follows the UI locale.
         Intl.defaultLocale = Localizations.localeOf(context).toLanguageTag();
-        return child!;
+        return SkinScope(skin: ref.watch(skinProvider), child: child!);
       },
       theme: buildTheme(),
       home: inGame ? const TableScreen() : const SetupScreen(),

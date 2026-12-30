@@ -40,7 +40,7 @@ class AppLocalizationsTe extends AppLocalizations {
       'క్లిప్‌బోర్డ్ నుండి రీప్లే లోడ్ చేయండి';
 
   @override
-  String get noReplayInClipboard => 'క్లిప్‌బోర్డ్‌లో Kittens రీప్లే లేదు';
+  String get noReplayInClipboard => 'క్లిప్‌బోర్డ్‌లో Doutnák రీప్లే లేదు';
 
   @override
   String get replayCopied => 'రీప్లే క్లిప్‌బోర్డ్‌లో ఉంది';
@@ -402,4 +402,34 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get addLife => 'ప్రాణం పెంచండి';
+
+  @override
+  String get subtitle => 'నిప్పురవ్వ జంతువులు';
+
+  @override
+  String get sectionLook => 'రూపం';
+
+  @override
+  String get skinUnicorns => 'యూనికార్న్‌లు';
+
+  @override
+  String get skinDinos => 'డైనోసార్‌లు';
+
+  @override
+  String get skinClassic => 'క్లాసిక్';
+
+  @override
+  String get rateApp => 'యాప్‌ను రేట్ చేయండి';
+
+  @override
+  String get botDifficulty => 'బాట్ కష్టత';
+
+  @override
+  String get difficultyEasy => 'సులభం';
+
+  @override
+  String get difficultyMedium => 'మధ్యస్థం';
+
+  @override
+  String get difficultyHard => 'కష్టం';
 }

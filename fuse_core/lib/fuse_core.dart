@@ -1,4 +1,4 @@
-/// Kittens — pure Dart game core: model, rules, engine, bots, replay, simulation.
+/// Doutnák — pure Dart game core: model, rules, engine, bots, replay, simulation.
 library;
 
 export 'src/bots/basic_bot.dart';

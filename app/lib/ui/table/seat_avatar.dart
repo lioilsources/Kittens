@@ -3,6 +3,7 @@ import 'package:fuse_core/fuse_core.dart';
 
 import '../../l10n/l10n.dart';
 import '../../session/seat.dart';
+import '../skin.dart';
 import '../theme.dart';
 
 String initials(String name) {
@@ -79,6 +80,7 @@ class _SeatAvatarState extends State<SeatAvatar>
   Widget build(BuildContext context) {
     final seat = widget.seat;
     final ghost = seat.isGhost;
+    final skin = SkinScope.of(context);
     final ring = widget.highlighted || widget.onTurn
         ? Palette.sulfur
         : Palette.tableLine;
@@ -129,14 +131,28 @@ class _SeatAvatarState extends State<SeatAvatar>
             clipBehavior: Clip.none,
             alignment: Alignment.center,
             children: [
-              Text(
-                initials(seat.name),
-                style: TextStyle(
-                  fontFamily: displayFont,
-                  fontSize: widget.size * 0.34,
-                  color: ghost ? Palette.muted : Palette.text,
+              if (skin.hasArt)
+                ClipOval(
+                  child: Opacity(
+                    opacity: ghost ? 0.4 : 1,
+                    child: Image.asset(
+                      skin.avatar(seat.id),
+                      width: widget.size,
+                      height: widget.size,
+                      fit: BoxFit.cover,
+                      cacheWidth: (widget.size * 3).round(),
+                    ),
+                  ),
+                )
+              else
+                Text(
+                  initials(seat.name),
+                  style: TextStyle(
+                    fontFamily: displayFont,
+                    fontSize: widget.size * 0.34,
+                    color: ghost ? Palette.muted : Palette.text,
+                  ),
                 ),
-              ),
               Positioned(
                 right: -4,
                 bottom: -4,

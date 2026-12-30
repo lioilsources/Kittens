@@ -39,7 +39,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get loadReplayFromClipboard => 'Replay aus der Zwischenablage laden';
 
   @override
-  String get noReplayInClipboard => 'Kein Kittens-Replay in der Zwischenablage';
+  String get noReplayInClipboard => 'Kein Doutnák-Replay in der Zwischenablage';
 
   @override
   String get replayCopied => 'Replay in die Zwischenablage kopiert';
@@ -403,4 +403,34 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get addLife => 'Leben hinzufügen';
+
+  @override
+  String get subtitle => 'Knisternde Tierchen';
+
+  @override
+  String get sectionLook => 'Aussehen';
+
+  @override
+  String get skinUnicorns => 'Einhörner';
+
+  @override
+  String get skinDinos => 'Dinos';
+
+  @override
+  String get skinClassic => 'Klassisch';
+
+  @override
+  String get rateApp => 'App bewerten';
+
+  @override
+  String get botDifficulty => 'Bot-Stärke';
+
+  @override
+  String get difficultyEasy => 'Leicht';
+
+  @override
+  String get difficultyMedium => 'Mittel';
+
+  @override
+  String get difficultyHard => 'Schwer';
 }

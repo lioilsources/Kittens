@@ -40,7 +40,7 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get noReplayInClipboard =>
-      'Δεν υπάρχει επανάληψη Kittens στο πρόχειρο';
+      'Δεν υπάρχει επανάληψη Doutnák στο πρόχειρο';
 
   @override
   String get replayCopied => 'Η επανάληψη είναι στο πρόχειρο';
@@ -405,4 +405,34 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get addLife => 'Προσθήκη ζωής';
+
+  @override
+  String get subtitle => 'Σπινθηροβόλα ζωάκια';
+
+  @override
+  String get sectionLook => 'Εμφάνιση';
+
+  @override
+  String get skinUnicorns => 'Μονόκεροι';
+
+  @override
+  String get skinDinos => 'Δεινόσαυροι';
+
+  @override
+  String get skinClassic => 'Κλασικό';
+
+  @override
+  String get rateApp => 'Βαθμολόγησε την εφαρμογή';
+
+  @override
+  String get botDifficulty => 'Δυσκολία των μποτ';
+
+  @override
+  String get difficultyEasy => 'Εύκολη';
+
+  @override
+  String get difficultyMedium => 'Μέτρια';
+
+  @override
+  String get difficultyHard => 'Δύσκολη';
 }

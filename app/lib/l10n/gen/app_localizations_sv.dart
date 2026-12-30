@@ -39,7 +39,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get loadReplayFromClipboard => 'Läs in replay från urklipp';
 
   @override
-  String get noReplayInClipboard => 'Det finns ingen Kittens-replay i urklipp';
+  String get noReplayInClipboard => 'Det finns ingen Doutnák-replay i urklipp';
 
   @override
   String get replayCopied => 'Replay kopierad till urklipp';
@@ -402,4 +402,34 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get addLife => 'Lägg till ett liv';
+
+  @override
+  String get subtitle => 'Sprakande smådjur';
+
+  @override
+  String get sectionLook => 'Utseende';
+
+  @override
+  String get skinUnicorns => 'Enhörningar';
+
+  @override
+  String get skinDinos => 'Dinosaurier';
+
+  @override
+  String get skinClassic => 'Klassiskt';
+
+  @override
+  String get rateApp => 'Betygsätt appen';
+
+  @override
+  String get botDifficulty => 'Botarnas nivå';
+
+  @override
+  String get difficultyEasy => 'Lätt';
+
+  @override
+  String get difficultyMedium => 'Medel';
+
+  @override
+  String get difficultyHard => 'Svår';
 }

@@ -14,8 +14,8 @@
   "gameSpeed": "Rychlost hry",
   "play": "Hrát",
   "loadReplayFromClipboard": "Načíst replay ze schránky",
-  "noReplayInClipboard": "Ve schránce není replay Kittens",
-  "@noReplayInClipboard": {"description": "Kittens is the game name; keep it untranslated."},
+  "noReplayInClipboard": "Ve schránce není replay Doutnák",
+  "@noReplayInClipboard": {"description": "Doutnák is the game name; keep it untranslated."},
   "replayCopied": "Replay je ve schránce",
   "replayTitle": "Replay",
   "@replayTitle": {"description": "Recording of a played game that can be copied and loaded again."},
@@ -156,5 +156,16 @@
   "sectionEvents": "Události",
   "endGame": "Ukončit hru",
   "removeLife": "Ubrat život",
-  "addLife": "Přidat život"
+  "addLife": "Přidat život",
+  "subtitle": "Třaskavá zvířátka",
+  "@subtitle": {"description": "Second half of the game name, after Doutnák. Fizzing or sparkling little animals. Never kittens, never exploding."},
+  "sectionLook": "Vzhled",
+  "skinUnicorns": "Jednorožci",
+  "skinDinos": "Dinosauři",
+  "skinClassic": "Klasika",
+  "rateApp": "Ohodnotit appku",
+  "botDifficulty": "Obtížnost botů",
+  "difficultyEasy": "Lehká",
+  "difficultyMedium": "Střední",
+  "difficultyHard": "Těžká"
 }

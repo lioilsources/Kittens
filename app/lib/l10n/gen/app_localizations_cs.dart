@@ -39,7 +39,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get loadReplayFromClipboard => 'Načíst replay ze schránky';
 
   @override
-  String get noReplayInClipboard => 'Ve schránce není replay Kittens';
+  String get noReplayInClipboard => 'Ve schránce není replay Doutnák';
 
   @override
   String get replayCopied => 'Replay je ve schránce';
@@ -403,4 +403,34 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get addLife => 'Přidat život';
+
+  @override
+  String get subtitle => 'Třaskavá zvířátka';
+
+  @override
+  String get sectionLook => 'Vzhled';
+
+  @override
+  String get skinUnicorns => 'Jednorožci';
+
+  @override
+  String get skinDinos => 'Dinosauři';
+
+  @override
+  String get skinClassic => 'Klasika';
+
+  @override
+  String get rateApp => 'Ohodnotit appku';
+
+  @override
+  String get botDifficulty => 'Obtížnost botů';
+
+  @override
+  String get difficultyEasy => 'Lehká';
+
+  @override
+  String get difficultyMedium => 'Střední';
+
+  @override
+  String get difficultyHard => 'Těžká';
 }

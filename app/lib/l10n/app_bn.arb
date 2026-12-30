@@ -10,7 +10,7 @@
   "gameSpeed": "খেলার গতি",
   "play": "খেলুন",
   "loadReplayFromClipboard": "ক্লিপবোর্ড থেকে রিপ্লে লোড করুন",
-  "noReplayInClipboard": "ক্লিপবোর্ডে Kittens রিপ্লে নেই",
+  "noReplayInClipboard": "ক্লিপবোর্ডে Doutnák রিপ্লে নেই",
   "replayCopied": "রিপ্লে ক্লিপবোর্ডে আছে",
   "replayTitle": "রিপ্লে",
   "seatYou": "আপনি",
@@ -107,5 +107,15 @@
   "sectionEvents": "ঘটনা",
   "endGame": "খেলা শেষ করুন",
   "removeLife": "প্রাণ কমান",
-  "addLife": "প্রাণ বাড়ান"
+  "addLife": "প্রাণ বাড়ান",
+  "subtitle": "চটপটে প্রাণীরা",
+  "sectionLook": "চেহারা",
+  "skinUnicorns": "ইউনিকর্ন",
+  "skinDinos": "ডাইনোসর",
+  "skinClassic": "ক্লাসিক",
+  "rateApp": "অ্যাপটি রেট করুন",
+  "botDifficulty": "বটের কঠিনতা",
+  "difficultyEasy": "সহজ",
+  "difficultyMedium": "মাঝারি",
+  "difficultyHard": "কঠিন"
 }

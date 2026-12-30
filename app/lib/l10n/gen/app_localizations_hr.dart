@@ -39,7 +39,7 @@ class AppLocalizationsHr extends AppLocalizations {
   String get loadReplayFromClipboard => 'Učitaj snimku iz međuspremnika';
 
   @override
-  String get noReplayInClipboard => 'U međuspremniku nema snimke Kittens';
+  String get noReplayInClipboard => 'U međuspremniku nema snimke Doutnák';
 
   @override
   String get replayCopied => 'Snimka je kopirana u međuspremnik';
@@ -403,4 +403,34 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get addLife => 'Dodaj život';
+
+  @override
+  String get subtitle => 'Pucketave životinjice';
+
+  @override
+  String get sectionLook => 'Izgled';
+
+  @override
+  String get skinUnicorns => 'Jednorozi';
+
+  @override
+  String get skinDinos => 'Dinosauri';
+
+  @override
+  String get skinClassic => 'Klasično';
+
+  @override
+  String get rateApp => 'Ocijeni aplikaciju';
+
+  @override
+  String get botDifficulty => 'Težina botova';
+
+  @override
+  String get difficultyEasy => 'Lako';
+
+  @override
+  String get difficultyMedium => 'Srednje';
+
+  @override
+  String get difficultyHard => 'Teško';
 }

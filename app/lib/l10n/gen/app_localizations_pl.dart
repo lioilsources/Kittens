@@ -39,7 +39,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get loadReplayFromClipboard => 'Wczytaj powtórkę ze schowka';
 
   @override
-  String get noReplayInClipboard => 'W schowku nie ma powtórki Kittens';
+  String get noReplayInClipboard => 'W schowku nie ma powtórki Doutnák';
 
   @override
   String get replayCopied => 'Powtórka skopiowana do schowka';
@@ -405,4 +405,34 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get addLife => 'Dodaj życie';
+
+  @override
+  String get subtitle => 'Trzaskające zwierzaki';
+
+  @override
+  String get sectionLook => 'Wygląd';
+
+  @override
+  String get skinUnicorns => 'Jednorożce';
+
+  @override
+  String get skinDinos => 'Dinozaury';
+
+  @override
+  String get skinClassic => 'Klasyczny';
+
+  @override
+  String get rateApp => 'Oceń aplikację';
+
+  @override
+  String get botDifficulty => 'Poziom botów';
+
+  @override
+  String get difficultyEasy => 'Łatwy';
+
+  @override
+  String get difficultyMedium => 'Średni';
+
+  @override
+  String get difficultyHard => 'Trudny';
 }

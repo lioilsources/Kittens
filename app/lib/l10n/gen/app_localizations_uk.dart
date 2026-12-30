@@ -39,7 +39,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get loadReplayFromClipboard => 'Завантажити повтор з буфера';
 
   @override
-  String get noReplayInClipboard => 'У буфері немає повтору Kittens';
+  String get noReplayInClipboard => 'У буфері немає повтору Doutnák';
 
   @override
   String get replayCopied => 'Повтор скопійовано в буфер';
@@ -404,4 +404,34 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get addLife => 'Додати життя';
+
+  @override
+  String get subtitle => 'Іскристі звірята';
+
+  @override
+  String get sectionLook => 'Вигляд';
+
+  @override
+  String get skinUnicorns => 'Єдинороги';
+
+  @override
+  String get skinDinos => 'Динозаври';
+
+  @override
+  String get skinClassic => 'Класика';
+
+  @override
+  String get rateApp => 'Оцінити застосунок';
+
+  @override
+  String get botDifficulty => 'Складність ботів';
+
+  @override
+  String get difficultyEasy => 'Легка';
+
+  @override
+  String get difficultyMedium => 'Середня';
+
+  @override
+  String get difficultyHard => 'Висока';
 }

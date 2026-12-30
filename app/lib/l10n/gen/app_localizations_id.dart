@@ -40,7 +40,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get loadReplayFromClipboard => 'Muat replay dari papan klip';
 
   @override
-  String get noReplayInClipboard => 'Tidak ada replay Kittens di papan klip';
+  String get noReplayInClipboard => 'Tidak ada replay Doutnák di papan klip';
 
   @override
   String get replayCopied => 'Replay ada di papan klip';
@@ -402,4 +402,34 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get addLife => 'Tambah nyawa';
+
+  @override
+  String get subtitle => 'Satwa Berpercik';
+
+  @override
+  String get sectionLook => 'Tampilan';
+
+  @override
+  String get skinUnicorns => 'Unikorn';
+
+  @override
+  String get skinDinos => 'Dinosaurus';
+
+  @override
+  String get skinClassic => 'Klasik';
+
+  @override
+  String get rateApp => 'Beri nilai aplikasi';
+
+  @override
+  String get botDifficulty => 'Tingkat bot';
+
+  @override
+  String get difficultyEasy => 'Mudah';
+
+  @override
+  String get difficultyMedium => 'Sedang';
+
+  @override
+  String get difficultyHard => 'Sulit';
 }

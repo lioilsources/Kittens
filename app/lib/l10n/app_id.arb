@@ -10,7 +10,7 @@
   "gameSpeed": "Kecepatan permainan",
   "play": "Main",
   "loadReplayFromClipboard": "Muat replay dari papan klip",
-  "noReplayInClipboard": "Tidak ada replay Kittens di papan klip",
+  "noReplayInClipboard": "Tidak ada replay Doutnák di papan klip",
   "replayCopied": "Replay ada di papan klip",
   "replayTitle": "Replay",
   "seatYou": "Kamu",
@@ -107,5 +107,15 @@
   "sectionEvents": "Peristiwa",
   "endGame": "Akhiri permainan",
   "removeLife": "Kurangi nyawa",
-  "addLife": "Tambah nyawa"
+  "addLife": "Tambah nyawa",
+  "subtitle": "Satwa Berpercik",
+  "sectionLook": "Tampilan",
+  "skinUnicorns": "Unikorn",
+  "skinDinos": "Dinosaurus",
+  "skinClassic": "Klasik",
+  "rateApp": "Beri nilai aplikasi",
+  "botDifficulty": "Tingkat bot",
+  "difficultyEasy": "Mudah",
+  "difficultyMedium": "Sedang",
+  "difficultyHard": "Sulit"
 }

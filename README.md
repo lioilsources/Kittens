@@ -1,8 +1,10 @@
-# Kittens
+# Doutnák: Třaskavá zvířátka
 
-Mobilní speed karetní hra ve stylu Výbušných koťátek: rozhoduje rychlost hodu
-správné karty, tahy mají časový limit, hraje se na životy, později lokální multiplayer přes
-MultipeerConnectivity.
+Doutnák: mobilní speed karetní hra s bombami a doutnákem. Rozhoduje rychlost hodu
+správné karty, tahy mají časový limit, hraje se na životy. Chystá se hra mezi telefony na stejné
+Wi-Fi, bez účtů a serverů, iPhone s Androidem.
+
+Značka je **Doutnák**, v obchodech „Doutnák: Třaskavá zvířátka“; část za dvojtečkou se překládá. Repo a balíček (`com.ol1n.kittens`) zůstávají pod původním pracovním názvem.
 
 | Složka | Obsah |
 |---|---|
@@ -26,5 +28,6 @@ flutter run --dart-define=FUSE_AUTOSTART=bots      # rovnou partie botů
 - [x] **Fáze 0** – core bez UI (engine, pravidla v1, testy, boti, CLI sim, replay)
 - [x] **Fáze 1** – feel na jednom telefonu (stůl, swipe, timer, puppet mode, DebugPanel, scénáře)
 - [ ] **Fáze 2** – akční karty a reakce v UI, balanc
-- [ ] **Fáze 3** – síť (MultipeerConnectivity)
+- [ ] **Fáze 3** – hra mezi telefony (LAN, pak Multipeer a Nearby)
 - [ ] **Fáze 4** – polish
+- [ ] **Fáze 5** – vydání do obchodů

@@ -41,7 +41,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get noReplayInClipboard =>
-      'No hay ninguna repetición de Kittens en el portapapeles';
+      'No hay ninguna repetición de Doutnák en el portapapeles';
 
   @override
   String get replayCopied => 'Repetición copiada al portapapeles';
@@ -404,4 +404,34 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get addLife => 'Añadir una vida';
+
+  @override
+  String get subtitle => 'Bichitos chispeantes';
+
+  @override
+  String get sectionLook => 'Aspecto';
+
+  @override
+  String get skinUnicorns => 'Unicornios';
+
+  @override
+  String get skinDinos => 'Dinosaurios';
+
+  @override
+  String get skinClassic => 'Clásico';
+
+  @override
+  String get rateApp => 'Valorar la app';
+
+  @override
+  String get botDifficulty => 'Dificultad de los bots';
+
+  @override
+  String get difficultyEasy => 'Fácil';
+
+  @override
+  String get difficultyMedium => 'Media';
+
+  @override
+  String get difficultyHard => 'Difícil';
 }

@@ -39,7 +39,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get loadReplayFromClipboard => 'تحميل الإعادة من الحافظة';
 
   @override
-  String get noReplayInClipboard => 'لا توجد إعادة Kittens في الحافظة';
+  String get noReplayInClipboard => 'لا توجد إعادة Doutnák في الحافظة';
 
   @override
   String get replayCopied => 'الإعادة في الحافظة';
@@ -406,4 +406,34 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get addLife => 'إضافة حياة';
+
+  @override
+  String get subtitle => 'حيوانات متوهّجة';
+
+  @override
+  String get sectionLook => 'المظهر';
+
+  @override
+  String get skinUnicorns => 'وحيدات القرن';
+
+  @override
+  String get skinDinos => 'ديناصورات';
+
+  @override
+  String get skinClassic => 'كلاسيكي';
+
+  @override
+  String get rateApp => 'قيّم التطبيق';
+
+  @override
+  String get botDifficulty => 'صعوبة الروبوتات';
+
+  @override
+  String get difficultyEasy => 'سهل';
+
+  @override
+  String get difficultyMedium => 'متوسط';
+
+  @override
+  String get difficultyHard => 'صعب';
 }

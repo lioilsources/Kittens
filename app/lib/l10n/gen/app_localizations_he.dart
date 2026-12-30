@@ -39,7 +39,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get loadReplayFromClipboard => 'טען הקלטה מהלוח';
 
   @override
-  String get noReplayInClipboard => 'אין הקלטת Kittens בלוח';
+  String get noReplayInClipboard => 'אין הקלטת Doutnák בלוח';
 
   @override
   String get replayCopied => 'ההקלטה בלוח';
@@ -402,4 +402,34 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get addLife => 'הוסף חיים';
+
+  @override
+  String get subtitle => 'חיות מתפצפצות';
+
+  @override
+  String get sectionLook => 'מראה';
+
+  @override
+  String get skinUnicorns => 'חדי קרן';
+
+  @override
+  String get skinDinos => 'דינוזאורים';
+
+  @override
+  String get skinClassic => 'קלאסי';
+
+  @override
+  String get rateApp => 'דרגו את האפליקציה';
+
+  @override
+  String get botDifficulty => 'רמת הבוטים';
+
+  @override
+  String get difficultyEasy => 'קל';
+
+  @override
+  String get difficultyMedium => 'בינוני';
+
+  @override
+  String get difficultyHard => 'קשה';
 }

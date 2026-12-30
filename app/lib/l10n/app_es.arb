@@ -10,7 +10,7 @@
   "gameSpeed": "Velocidad del juego",
   "play": "Jugar",
   "loadReplayFromClipboard": "Cargar repetición del portapapeles",
-  "noReplayInClipboard": "No hay ninguna repetición de Kittens en el portapapeles",
+  "noReplayInClipboard": "No hay ninguna repetición de Doutnák en el portapapeles",
   "replayCopied": "Repetición copiada al portapapeles",
   "replayTitle": "Repetición",
   "seatYou": "Tú",
@@ -107,5 +107,15 @@
   "sectionEvents": "Eventos",
   "endGame": "Terminar partida",
   "removeLife": "Quitar una vida",
-  "addLife": "Añadir una vida"
+  "addLife": "Añadir una vida",
+  "subtitle": "Bichitos chispeantes",
+  "sectionLook": "Aspecto",
+  "skinUnicorns": "Unicornios",
+  "skinDinos": "Dinosaurios",
+  "skinClassic": "Clásico",
+  "rateApp": "Valorar la app",
+  "botDifficulty": "Dificultad de los bots",
+  "difficultyEasy": "Fácil",
+  "difficultyMedium": "Media",
+  "difficultyHard": "Difícil"
 }

@@ -10,7 +10,7 @@
   "gameSpeed": "ఆట వేగం",
   "play": "ఆడండి",
   "loadReplayFromClipboard": "క్లిప్‌బోర్డ్ నుండి రీప్లే లోడ్ చేయండి",
-  "noReplayInClipboard": "క్లిప్‌బోర్డ్‌లో Kittens రీప్లే లేదు",
+  "noReplayInClipboard": "క్లిప్‌బోర్డ్‌లో Doutnák రీప్లే లేదు",
   "replayCopied": "రీప్లే క్లిప్‌బోర్డ్‌లో ఉంది",
   "replayTitle": "రీప్లే",
   "seatYou": "మీరు",
@@ -107,5 +107,15 @@
   "sectionEvents": "సంఘటనలు",
   "endGame": "ఆట ముగించండి",
   "removeLife": "ప్రాణం తగ్గించండి",
-  "addLife": "ప్రాణం పెంచండి"
+  "addLife": "ప్రాణం పెంచండి",
+  "subtitle": "నిప్పురవ్వ జంతువులు",
+  "sectionLook": "రూపం",
+  "skinUnicorns": "యూనికార్న్‌లు",
+  "skinDinos": "డైనోసార్‌లు",
+  "skinClassic": "క్లాసిక్",
+  "rateApp": "యాప్‌ను రేట్ చేయండి",
+  "botDifficulty": "బాట్ కష్టత",
+  "difficultyEasy": "సులభం",
+  "difficultyMedium": "మధ్యస్థం",
+  "difficultyHard": "కష్టం"
 }

@@ -41,7 +41,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get noReplayInClipboard =>
-      'Negli appunti non c’è un replay di Kittens';
+      'Negli appunti non c’è un replay di Doutnák';
 
   @override
   String get replayCopied => 'Replay copiato negli appunti';
@@ -405,4 +405,34 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get addLife => 'Aggiungi una vita';
+
+  @override
+  String get subtitle => 'Animaletti scoppiettanti';
+
+  @override
+  String get sectionLook => 'Aspetto';
+
+  @override
+  String get skinUnicorns => 'Unicorni';
+
+  @override
+  String get skinDinos => 'Dinosauri';
+
+  @override
+  String get skinClassic => 'Classico';
+
+  @override
+  String get rateApp => 'Valuta l’app';
+
+  @override
+  String get botDifficulty => 'Difficoltà dei bot';
+
+  @override
+  String get difficultyEasy => 'Facile';
+
+  @override
+  String get difficultyMedium => 'Media';
+
+  @override
+  String get difficultyHard => 'Difficile';
 }
