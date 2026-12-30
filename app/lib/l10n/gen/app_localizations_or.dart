@@ -432,4 +432,66 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get difficultyHard => 'କଠିନ';
+
+  @override
+  String get playWithFriends => 'ସାଙ୍ଗମାନଙ୍କ ସହ ଖେଳନ୍ତୁ';
+
+  @override
+  String get yourName => 'ଆପଣଙ୍କ ନାମ';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'ଖେଳାଳି $number';
+  }
+
+  @override
+  String get hostGame => 'ଖେଳ ତିଆରି କରନ୍ତୁ';
+
+  @override
+  String get joinGame => 'ଖେଳରେ ଯୋଗ ଦିଅନ୍ତୁ';
+
+  @override
+  String get nearbyGames => 'ପାଖର ଖେଳ';
+
+  @override
+  String get lanHint =>
+      'ସବୁ ଫୋନ୍ ସମାନ Wi-Fi କିମ୍ବା ଗୋଟିଏ ଫୋନ୍‌ର ହଟସ୍ପଟ୍‌ରେ ରହିବା ଦରକାର। ପଚରାଗଲେ ଲୋକାଲ୍ ନେଟୱର୍କ ପାଇଁ ଅନୁମତି ଦିଅନ୍ତୁ।';
+
+  @override
+  String get waitingForPlayers => 'ଅଧିକ ଖେଳାଳିଙ୍କୁ ଅପେକ୍ଷା';
+
+  @override
+  String waitingForHost(String name) {
+    return 'ଖେଳ ଆରମ୍ଭ କରିବେ: $name';
+  }
+
+  @override
+  String get leaveGame => 'ଖେଳ ଛାଡ଼ନ୍ତୁ';
+
+  @override
+  String get lanVersionMismatch =>
+      'ଫୋନ୍‌ଗୁଡ଼ିକରେ ଖେଳର ଅଲଗା ସଂସ୍କରଣ ଅଛି। ଅପଡେଟ୍ କରନ୍ତୁ।';
+
+  @override
+  String get lanFull => 'ଖେଳରେ ଆଉ ଜାଗା ନାହିଁ';
+
+  @override
+  String get lanInProgress => 'ଖେଳ ଆଗରୁ ଚାଲିଛି';
+
+  @override
+  String get lanConnectFailed => 'ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ';
+
+  @override
+  String get lanHostGone => 'ହୋଷ୍ଟ ସହ ସଂଯୋଗ ଶେଷ ହେଲା';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'ସଂଯୋଗ କଟିଗଲା: $name';
+  }
+
+  @override
+  String get reconnecting => 'ସଂଯୋଗ କଟିଗଲା, ପୁଣି ଯୋଡ଼ୁଛି';
+
+  @override
+  String get botsFillSeats => 'ଖାଲି ଜାଗାରେ ବଟ୍ ଖେଳିବେ';
 }

@@ -5,8 +5,10 @@ import 'package:intl/intl.dart';
 
 import 'autostart.dart';
 import 'l10n/l10n.dart';
+import 'lan/lan_controller.dart';
 import 'state/providers.dart';
 import 'state/review_moments.dart';
+import 'ui/lobby/lobby_screen.dart';
 import 'ui/setup/setup_screen.dart';
 import 'ui/skin.dart';
 import 'ui/table/table_screen.dart';
@@ -38,7 +40,7 @@ class _FuseAppState extends ConsumerState<FuseApp> {
     super.initState();
     if (autostartValue.isNotEmpty) {
       WidgetsBinding.instance.addPostFrameCallback(
-        (_) => autostart(ref.read(sessionProvider.notifier), autostartValue),
+        (_) => autostart(ref, autostartValue),
       );
     }
   }
@@ -46,6 +48,9 @@ class _FuseAppState extends ConsumerState<FuseApp> {
   @override
   Widget build(BuildContext context) {
     final inGame = ref.watch(sessionProvider.select((s) => s != null));
+    final inLobby = ref.watch(
+      lanProvider.select((s) => s.stage != LanStage.off),
+    );
     return MaterialApp(
       title: 'Doutnák',
       debugShowCheckedModeBanner: false,
@@ -57,7 +62,11 @@ class _FuseAppState extends ConsumerState<FuseApp> {
         return SkinScope(skin: ref.watch(skinProvider), child: child!);
       },
       theme: buildTheme(),
-      home: inGame ? const TableScreen() : const SetupScreen(),
+      home: inGame
+          ? const TableScreen()
+          : inLobby
+          ? const LobbyScreen()
+          : const SetupScreen(),
     );
   }
 }

@@ -429,6 +429,66 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get difficultyHard => '困难';
+
+  @override
+  String get playWithFriends => '和朋友一起玩';
+
+  @override
+  String get yourName => '你的名字';
+
+  @override
+  String playerDefaultName(int number) {
+    return '玩家 $number';
+  }
+
+  @override
+  String get hostGame => '创建游戏';
+
+  @override
+  String get joinGame => '加入游戏';
+
+  @override
+  String get nearbyGames => '附近的游戏';
+
+  @override
+  String get lanHint => '所有手机必须连接同一 Wi-Fi 或其中一部手机的热点。出现提示时，请允许访问本地网络。';
+
+  @override
+  String get waitingForPlayers => '正在等待其他玩家';
+
+  @override
+  String waitingForHost(String name) {
+    return '由谁开始游戏：$name';
+  }
+
+  @override
+  String get leaveGame => '离开游戏';
+
+  @override
+  String get lanVersionMismatch => '各手机的游戏版本不同，请更新。';
+
+  @override
+  String get lanFull => '游戏人数已满';
+
+  @override
+  String get lanInProgress => '游戏已经开始';
+
+  @override
+  String get lanConnectFailed => '无法连接';
+
+  @override
+  String get lanHostGone => '与房主的连接已结束';
+
+  @override
+  String waitingForReturn(String name) {
+    return '连接中断：$name';
+  }
+
+  @override
+  String get reconnecting => '连接中断，正在重新连接';
+
+  @override
+  String get botsFillSeats => '空位由机器人补上';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -856,4 +916,64 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get difficultyHard => '困難';
+
+  @override
+  String get playWithFriends => '和朋友一起玩';
+
+  @override
+  String get yourName => '你的名字';
+
+  @override
+  String playerDefaultName(int number) {
+    return '玩家 $number';
+  }
+
+  @override
+  String get hostGame => '建立遊戲';
+
+  @override
+  String get joinGame => '加入遊戲';
+
+  @override
+  String get nearbyGames => '附近的遊戲';
+
+  @override
+  String get lanHint => '所有手機必須連接同一個 Wi-Fi 或其中一支手機的熱點。出現提示時，請允許存取區域網路。';
+
+  @override
+  String get waitingForPlayers => '正在等待其他玩家';
+
+  @override
+  String waitingForHost(String name) {
+    return '由誰開始遊戲：$name';
+  }
+
+  @override
+  String get leaveGame => '離開遊戲';
+
+  @override
+  String get lanVersionMismatch => '各手機的遊戲版本不同，請更新。';
+
+  @override
+  String get lanFull => '遊戲人數已滿';
+
+  @override
+  String get lanInProgress => '遊戲已經開始';
+
+  @override
+  String get lanConnectFailed => '無法連線';
+
+  @override
+  String get lanHostGone => '與房主的連線已結束';
+
+  @override
+  String waitingForReturn(String name) {
+    return '連線中斷：$name';
+  }
+
+  @override
+  String get reconnecting => '連線中斷，正在重新連線';
+
+  @override
+  String get botsFillSeats => '空位由機器人補上';
 }

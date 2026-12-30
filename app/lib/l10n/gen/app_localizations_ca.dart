@@ -435,4 +435,66 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Difícil';
+
+  @override
+  String get playWithFriends => 'Juga amb amics';
+
+  @override
+  String get yourName => 'El teu nom';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Jugador $number';
+  }
+
+  @override
+  String get hostGame => 'Crea una partida';
+
+  @override
+  String get joinGame => 'Uneix-te a una partida';
+
+  @override
+  String get nearbyGames => 'Partides properes';
+
+  @override
+  String get lanHint =>
+      'Tots els telèfons han d\'estar a la mateixa Wi-Fi o al punt d\'accés d\'un d\'ells. Permet l\'accés a la xarxa local quan t\'ho demani.';
+
+  @override
+  String get waitingForPlayers => 'Esperant més jugadors';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Comença la partida: $name';
+  }
+
+  @override
+  String get leaveGame => 'Surt de la partida';
+
+  @override
+  String get lanVersionMismatch =>
+      'Els telèfons tenen versions diferents del joc. Actualitzeu-lo.';
+
+  @override
+  String get lanFull => 'La partida és plena';
+
+  @override
+  String get lanInProgress => 'La partida ja ha començat';
+
+  @override
+  String get lanConnectFailed => 'No s\'ha pogut connectar';
+
+  @override
+  String get lanHostGone => 'S\'ha acabat la connexió amb l\'amfitrió';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Connexió perduda: $name';
+  }
+
+  @override
+  String get reconnecting => 'Connexió perduda, reconnectant';
+
+  @override
+  String get botsFillSeats => 'Els bots ocupen els llocs lliures';
 }

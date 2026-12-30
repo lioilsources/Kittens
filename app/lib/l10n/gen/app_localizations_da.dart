@@ -433,4 +433,66 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Svær';
+
+  @override
+  String get playWithFriends => 'Spil med venner';
+
+  @override
+  String get yourName => 'Dit navn';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Spiller $number';
+  }
+
+  @override
+  String get hostGame => 'Opret et spil';
+
+  @override
+  String get joinGame => 'Deltag i et spil';
+
+  @override
+  String get nearbyGames => 'Spil i nærheden';
+
+  @override
+  String get lanHint =>
+      'Alle telefoner skal være på samme Wi-Fi eller på en af telefonernes hotspot. Tillad adgang til det lokale netværk, når du bliver spurgt.';
+
+  @override
+  String get waitingForPlayers => 'Venter på flere spillere';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Starter spillet: $name';
+  }
+
+  @override
+  String get leaveGame => 'Forlad spillet';
+
+  @override
+  String get lanVersionMismatch =>
+      'Telefonerne har forskellige versioner af spillet. Opdater det.';
+
+  @override
+  String get lanFull => 'Spillet er fuldt';
+
+  @override
+  String get lanInProgress => 'Spillet er allerede i gang';
+
+  @override
+  String get lanConnectFailed => 'Kunne ikke oprette forbindelse';
+
+  @override
+  String get lanHostGone => 'Forbindelsen til værten er afsluttet';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Forbindelsen tabt: $name';
+  }
+
+  @override
+  String get reconnecting => 'Forbindelsen tabt, forbinder igen';
+
+  @override
+  String get botsFillSeats => 'Botter tager de ledige pladser';
 }

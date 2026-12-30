@@ -178,12 +178,14 @@ Jedna aplikace, `LoopbackTransport`, N hráčů v jednom procesu. Já ovládám 
 - [ ] balanc přes CLI sim
 
 **Fáze 3 – hra mezi telefony** (návrh v §9)
-- [ ] 3a: MatchMatching jako knihovna (dnes je to appka bez veřejného API), LAN backend, tag verze
+- [x] 3a: MatchMatching jako knihovna `match_matching_lobby` v0.1.0, LAN backend
 - [x] 3a: JSON pro `PlayerView` a `HostEnvelope`, události filtrované podle hráče
-- [ ] 3a: verze protokolu v handshaku
-- [ ] 3a: `LobbyTransport` + lobby (založit, připojit, připraven, jméno, avatar, boti na volná místa)
-- [ ] 3a: clock sync, latency injector, reconnect s resyncem celého stavu
-- [ ] 3a: oprávnění k místní síti na obou platformách a obrazovka, co dělat po odmítnutí
+- [x] 3a: verze protokolu v handshaku (`lanProtocolVersion` v `app/lib/lan/messages.dart`; zvednout při každé nekompatibilní změně zpráv)
+- [x] 3a: lobby (založit, připojit, jméno, boti na volná místa). Tlačítko „připraven“ nahradil odpočet 3 s před hrou i po každé pauze
+- [ ] avatar hráče (s nastavením hráče ve fázi 4)
+- [x] 3a: clock sync, umělá latence v testech, reconnect s resyncem celého stavu
+- [x] 3a: oprávnění k místní síti (iOS; Android ho chce až od `targetSdk` 37) a rada v lobby. iOS neumí odmítnutí zjistit, proto je rada vidět pořád
+- [ ] záloha přes QR kód s adresou hosta (sítě, které blokují hledání)
 - [ ] 3a: test iPhone + Android na Wi-Fi i na hotspotu
 - [ ] 3b: bez Wi-Fi: Multipeer (iPhone–iPhone) a Nearby (Android–Android), nativní kód jako plugin
 
@@ -220,6 +222,7 @@ Bez účtů, bez serveru, bez internetu. Jeden telefon je host (drží engine), 
 - **Hráč cestu nevybírá.** Vidí jeden seznam her v okolí, appka hledá všemi dostupnými cestami.
   Když jsou v místnosti obě platformy bez Wi-Fi, poradí zapnout hotspot.
 - **Celá partie jede jednou cestou.** Host nemíchá LAN a Multipeer hráče v jednom lobby.
+- **Pauza:** zastaví i spustí ji kdokoli, platí pro všechny.
 - **Základ je MatchMatching:** nalezení, handshake, seznam hráčů, reconnect i RTT už umí a má testy.
   Protokol se nepíše znovu, herní zprávy se vezou v něm.
 - **Hledání na iOS jen přes mDNS.** UDP broadcast a multicast chtějí zvláštní oprávnění od Applu.

@@ -43,7 +43,7 @@ void main() {
     await tester.tap(find.text('Hrát'));
     await tester.pump();
     await tester.pump();
-    final host = container.read(sessionProvider)!.host;
+    final host = container.read(sessionProvider)!.host!;
     expect(
       host.latest.seats.values
           .where((s) => s.id != 'p1')
@@ -66,7 +66,7 @@ void main() {
     await tester.pump();
     await tester.tap(find.text('Začít'));
     await tester.pump();
-    final host = container.read(sessionProvider)!.host;
+    final host = container.read(sessionProvider)!.host!;
     expect(host.latest.paused, isFalse);
 
     await tester.tap(find.byIcon(Icons.pause));

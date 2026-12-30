@@ -432,4 +432,66 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Moeilijk';
+
+  @override
+  String get playWithFriends => 'Speel met vrienden';
+
+  @override
+  String get yourName => 'Je naam';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Speler $number';
+  }
+
+  @override
+  String get hostGame => 'Spel maken';
+
+  @override
+  String get joinGame => 'Meedoen aan een spel';
+
+  @override
+  String get nearbyGames => 'Spellen in de buurt';
+
+  @override
+  String get lanHint =>
+      'Alle telefoons moeten op dezelfde wifi zitten of op de hotspot van een van de telefoons. Sta toegang tot het lokale netwerk toe als erom wordt gevraagd.';
+
+  @override
+  String get waitingForPlayers => 'Wachten op meer spelers';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Start het spel: $name';
+  }
+
+  @override
+  String get leaveGame => 'Spel verlaten';
+
+  @override
+  String get lanVersionMismatch =>
+      'De telefoons hebben verschillende versies van het spel. Werk het bij.';
+
+  @override
+  String get lanFull => 'Het spel is vol';
+
+  @override
+  String get lanInProgress => 'Het spel is al bezig';
+
+  @override
+  String get lanConnectFailed => 'Verbinden is niet gelukt';
+
+  @override
+  String get lanHostGone => 'De verbinding met de host is beëindigd';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Verbinding verbroken: $name';
+  }
+
+  @override
+  String get reconnecting => 'Verbinding verbroken, opnieuw verbinden';
+
+  @override
+  String get botsFillSeats => 'Bots nemen de vrije plaatsen in';
 }

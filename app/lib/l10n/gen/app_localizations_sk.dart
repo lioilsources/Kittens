@@ -433,4 +433,66 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Ťažká';
+
+  @override
+  String get playWithFriends => 'Hrať s priateľmi';
+
+  @override
+  String get yourName => 'Tvoje meno';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Hráč $number';
+  }
+
+  @override
+  String get hostGame => 'Založiť hru';
+
+  @override
+  String get joinGame => 'Pripojiť sa k hre';
+
+  @override
+  String get nearbyGames => 'Hry v okolí';
+
+  @override
+  String get lanHint =>
+      'Všetky telefóny musia byť na rovnakej Wi-Fi alebo na hotspote jedného z nich. Povoľ prístup k lokálnej sieti, keď sa telefón opýta.';
+
+  @override
+  String get waitingForPlayers => 'Čakáme na ďalších hráčov';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Hru spúšťa: $name';
+  }
+
+  @override
+  String get leaveGame => 'Odísť z hry';
+
+  @override
+  String get lanVersionMismatch =>
+      'Telefóny majú rôzne verzie hry. Aktualizujte ju.';
+
+  @override
+  String get lanFull => 'Hra je plná';
+
+  @override
+  String get lanInProgress => 'Hra už beží';
+
+  @override
+  String get lanConnectFailed => 'Pripojenie sa nepodarilo';
+
+  @override
+  String get lanHostGone => 'Spojenie so zakladateľom hry sa skončilo';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Vypadlo spojenie: $name';
+  }
+
+  @override
+  String get reconnecting => 'Spojenie vypadlo, pripájam znova';
+
+  @override
+  String get botsFillSeats => 'Voľné miesta obsadia boti';
 }

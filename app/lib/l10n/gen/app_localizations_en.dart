@@ -432,4 +432,66 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Hard';
+
+  @override
+  String get playWithFriends => 'Play with friends';
+
+  @override
+  String get yourName => 'Your name';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Player $number';
+  }
+
+  @override
+  String get hostGame => 'Host a game';
+
+  @override
+  String get joinGame => 'Join a game';
+
+  @override
+  String get nearbyGames => 'Games nearby';
+
+  @override
+  String get lanHint =>
+      'All phones must be on the same Wi-Fi or on one phone\'s hotspot. Allow local network access when asked.';
+
+  @override
+  String get waitingForPlayers => 'Waiting for more players';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Starting the game: $name';
+  }
+
+  @override
+  String get leaveGame => 'Leave game';
+
+  @override
+  String get lanVersionMismatch =>
+      'The phones have different versions of the game. Please update it.';
+
+  @override
+  String get lanFull => 'The game is full';
+
+  @override
+  String get lanInProgress => 'The game is already running';
+
+  @override
+  String get lanConnectFailed => 'Could not connect';
+
+  @override
+  String get lanHostGone => 'The connection to the host has ended';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Connection lost: $name';
+  }
+
+  @override
+  String get reconnecting => 'Connection lost, reconnecting';
+
+  @override
+  String get botsFillSeats => 'Bots take the free seats';
 }

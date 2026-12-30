@@ -1,0 +1,281 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "NSLocalNetworkUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يبحث Doutnák عن هواتف أصدقائك على الشبكة المحلية لتلعبوا معًا."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "একসঙ্গে খেলার জন্য Doutnák লোকাল নেটওয়ার্কে আপনার বন্ধুদের ফোন খোঁজে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák busca els telèfons dels teus amics a la xarxa local per jugar plegats."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák hledá v místní síti telefony přátel, se kterými chceš hrát."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák leder efter dine venners telefoner på det lokale netværk, så I kan spille sammen."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák sucht im lokalen Netzwerk nach den Handys deiner Freunde, damit ihr zusammen spielen könnt."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Doutnák αναζητά τα τηλέφωνα των φίλων σου στο τοπικό δίκτυο για να παίξετε μαζί."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák looks for your friends' phones on the local network so you can play together."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák busca en la red local los teléfonos de tus amigos para que podáis jugar juntos."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák etsii kavereidesi puhelimia paikallisverkosta, jotta voitte pelata yhdessä."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák cherche les téléphones de tes amis sur le réseau local pour jouer ensemble."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "સાથે રમવા માટે Doutnák લોકલ નેટવર્ક પર તમારા મિત્રોના ફોન શોધે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák מחפש ברשת המקומית את הטלפונים של החברים שלך כדי לשחק יחד."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "साथ खेलने के लिए Doutnák लोकल नेटवर्क पर आपके दोस्तों के फ़ोन खोजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák na lokalnoj mreži traži telefone tvojih prijatelja kako biste igrali zajedno."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Doutnák a barátaid telefonját keresi a helyi hálózaton, hogy együtt játszhassatok."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák mencari ponsel temanmu di jaringan lokal agar kalian bisa bermain bersama."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák cerca i telefoni dei tuoi amici sulla rete locale per giocare insieme."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnákは、一緒に遊ぶ友だちのスマホをローカルネットワークで探します。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಒಟ್ಟಿಗೆ ಆಡಲು Doutnák ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸ್ನೇಹಿತರ ಫೋನ್‌ಗಳನ್ನು ಹುಡುಕುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák이 함께 플레이할 친구의 휴대폰을 로컬 네트워크에서 찾습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ഒരുമിച്ച് കളിക്കാൻ Doutnák ലോക്കൽ നെറ്റ്‌വർക്കിൽ കൂട്ടുകാരുടെ ഫോണുകൾ തിരയുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एकत्र खेळण्यासाठी Doutnák लोकल नेटवर्कवर तुमच्या मित्रांचे फोन शोधते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák mencari telefon rakan anda pada rangkaian setempat supaya anda boleh bermain bersama."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák leter etter vennenes telefoner på det lokale nettverket, så dere kan spille sammen."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák zoekt de telefoons van je vrienden op het lokale netwerk, zodat jullie samen kunnen spelen."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଏକାଠି ଖେଳିବା ପାଇଁ Doutnák ଲୋକାଲ୍ ନେଟୱର୍କରେ ଆପଣଙ୍କ ସାଙ୍ଗମାନଙ୍କ ଫୋନ୍ ଖୋଜେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਇਕੱਠੇ ਖੇਡਣ ਲਈ Doutnák ਲੋਕਲ ਨੈੱਟਵਰਕ 'ਤੇ ਤੁਹਾਡੇ ਦੋਸਤਾਂ ਦੇ ਫ਼ੋਨ ਲੱਭਦਾ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák szuka w sieci lokalnej telefonów znajomych, aby można było grać razem."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Doutnák procura os celulares dos seus amigos na rede local para vocês jogarem juntos."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Doutnák procura os telemóveis dos teus amigos na rede local para poderem jogar juntos."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák caută telefoanele prietenilor tăi în rețeaua locală ca să puteți juca împreună."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák ищет в локальной сети телефоны друзей, чтобы вы могли играть вместе."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák hľadá v lokálnej sieti telefóny priateľov, s ktorými chceš hrať."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák v lokalnem omrežju išče telefone tvojih prijateljev, da lahko igrate skupaj."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák letar efter dina vänners telefoner på det lokala nätverket så att ni kan spela tillsammans."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேர்ந்து விளையாட, Doutnák உள்ளூர் நெட்வொர்க்கில் உங்கள் நண்பர்களின் ஃபோன்களைத் தேடுகிறது."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "కలిసి ఆడటానికి Doutnák లోకల్ నెట్‌వర్క్‌లో మీ స్నేహితుల ఫోన్‌ల కోసం వెతుకుతుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák ค้นหาโทรศัพท์ของเพื่อนในเครือข่ายท้องถิ่นเพื่อให้เล่นด้วยกันได้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák, birlikte oynayabilmeniz için yerel ağda arkadaşlarının telefonlarını arar."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák шукає в локальній мережі телефони друзів, щоб ви могли грати разом."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساتھ کھیلنے کے لیے Doutnák مقامی نیٹ ورک پر آپ کے دوستوں کے فون تلاش کرتا ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák tìm điện thoại của bạn bè trên mạng cục bộ để các bạn chơi cùng nhau."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák 会在本地网络中查找朋友的手机，以便你们一起玩。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák 會在區域網路中尋找朋友的手機，讓你們一起玩。"
+          }
+        }
+      }
+    }
+  }
+}

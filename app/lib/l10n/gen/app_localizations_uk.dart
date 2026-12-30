@@ -434,4 +434,65 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Висока';
+
+  @override
+  String get playWithFriends => 'Грати з друзями';
+
+  @override
+  String get yourName => 'Твоє ім\'я';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Гравець $number';
+  }
+
+  @override
+  String get hostGame => 'Створити гру';
+
+  @override
+  String get joinGame => 'Приєднатися до гри';
+
+  @override
+  String get nearbyGames => 'Ігри поруч';
+
+  @override
+  String get lanHint =>
+      'Усі телефони мають бути в одній мережі Wi-Fi або підключені до точки доступу одного з них. Дозволь доступ до локальної мережі, коли телефон запитає.';
+
+  @override
+  String get waitingForPlayers => 'Чекаємо на інших гравців';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Гру запускає: $name';
+  }
+
+  @override
+  String get leaveGame => 'Вийти з гри';
+
+  @override
+  String get lanVersionMismatch => 'На телефонах різні версії гри. Оновіть її.';
+
+  @override
+  String get lanFull => 'У грі немає місць';
+
+  @override
+  String get lanInProgress => 'Гра вже триває';
+
+  @override
+  String get lanConnectFailed => 'Не вдалося підключитися';
+
+  @override
+  String get lanHostGone => 'З\'єднання з творцем гри завершено';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Зв\'язок втрачено: $name';
+  }
+
+  @override
+  String get reconnecting => 'Зв\'язок втрачено, підключаємося знову';
+
+  @override
+  String get botsFillSeats => 'Вільні місця займуть боти';
 }

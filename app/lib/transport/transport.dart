@@ -2,10 +2,14 @@ import 'package:fuse_core/fuse_core.dart';
 
 /// Client → host: a command from seat [playerId].
 final class ClientEnvelope {
-  const ClientEnvelope(this.playerId, this.command);
+  const ClientEnvelope(this.playerId, this.command, {this.maxBackdateMs = 0});
 
   final String playerId;
   final Command command;
+
+  /// How long the command may have been on its way: the host accepts its
+  /// `clientTs` that far back, otherwise the arrival time counts.
+  final int maxBackdateMs;
 }
 
 /// Host → one client: what that seat may see now and the events since the

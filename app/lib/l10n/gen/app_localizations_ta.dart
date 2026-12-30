@@ -434,4 +434,67 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get difficultyHard => 'கடினம்';
+
+  @override
+  String get playWithFriends => 'நண்பர்களுடன் விளையாடுங்கள்';
+
+  @override
+  String get yourName => 'உங்கள் பெயர்';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'ஆட்டக்காரர் $number';
+  }
+
+  @override
+  String get hostGame => 'ஆட்டத்தை உருவாக்கு';
+
+  @override
+  String get joinGame => 'ஆட்டத்தில் சேர்';
+
+  @override
+  String get nearbyGames => 'அருகிலுள்ள ஆட்டங்கள்';
+
+  @override
+  String get lanHint =>
+      'எல்லா ஃபோன்களும் ஒரே Wi-Fi அல்லது ஒரு ஃபோனின் ஹாட்ஸ்பாட்டில் இருக்க வேண்டும். கேட்கும்போது உள்ளூர் நெட்வொர்க் அணுகலை அனுமதிக்கவும்.';
+
+  @override
+  String get waitingForPlayers =>
+      'மேலும் ஆட்டக்காரர்களுக்காகக் காத்திருக்கிறோம்';
+
+  @override
+  String waitingForHost(String name) {
+    return 'ஆட்டத்தைத் தொடங்குபவர்: $name';
+  }
+
+  @override
+  String get leaveGame => 'ஆட்டத்தை விட்டு வெளியேறு';
+
+  @override
+  String get lanVersionMismatch =>
+      'ஃபோன்களில் ஆட்டத்தின் வெவ்வேறு பதிப்புகள் உள்ளன. புதுப்பிக்கவும்.';
+
+  @override
+  String get lanFull => 'ஆட்டம் நிரம்பிவிட்டது';
+
+  @override
+  String get lanInProgress => 'ஆட்டம் ஏற்கனவே நடக்கிறது';
+
+  @override
+  String get lanConnectFailed => 'இணைக்க முடியவில்லை';
+
+  @override
+  String get lanHostGone => 'ஹோஸ்டுடனான இணைப்பு முடிந்தது';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'இணைப்பு துண்டிக்கப்பட்டது: $name';
+  }
+
+  @override
+  String get reconnecting => 'இணைப்பு துண்டிக்கப்பட்டது, மீண்டும் இணைக்கிறது';
+
+  @override
+  String get botsFillSeats => 'காலி இடங்களில் பாட்கள் ஆடும்';
 }

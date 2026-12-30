@@ -8,8 +8,11 @@ import 'package:fuse_core/fuse_core.dart';
 
 import '../../dev_tools.dart';
 import '../../l10n/l10n.dart';
+import '../../lan/lan_controller.dart';
+import '../../lan/lan_session.dart';
+import '../../lan/messages.dart';
 import '../../session/client_session.dart';
-import '../../session/host_session.dart';
+import '../../session/game_session.dart';
 import '../../session/puppet_session.dart';
 import '../../session/seat.dart';
 import '../../state/providers.dart';
@@ -21,6 +24,7 @@ import '../skin.dart';
 import '../texts.dart';
 import '../theme.dart';
 import 'deck_view.dart';
+import 'lan_overlay.dart';
 import 'puppet_bar.dart';
 import 'seat_avatar.dart';
 
@@ -60,10 +64,7 @@ class _TableScreenState extends ConsumerState<TableScreen> {
   }
 
   /// The clock must not burn lives while nobody can see the table.
-  void _pause() {
-    final host = ref.read(sessionProvider)?.host;
-    if (host != null && !host.state.isOver) host.pause();
-  }
+  void _pause() => ref.read(sessionProvider)?.pause();
 
   @override
   void dispose() {
@@ -212,9 +213,9 @@ class _TableScreenState extends ConsumerState<TableScreen> {
     }
   }
 
-  void _onHost(HostUpdate update) {
-    String name(String id) => update.state.player(id).name;
-    for (final e in update.events.reversed) {
+  void _updateCaption(ClientSnapshot snap) {
+    String name(String id) => snap.view.seat(id).name;
+    for (final e in snap.events.reversed) {
       final caption = captionFor(context.l10n, e, name);
       if (caption != null) {
         setState(() => _caption = caption);
@@ -229,12 +230,17 @@ class _TableScreenState extends ConsumerState<TableScreen> {
   Widget build(BuildContext context) {
     final session = ref.watch(sessionProvider);
     final host = ref.watch(hostProvider);
+    final lan = ref.watch(lanStatusProvider);
     final puppet = ref.watch(puppetProvider);
     final snapshot = ref.watch(viewProvider(puppet.viewAs));
 
     ref.listen(viewProvider(puppet.viewAs), (previous, next) {
       if (next != null && next.version != previous?.version) {
         _onSnapshot(next);
+        _updateCaption(next);
+        if (session is LanSession) {
+          reviewAfterLanGame(previous?.view, next.view);
+        }
       }
     });
     ref.listen(sessionProvider, (previous, next) {
@@ -247,13 +253,13 @@ class _TableScreenState extends ConsumerState<TableScreen> {
       });
     });
     ref.listen(hostProvider, (previous, next) {
-      if (next == null) return;
-      _onHost(next);
-      reviewAfterGame(previous, next);
+      if (next != null && session is PuppetSession) {
+        reviewAfterGame(previous, next);
+      }
     });
 
     final skin = SkinScope.of(context);
-    final devTools = ref.watch(devToolsProvider);
+    final devTools = ref.watch(devToolsProvider) && session is PuppetSession;
     return PopScope(
       canPop: false,
       // Android back pauses the game instead of closing the app.
@@ -280,11 +286,26 @@ class _TableScreenState extends ConsumerState<TableScreen> {
                 : null,
           ),
           child: SafeArea(
-            child: session == null || host == null || snapshot == null
+            child: session == null || snapshot == null
                 ? const Center(child: CircularProgressIndicator())
                 : LayoutBuilder(
-                    builder: (context, constraints) =>
-                        _table(session, host, snapshot, constraints.biggest),
+                    builder: (context, constraints) => _table(
+                      session,
+                      snapshot,
+                      constraints.biggest,
+                      lan: lan,
+                      paused: lan == null
+                          ? host?.paused ?? true
+                          : !lan.isRunning,
+                      modes:
+                          lan?.modes ??
+                          {
+                            for (final s
+                                in host?.seats.values ?? const <SeatConfig>[])
+                              s.id: s.mode,
+                          },
+                      devTools: devTools,
+                    ),
                   ),
           ),
         ),
@@ -293,11 +314,14 @@ class _TableScreenState extends ConsumerState<TableScreen> {
   }
 
   Widget _table(
-    PuppetSession session,
-    HostUpdate host,
+    GameSession session,
     ClientSnapshot snapshot,
-    Size size,
-  ) {
+    Size size, {
+    required LanStatus? lan,
+    required bool paused,
+    required Map<String, SeatMode> modes,
+    required bool devTools,
+  }) {
     final view = snapshot.view;
     final client = session.clients[view.myId]!;
     final width = size.width;
@@ -331,7 +355,7 @@ class _TableScreenState extends ConsumerState<TableScreen> {
     }
 
     final dragKind = _dragging?.kind;
-    final running = !host.paused && !view.isOver;
+    final running = !paused && !view.isOver;
     int pending(String id) => view.pendingLosses
         .where((l) => l.playerId == id)
         .fold(0, (sum, l) => sum + l.amount);
@@ -363,7 +387,7 @@ class _TableScreenState extends ConsumerState<TableScreen> {
               child: SeatAvatar(
                 key: _seatKey(others[i].id),
                 seat: others[i],
-                mode: host.seats[others[i].id]?.mode ?? SeatMode.bot,
+                mode: modes[others[i].id] ?? SeatMode.human,
                 maxLives: view.rules.startLives,
                 onTurn: !view.isOver && view.turn.playerId == others[i].id,
                 highlighted: _highlightSeat(others[i], view),
@@ -431,7 +455,7 @@ class _TableScreenState extends ConsumerState<TableScreen> {
             view: view,
             client: client,
             pendingLoss: pending(view.myId),
-            mode: host.seats[view.myId]?.mode ?? SeatMode.human,
+            mode: modes[view.myId] ?? SeatMode.human,
           ),
         ),
         Positioned.fill(
@@ -450,7 +474,7 @@ class _TableScreenState extends ConsumerState<TableScreen> {
             shakeToken: _shakeToken,
           ),
         ),
-        if (ref.watch(devToolsProvider))
+        if (devTools)
           const Positioned(top: 0, left: 0, right: 0, child: PuppetBar())
         else if (running)
           PositionedDirectional(
@@ -471,24 +495,29 @@ class _TableScreenState extends ConsumerState<TableScreen> {
               child: Center(child: _Toast(text: _toast!)),
             ),
           ),
-        if (!_started && host.paused && !view.isOver)
+        if (lan != null && !lan.isRunning && !view.isOver)
+          Positioned.fill(
+            child: LanOverlay(
+              status: lan,
+              onResume: session.resume,
+              onQuit: ref.read(sessionProvider.notifier).quit,
+            ),
+          ),
+        if (lan == null && !_started && paused && !view.isOver)
           Positioned.fill(
             child: _StartOverlay(
               title: session.title ?? 'Doutnák',
               description: session.description,
               onStart: () {
                 setState(() => _started = true);
-                session.host.resume();
+                session.resume();
               },
             ),
           ),
-        if (_started &&
-            host.paused &&
-            !view.isOver &&
-            !ref.watch(devToolsProvider))
+        if (lan == null && _started && paused && !view.isOver && !devTools)
           Positioned.fill(
             child: _PauseOverlay(
-              onResume: session.host.resume,
+              onResume: session.resume,
               onQuit: ref.read(sessionProvider.notifier).quit,
             ),
           ),
@@ -743,11 +772,13 @@ class _GameOverOverlay extends ConsumerWidget {
 
   final String? winner;
   final bool iWon;
-  final PuppetSession session;
+  final GameSession session;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final notifier = ref.read(sessionProvider.notifier);
+    final s = session;
+    final hostName = s is LanGuestSession ? s.hostName : null;
     return ColoredBox(
       color: Palette.tableDeep.withValues(alpha: 0.9),
       child: Center(
@@ -775,12 +806,17 @@ class _GameOverOverlay extends ConsumerWidget {
                   onPressed: notifier.playAgain,
                   child: Text(context.l10n.playAgain),
                 ),
+              if (hostName != null)
+                Text(
+                  context.l10n.waitingForHost(hostName),
+                  textAlign: TextAlign.center,
+                ),
               const SizedBox(height: 8),
-              if (ref.watch(devToolsProvider))
+              if (ref.watch(devToolsProvider) && session.host != null)
                 OutlinedButton(
                   onPressed: () async {
                     await Clipboard.setData(
-                      ClipboardData(text: session.host.replay.encode()),
+                      ClipboardData(text: session.host!.replay.encode()),
                     );
                     if (context.mounted) {
                       ScaffoldMessenger.of(context).showSnackBar(
@@ -792,7 +828,11 @@ class _GameOverOverlay extends ConsumerWidget {
                 ),
               TextButton(
                 onPressed: notifier.quit,
-                child: Text(context.l10n.gameSettings),
+                child: Text(
+                  hostName == null
+                      ? context.l10n.gameSettings
+                      : context.l10n.leaveGame,
+                ),
               ),
             ],
           ),

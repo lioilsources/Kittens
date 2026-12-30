@@ -433,4 +433,66 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Težka';
+
+  @override
+  String get playWithFriends => 'Igraj s prijatelji';
+
+  @override
+  String get yourName => 'Tvoje ime';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Igralec $number';
+  }
+
+  @override
+  String get hostGame => 'Ustvari igro';
+
+  @override
+  String get joinGame => 'Pridruži se igri';
+
+  @override
+  String get nearbyGames => 'Igre v bližini';
+
+  @override
+  String get lanHint =>
+      'Vsi telefoni morajo biti v istem omrežju Wi-Fi ali na dostopni točki enega od njih. Dovoli dostop do lokalnega omrežja, ko telefon vpraša.';
+
+  @override
+  String get waitingForPlayers => 'Čakamo na druge igralce';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Igro začne: $name';
+  }
+
+  @override
+  String get leaveGame => 'Zapusti igro';
+
+  @override
+  String get lanVersionMismatch =>
+      'Telefoni imajo različne različice igre. Posodobite jo.';
+
+  @override
+  String get lanFull => 'Igra je polna';
+
+  @override
+  String get lanInProgress => 'Igra že poteka';
+
+  @override
+  String get lanConnectFailed => 'Povezava ni uspela';
+
+  @override
+  String get lanHostGone => 'Povezava z gostiteljem se je končala';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Povezava prekinjena: $name';
+  }
+
+  @override
+  String get reconnecting => 'Povezava prekinjena, znova povezujem';
+
+  @override
+  String get botsFillSeats => 'Prosta mesta zasedejo boti';
 }

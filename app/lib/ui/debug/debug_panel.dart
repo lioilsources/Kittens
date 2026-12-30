@@ -6,6 +6,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fuse_core/fuse_core.dart';
 
 import '../../l10n/l10n.dart';
+import '../../session/puppet_session.dart';
 import '../../session/scenario.dart';
 import '../../session/seat.dart';
 import '../../state/providers.dart';
@@ -73,7 +74,7 @@ class _DebugPanelState extends ConsumerState<DebugPanel> {
     final session = ref.watch(sessionProvider);
     final update = ref.watch(hostProvider);
     final puppet = ref.watch(puppetProvider);
-    if (session == null || update == null) return const Drawer();
+    if (session is! PuppetSession || update == null) return const Drawer();
     final host = session.host;
     final state = update.state;
     final giveTo = _giveTo ?? puppet.viewAs;

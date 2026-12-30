@@ -432,4 +432,66 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Sulit';
+
+  @override
+  String get playWithFriends => 'Main dengan teman';
+
+  @override
+  String get yourName => 'Namamu';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Pemain $number';
+  }
+
+  @override
+  String get hostGame => 'Buat permainan';
+
+  @override
+  String get joinGame => 'Gabung permainan';
+
+  @override
+  String get nearbyGames => 'Permainan di sekitar';
+
+  @override
+  String get lanHint =>
+      'Semua ponsel harus terhubung ke Wi-Fi yang sama atau hotspot salah satu ponsel. Izinkan akses jaringan lokal saat diminta.';
+
+  @override
+  String get waitingForPlayers => 'Menunggu pemain lain';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Yang memulai permainan: $name';
+  }
+
+  @override
+  String get leaveGame => 'Keluar dari permainan';
+
+  @override
+  String get lanVersionMismatch =>
+      'Versi permainan di ponsel berbeda. Perbarui dulu.';
+
+  @override
+  String get lanFull => 'Permainan sudah penuh';
+
+  @override
+  String get lanInProgress => 'Permainan sudah berjalan';
+
+  @override
+  String get lanConnectFailed => 'Gagal terhubung';
+
+  @override
+  String get lanHostGone => 'Koneksi ke tuan rumah berakhir';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Koneksi terputus: $name';
+  }
+
+  @override
+  String get reconnecting => 'Koneksi terputus, menyambung kembali';
+
+  @override
+  String get botsFillSeats => 'Bot mengisi tempat kosong';
 }

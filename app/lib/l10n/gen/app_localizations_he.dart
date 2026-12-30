@@ -432,4 +432,66 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get difficultyHard => 'קשה';
+
+  @override
+  String get playWithFriends => 'משחק עם חברים';
+
+  @override
+  String get yourName => 'השם שלך';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'שחקן $number';
+  }
+
+  @override
+  String get hostGame => 'יצירת משחק';
+
+  @override
+  String get joinGame => 'הצטרפות למשחק';
+
+  @override
+  String get nearbyGames => 'משחקים בסביבה';
+
+  @override
+  String get lanHint =>
+      'כל הטלפונים צריכים להיות באותה רשת Wi-Fi או בנקודה חמה של אחד מהם. אשרו גישה לרשת המקומית כשתופיע בקשה.';
+
+  @override
+  String get waitingForPlayers => 'ממתינים לשחקנים נוספים';
+
+  @override
+  String waitingForHost(String name) {
+    return 'המשחק יתחיל על ידי: $name';
+  }
+
+  @override
+  String get leaveGame => 'יציאה מהמשחק';
+
+  @override
+  String get lanVersionMismatch =>
+      'בטלפונים מותקנות גרסאות שונות של המשחק. עדכנו אותו.';
+
+  @override
+  String get lanFull => 'המשחק מלא';
+
+  @override
+  String get lanInProgress => 'המשחק כבר התחיל';
+
+  @override
+  String get lanConnectFailed => 'החיבור נכשל';
+
+  @override
+  String get lanHostGone => 'החיבור למארח הסתיים';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'החיבור אבד: $name';
+  }
+
+  @override
+  String get reconnecting => 'החיבור אבד, מתחברים מחדש';
+
+  @override
+  String get botsFillSeats => 'בוטים תופסים את המקומות הפנויים';
 }

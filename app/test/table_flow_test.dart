@@ -53,7 +53,7 @@ void main() {
     tester,
   ) async {
     final container = await _startTable(tester, _scenario(['R5']));
-    final host = container.read(sessionProvider)!.host;
+    final host = container.read(sessionProvider)!.host!;
     final card = host.state.player('p1').hand.lastWhere((c) => c.code == 'R5');
 
     await tester.drag(
@@ -77,7 +77,7 @@ void main() {
     tester,
   ) async {
     final container = await _startTable(tester, _scenario(['R5']));
-    final host = container.read(sessionProvider)!.host;
+    final host = container.read(sessionProvider)!.host!;
     final card = host.state.player('p1').hand.lastWhere((c) => c.code == 'R5');
 
     await tester.drag(
@@ -94,7 +94,7 @@ void main() {
 
   testWidgets('Odpal dropped on an avatar targets that player', (tester) async {
     final container = await _startTable(tester, _scenario(['DETONATE']));
-    final host = container.read(sessionProvider)!.host
+    final host = container.read(sessionProvider)!.host!
       ..debug(const DebugSetBomb(fuse: 2, serverTs: 0));
     await tester.pump();
     final card = host.state

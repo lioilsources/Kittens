@@ -432,4 +432,66 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Svår';
+
+  @override
+  String get playWithFriends => 'Spela med vänner';
+
+  @override
+  String get yourName => 'Ditt namn';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Spelare $number';
+  }
+
+  @override
+  String get hostGame => 'Skapa ett spel';
+
+  @override
+  String get joinGame => 'Gå med i ett spel';
+
+  @override
+  String get nearbyGames => 'Spel i närheten';
+
+  @override
+  String get lanHint =>
+      'Alla telefoner måste vara på samma Wi-Fi eller på en av telefonernas internetdelning. Tillåt åtkomst till det lokala nätverket när du blir tillfrågad.';
+
+  @override
+  String get waitingForPlayers => 'Väntar på fler spelare';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Startar spelet: $name';
+  }
+
+  @override
+  String get leaveGame => 'Lämna spelet';
+
+  @override
+  String get lanVersionMismatch =>
+      'Telefonerna har olika versioner av spelet. Uppdatera det.';
+
+  @override
+  String get lanFull => 'Spelet är fullt';
+
+  @override
+  String get lanInProgress => 'Spelet är redan igång';
+
+  @override
+  String get lanConnectFailed => 'Det gick inte att ansluta';
+
+  @override
+  String get lanHostGone => 'Anslutningen till värden har avslutats';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Anslutningen bröts: $name';
+  }
+
+  @override
+  String get reconnecting => 'Anslutningen bröts, ansluter igen';
+
+  @override
+  String get botsFillSeats => 'Botar tar de lediga platserna';
 }

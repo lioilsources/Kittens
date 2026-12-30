@@ -8,6 +8,7 @@ import 'package:ol1n_liveops/ol1n_liveops.dart';
 
 import '../../dev_tools.dart';
 import '../../l10n/l10n.dart';
+import '../../lan/lan_controller.dart';
 import '../../session/puppet_session.dart';
 import '../../session/scenario.dart';
 import '../../session/seat.dart';
@@ -258,6 +259,18 @@ class _SetupScreenState extends ConsumerState<SetupScreen> {
                   ),
                   child: Text(
                     context.l10n.play,
+                    style: const TextStyle(fontSize: 18),
+                  ),
+                ),
+                const SizedBox(height: 10),
+                OutlinedButton.icon(
+                  onPressed: ref.read(lanProvider.notifier).openMenu,
+                  style: OutlinedButton.styleFrom(
+                    padding: const EdgeInsets.symmetric(vertical: 18),
+                  ),
+                  icon: const Icon(Icons.wifi),
+                  label: Text(
+                    context.l10n.playWithFriends,
                     style: const TextStyle(fontSize: 18),
                   ),
                 ),

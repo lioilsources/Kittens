@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:fuse_core/fuse_core.dart';
 
@@ -37,6 +38,7 @@ final class HostSession {
     double speed = 1.0,
     this.startPaused = true,
     this.botSeed = 0,
+    this.deadlineGraceMs,
     int Function()? realMicros,
   }) : clock = ScaledClock(
          realMicros: realMicros,
@@ -58,6 +60,10 @@ final class HostSession {
   late final HostLoop loop;
 
   final int botSeed;
+
+  /// Extra real time before a deadline fires, so that a throw made in time
+  /// on another phone can still arrive.
+  final int Function()? deadlineGraceMs;
   final Map<String, SeatConfig> _seats;
   final _updates = StreamController<HostUpdate>.broadcast();
   StreamSubscription<ClientEnvelope>? _incoming;
@@ -96,7 +102,10 @@ final class HostSession {
       _ => null, // clients never send timer or debug commands
     };
     if (owner != envelope.playerId) return;
-    _apply(loop.submit(command, clock.nowMs));
+    final now = clock.nowMs;
+    final claimed = command.clientTs ?? now;
+    final at = math.min(now, math.max(claimed, now - envelope.maxBackdateMs));
+    _apply(loop.submit(command, at));
   }
 
   void _apply(List<HostStep> steps) {
@@ -115,7 +124,8 @@ final class HostSession {
     final next = loop.peek();
     if (next == null) return;
     final gameDelay = next.at - clock.nowMs;
-    final realMs = gameDelay <= 0 ? 0 : (gameDelay / clock.speed).ceil();
+    var realMs = gameDelay <= 0 ? 0 : (gameDelay / clock.speed).ceil();
+    if (next.command is TimerExpired) realMs += deadlineGraceMs?.call() ?? 0;
     _timer = Timer(Duration(milliseconds: realMs), () {
       _timer = null;
       if (!_disposed) _apply(loop.advanceTo(clock.nowMs));
@@ -137,6 +147,16 @@ final class HostSession {
     }
     _emit(events);
   }
+
+  /// The current view again, for a player who comes back.
+  void resend(String playerId) => transport.send(
+    playerId,
+    HostEnvelope(
+      view: PlayerView.of(loop.state, playerId),
+      events: const [],
+      version: _version,
+    ),
+  );
 
   void _emit(List<GameEvent> events) {
     _latest = HostUpdate(

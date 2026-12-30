@@ -434,4 +434,66 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Difícil';
+
+  @override
+  String get playWithFriends => 'Jugar con amigos';
+
+  @override
+  String get yourName => 'Tu nombre';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Jugador $number';
+  }
+
+  @override
+  String get hostGame => 'Crear partida';
+
+  @override
+  String get joinGame => 'Unirse a una partida';
+
+  @override
+  String get nearbyGames => 'Partidas cercanas';
+
+  @override
+  String get lanHint =>
+      'Todos los teléfonos deben estar en la misma Wi-Fi o en el punto de acceso de uno de ellos. Permite el acceso a la red local cuando se te pida.';
+
+  @override
+  String get waitingForPlayers => 'Esperando a más jugadores';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Inicia la partida: $name';
+  }
+
+  @override
+  String get leaveGame => 'Salir de la partida';
+
+  @override
+  String get lanVersionMismatch =>
+      'Los teléfonos tienen versiones distintas del juego. Actualizadlo.';
+
+  @override
+  String get lanFull => 'La partida está llena';
+
+  @override
+  String get lanInProgress => 'La partida ya ha empezado';
+
+  @override
+  String get lanConnectFailed => 'No se pudo conectar';
+
+  @override
+  String get lanHostGone => 'Ha terminado la conexión con el anfitrión';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Conexión perdida: $name';
+  }
+
+  @override
+  String get reconnecting => 'Conexión perdida, reconectando';
+
+  @override
+  String get botsFillSeats => 'Los bots ocupan los sitios libres';
 }

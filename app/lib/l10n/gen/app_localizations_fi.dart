@@ -433,4 +433,66 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Vaikea';
+
+  @override
+  String get playWithFriends => 'Pelaa kavereiden kanssa';
+
+  @override
+  String get yourName => 'Nimesi';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Pelaaja $number';
+  }
+
+  @override
+  String get hostGame => 'Luo peli';
+
+  @override
+  String get joinGame => 'Liity peliin';
+
+  @override
+  String get nearbyGames => 'Pelit lähellä';
+
+  @override
+  String get lanHint =>
+      'Kaikkien puhelinten on oltava samassa Wi-Fi-verkossa tai yhden puhelimen yhteyspisteessä. Salli pääsy paikallisverkkoon, kun sitä kysytään.';
+
+  @override
+  String get waitingForPlayers => 'Odotetaan lisää pelaajia';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Pelin aloittaa: $name';
+  }
+
+  @override
+  String get leaveGame => 'Poistu pelistä';
+
+  @override
+  String get lanVersionMismatch =>
+      'Puhelimissa on eri versiot pelistä. Päivittäkää se.';
+
+  @override
+  String get lanFull => 'Peli on täynnä';
+
+  @override
+  String get lanInProgress => 'Peli on jo käynnissä';
+
+  @override
+  String get lanConnectFailed => 'Yhteyden muodostus epäonnistui';
+
+  @override
+  String get lanHostGone => 'Yhteys pelin luojaan päättyi';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Yhteys katkesi: $name';
+  }
+
+  @override
+  String get reconnecting => 'Yhteys katkesi, yhdistetään uudelleen';
+
+  @override
+  String get botsFillSeats => 'Botit täyttävät vapaat paikat';
 }

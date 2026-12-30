@@ -435,4 +435,66 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get difficultyHard => 'Greu';
+
+  @override
+  String get playWithFriends => 'Joacă cu prietenii';
+
+  @override
+  String get yourName => 'Numele tău';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'Jucătorul $number';
+  }
+
+  @override
+  String get hostGame => 'Creează un joc';
+
+  @override
+  String get joinGame => 'Intră într-un joc';
+
+  @override
+  String get nearbyGames => 'Jocuri în apropiere';
+
+  @override
+  String get lanHint =>
+      'Toate telefoanele trebuie să fie pe același Wi-Fi sau pe hotspotul unuia dintre ele. Permite accesul la rețeaua locală când ți se cere.';
+
+  @override
+  String get waitingForPlayers => 'Așteptăm alți jucători';
+
+  @override
+  String waitingForHost(String name) {
+    return 'Pornește jocul: $name';
+  }
+
+  @override
+  String get leaveGame => 'Ieși din joc';
+
+  @override
+  String get lanVersionMismatch =>
+      'Telefoanele au versiuni diferite ale jocului. Actualizați-l.';
+
+  @override
+  String get lanFull => 'Jocul este plin';
+
+  @override
+  String get lanInProgress => 'Jocul a început deja';
+
+  @override
+  String get lanConnectFailed => 'Conectarea nu a reușit';
+
+  @override
+  String get lanHostGone => 'Conexiunea cu gazda s-a încheiat';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'Conexiune pierdută: $name';
+  }
+
+  @override
+  String get reconnecting => 'Conexiune pierdută, reconectare';
+
+  @override
+  String get botsFillSeats => 'Boții ocupă locurile libere';
 }

@@ -7,6 +7,7 @@ environment:
   sdk: ^3.12.2
 
 dependencies:
+  clock: ^1.1.2
   flutter:
     sdk: flutter
   flutter_localizations:
@@ -15,6 +16,13 @@ dependencies:
   fuse_core:
     path: ../fuse_core
   intl: any
+  # Lobby and connection between phones on one Wi-Fi.
+  match_matching_lobby:
+    git:
+      url: https://github.com/lioilsources/MatchMatching.git
+      path: packages/match_matching_lobby
+      ref: v0.1.0
+  wakelock_plus: ^1.6.0
   shared_preferences: ^2.5.6
   # Shared review prompt rules (one limit for every ol1n app).
   ol1n_liveops:

@@ -1,8 +1,8 @@
 # Doutnák: Třaskavá zvířátka
 
 Doutnák: mobilní speed karetní hra s bombami a doutnákem. Rozhoduje rychlost hodu
-správné karty, tahy mají časový limit, hraje se na životy. Chystá se hra mezi telefony na stejné
-Wi-Fi, bez účtů a serverů, iPhone s Androidem.
+správné karty, tahy mají časový limit, hraje se na životy. Hraje se proti botům, nebo mezi telefony
+na stejné Wi-Fi, bez účtů a serverů, iPhone s Androidem.
 
 Značka je **Doutnák**, v obchodech „Doutnák: Třaskavá zvířátka“; část za dvojtečkou se překládá. Repo a balíček (`com.ol1n.kittens`) zůstávají pod původním pracovním názvem.
 

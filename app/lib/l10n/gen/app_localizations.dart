@@ -891,6 +891,114 @@ abstract class AppLocalizations {
   /// In cs, this message translates to:
   /// **'Těžká'**
   String get difficultyHard;
+
+  /// No description provided for @playWithFriends.
+  ///
+  /// In cs, this message translates to:
+  /// **'Hrát s přáteli'**
+  String get playWithFriends;
+
+  /// No description provided for @yourName.
+  ///
+  /// In cs, this message translates to:
+  /// **'Tvoje jméno'**
+  String get yourName;
+
+  /// Name of a player who typed none.
+  ///
+  /// In cs, this message translates to:
+  /// **'Hráč {number}'**
+  String playerDefaultName(int number);
+
+  /// No description provided for @hostGame.
+  ///
+  /// In cs, this message translates to:
+  /// **'Založit hru'**
+  String get hostGame;
+
+  /// No description provided for @joinGame.
+  ///
+  /// In cs, this message translates to:
+  /// **'Připojit se ke hře'**
+  String get joinGame;
+
+  /// No description provided for @nearbyGames.
+  ///
+  /// In cs, this message translates to:
+  /// **'Hry v okolí'**
+  String get nearbyGames;
+
+  /// Shown in the lobby of a game between phones on one Wi-Fi.
+  ///
+  /// In cs, this message translates to:
+  /// **'Všechny telefony musí být na stejné Wi-Fi nebo na hotspotu jednoho z nich. Povol přístup k místní síti, až se telefon zeptá.'**
+  String get lanHint;
+
+  /// No description provided for @waitingForPlayers.
+  ///
+  /// In cs, this message translates to:
+  /// **'Čekáme na další hráče'**
+  String get waitingForPlayers;
+
+  /// Lobby: the named person will start the game.
+  ///
+  /// In cs, this message translates to:
+  /// **'Hru spouští: {name}'**
+  String waitingForHost(String name);
+
+  /// No description provided for @leaveGame.
+  ///
+  /// In cs, this message translates to:
+  /// **'Odejít ze hry'**
+  String get leaveGame;
+
+  /// No description provided for @lanVersionMismatch.
+  ///
+  /// In cs, this message translates to:
+  /// **'Telefony mají různé verze hry. Aktualizujte ji.'**
+  String get lanVersionMismatch;
+
+  /// No description provided for @lanFull.
+  ///
+  /// In cs, this message translates to:
+  /// **'Hra je plná'**
+  String get lanFull;
+
+  /// No description provided for @lanInProgress.
+  ///
+  /// In cs, this message translates to:
+  /// **'Hra už běží'**
+  String get lanInProgress;
+
+  /// No description provided for @lanConnectFailed.
+  ///
+  /// In cs, this message translates to:
+  /// **'Připojení se nepovedlo'**
+  String get lanConnectFailed;
+
+  /// The phone that created the game is gone.
+  ///
+  /// In cs, this message translates to:
+  /// **'Spojení se zakladatelem hry skončilo'**
+  String get lanHostGone;
+
+  /// The named player lost the connection; the game waits for a few seconds.
+  ///
+  /// In cs, this message translates to:
+  /// **'Vypadlo spojení: {name}'**
+  String waitingForReturn(String name);
+
+  /// No description provided for @reconnecting.
+  ///
+  /// In cs, this message translates to:
+  /// **'Spojení vypadlo, připojuji znovu'**
+  String get reconnecting;
+
+  /// No description provided for @botsFillSeats.
+  ///
+  /// In cs, this message translates to:
+  /// **'Volná místa obsadí boti'**
+  String get botsFillSeats;
 }
 
 class _AppLocalizationsDelegate

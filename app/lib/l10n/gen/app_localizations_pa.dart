@@ -432,4 +432,66 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get difficultyHard => 'ਔਖਾ';
+
+  @override
+  String get playWithFriends => 'ਦੋਸਤਾਂ ਨਾਲ ਖੇਡੋ';
+
+  @override
+  String get yourName => 'ਤੁਹਾਡਾ ਨਾਮ';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'ਖਿਡਾਰੀ $number';
+  }
+
+  @override
+  String get hostGame => 'ਖੇਡ ਬਣਾਓ';
+
+  @override
+  String get joinGame => 'ਖੇਡ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ';
+
+  @override
+  String get nearbyGames => 'ਨੇੜੇ ਦੀਆਂ ਖੇਡਾਂ';
+
+  @override
+  String get lanHint =>
+      'ਸਾਰੇ ਫ਼ੋਨ ਇੱਕੋ Wi-Fi ਜਾਂ ਕਿਸੇ ਇੱਕ ਫ਼ੋਨ ਦੇ ਹੌਟਸਪੌਟ \'ਤੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ। ਪੁੱਛੇ ਜਾਣ \'ਤੇ ਲੋਕਲ ਨੈੱਟਵਰਕ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।';
+
+  @override
+  String get waitingForPlayers => 'ਹੋਰ ਖਿਡਾਰੀਆਂ ਦੀ ਉਡੀਕ';
+
+  @override
+  String waitingForHost(String name) {
+    return 'ਖੇਡ ਸ਼ੁਰੂ ਕਰਨਗੇ: $name';
+  }
+
+  @override
+  String get leaveGame => 'ਖੇਡ ਛੱਡੋ';
+
+  @override
+  String get lanVersionMismatch =>
+      'ਫ਼ੋਨਾਂ ਵਿੱਚ ਖੇਡ ਦੇ ਵੱਖ-ਵੱਖ ਵਰਜਨ ਹਨ। ਅੱਪਡੇਟ ਕਰੋ।';
+
+  @override
+  String get lanFull => 'ਖੇਡ ਭਰ ਗਈ ਹੈ';
+
+  @override
+  String get lanInProgress => 'ਖੇਡ ਪਹਿਲਾਂ ਹੀ ਚੱਲ ਰਹੀ ਹੈ';
+
+  @override
+  String get lanConnectFailed => 'ਕਨੈਕਟ ਨਹੀਂ ਹੋ ਸਕਿਆ';
+
+  @override
+  String get lanHostGone => 'ਹੋਸਟ ਨਾਲ ਕਨੈਕਸ਼ਨ ਖ਼ਤਮ ਹੋ ਗਿਆ';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'ਕਨੈਕਸ਼ਨ ਟੁੱਟਿਆ: $name';
+  }
+
+  @override
+  String get reconnecting => 'ਕਨੈਕਸ਼ਨ ਟੁੱਟਿਆ, ਮੁੜ ਜੁੜ ਰਿਹਾ ਹੈ';
+
+  @override
+  String get botsFillSeats => 'ਖਾਲੀ ਥਾਵਾਂ ਬੋਟ ਭਰਨਗੇ';
 }

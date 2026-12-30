@@ -432,4 +432,66 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get difficultyHard => 'ಕಠಿಣ';
+
+  @override
+  String get playWithFriends => 'ಸ್ನೇಹಿತರೊಂದಿಗೆ ಆಡಿ';
+
+  @override
+  String get yourName => 'ನಿಮ್ಮ ಹೆಸರು';
+
+  @override
+  String playerDefaultName(int number) {
+    return 'ಆಟಗಾರ $number';
+  }
+
+  @override
+  String get hostGame => 'ಆಟ ರಚಿಸಿ';
+
+  @override
+  String get joinGame => 'ಆಟಕ್ಕೆ ಸೇರಿ';
+
+  @override
+  String get nearbyGames => 'ಹತ್ತಿರದ ಆಟಗಳು';
+
+  @override
+  String get lanHint =>
+      'ಎಲ್ಲಾ ಫೋನ್‌ಗಳು ಒಂದೇ Wi-Fi ಅಥವಾ ಒಂದು ಫೋನ್‌ನ ಹಾಟ್‌ಸ್ಪಾಟ್‌ನಲ್ಲಿರಬೇಕು. ಕೇಳಿದಾಗ ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ.';
+
+  @override
+  String get waitingForPlayers => 'ಇನ್ನಷ್ಟು ಆಟಗಾರರಿಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ';
+
+  @override
+  String waitingForHost(String name) {
+    return 'ಆಟ ಪ್ರಾರಂಭಿಸುವವರು: $name';
+  }
+
+  @override
+  String get leaveGame => 'ಆಟದಿಂದ ಹೊರಬನ್ನಿ';
+
+  @override
+  String get lanVersionMismatch =>
+      'ಫೋನ್‌ಗಳಲ್ಲಿ ಆಟದ ಬೇರೆ ಬೇರೆ ಆವೃತ್ತಿಗಳಿವೆ. ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.';
+
+  @override
+  String get lanFull => 'ಆಟ ಭರ್ತಿಯಾಗಿದೆ';
+
+  @override
+  String get lanInProgress => 'ಆಟ ಈಗಾಗಲೇ ನಡೆಯುತ್ತಿದೆ';
+
+  @override
+  String get lanConnectFailed => 'ಸಂಪರ್ಕಿಸಲು ಆಗಲಿಲ್ಲ';
+
+  @override
+  String get lanHostGone => 'ಹೋಸ್ಟ್ ಜೊತೆಗಿನ ಸಂಪರ್ಕ ಮುಗಿದಿದೆ';
+
+  @override
+  String waitingForReturn(String name) {
+    return 'ಸಂಪರ್ಕ ಕಡಿತವಾಯಿತು: $name';
+  }
+
+  @override
+  String get reconnecting => 'ಸಂಪರ್ಕ ಕಡಿತವಾಯಿತು, ಮತ್ತೆ ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ';
+
+  @override
+  String get botsFillSeats => 'ಖಾಲಿ ಸ್ಥಾನಗಳಲ್ಲಿ ಬಾಟ್‌ಗಳು ಆಡುತ್ತವೆ';
 }
