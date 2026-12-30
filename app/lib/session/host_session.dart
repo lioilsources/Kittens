@@ -130,7 +130,7 @@ final class HostSession {
         p.id,
         HostEnvelope(
           view: PlayerView.of(s, p.id),
-          events: events,
+          events: eventsFor(events, p.id),
           version: _version,
         ),
       );

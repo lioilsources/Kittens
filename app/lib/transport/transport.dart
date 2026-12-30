@@ -20,9 +20,24 @@ final class HostEnvelope {
   final PlayerView view;
   final List<GameEvent> events;
   final int version;
+
+  Map<String, Object?> toJson() => {
+    'view': view.toJson(),
+    'events': [for (final e in events) e.toJson()],
+    'version': version,
+  };
+
+  factory HostEnvelope.fromJson(Map<String, Object?> j) => HostEnvelope(
+    view: PlayerView.fromJson(j['view'] as Map<String, Object?>),
+    events: [
+      for (final e in j['events'] as List<Object?>)
+        GameEvent.fromJson(e as Map<String, Object?>),
+    ],
+    version: (j['version'] as num).toInt(),
+  );
 }
 
-/// Host side of the link. Loopback now, MultipeerConnectivity in phase 3.
+/// Host side of the link. Loopback now, the local network in phase 3.
 abstract interface class HostTransport {
   Stream<ClientEnvelope> get incoming;
 
