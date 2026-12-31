@@ -93,11 +93,35 @@ jobs:
           retention-days: 7
 
   build-ios-debug:
-    name: iOS Debug Build (Simulator)
-    runs-on: macos-15
+    name: iOS Debug Build
+    # On the self-hosted M2 when the repo has vars.IOS_RUNNER: hosted macOS runners can
+    # queue until GitHub cancels the job. The repo is public, so pull requests from forks
+    # never run there. Own branches are built by their push, not again by the pull request.
+    # It only compiles for a device; simulators run only on the MacBook.
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ${{ fromJSON(github.event_name == 'push' && vars.IOS_RUNNER || '"macos-15"') }}
+    timeout-minutes: 90
     needs: test
+    # One runner, so a newer commit replaces the build of an older one.
+    concurrency:
+      group: ios-debug-${{ github.event_name }}-${{ github.head_ref || github.ref }}
+      cancel-in-progress: true
 
     steps:
+      # As in release-ios.yml: Xcode through DEVELOPER_DIR, caches inside this runner
+      # instance instead of the Mac owner's home.
+      - name: Self-hosted environment
+        if: runner.environment == 'self-hosted'
+        env:
+          IOS_DEVELOPER_DIR: ${{ vars.IOS_DEVELOPER_DIR }}
+        run: |
+          DIR=${IOS_DEVELOPER_DIR:-${DEVELOPER_DIR:-}}
+          [ -x "$DIR/usr/bin/xcodebuild" ] || { echo "::error::No Xcode at '$DIR'"; exit 1; }
+          {
+            echo "DEVELOPER_DIR=$DIR"
+            echo "PUB_CACHE=$(dirname "$RUNNER_TEMP")/_cache/pub"
+          } >> "$GITHUB_ENV"
+
       - name: Checkout
         uses: actions/checkout@v5
 
@@ -106,7 +130,8 @@ jobs:
         with:
           flutter-version: '3.50.x'
           channel: stable
-          cache: true
+          # The SDK stays on the self-hosted disk; uploading it takes longer than the build.
+          cache: ${{ runner.environment != 'self-hosted' }}
 
       - name: Install dependencies
         working-directory: app

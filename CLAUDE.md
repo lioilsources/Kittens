@@ -19,6 +19,7 @@ flutter run --dart-define=FUSE_AUTOSTART=lan    # na dvou zařízeních: první 
 - `fuse_core/` – čistý Dart: model, engine, pravidla, boti, replay, CLI simulace (`bin/sim.dart`)
 - `app/` – Flutter aplikace: stůl, swipe, doutnák, puppet mode, DebugPanel, scénáře
 - `Prompts/` – plány fází (`00-PLAN_KITTENS.md`)
+- iOS v CI i release staví vlastní runner na M2 (proměnná repa `IOS_RUNNER`; bez ní runnery GitHubu). PR z forků na něj nesmí.
 
 ## Invarianty
 - Zprávy mezi telefony: nekompatibilní změna JSON zvedá `lanProtocolVersion` (`app/lib/lan/messages.dart`).
