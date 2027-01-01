@@ -456,7 +456,7 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Alle telefonene må være på samme Wi-Fi eller på mobilsonen til en av dem. Gi tilgang til det lokale nettverket når du blir spurt.';
+      'Telefonene finner hverandre selv uten Wi-Fi-nettverk: bare ha Wi-Fi og Bluetooth slått på. iPhone og Android sammen trenger samme Wi-Fi eller mobilsonen til en av telefonene. Gi tilgang når du blir spurt.';
 
   @override
   String get waitingForPlayers => 'Venter på flere spillere';

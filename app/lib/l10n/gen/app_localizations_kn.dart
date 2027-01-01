@@ -455,7 +455,7 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'ಎಲ್ಲಾ ಫೋನ್‌ಗಳು ಒಂದೇ Wi-Fi ಅಥವಾ ಒಂದು ಫೋನ್‌ನ ಹಾಟ್‌ಸ್ಪಾಟ್‌ನಲ್ಲಿರಬೇಕು. ಕೇಳಿದಾಗ ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ.';
+      'Wi-Fi ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲದಿದ್ದರೂ ಫೋನ್‌ಗಳು ಒಂದನ್ನೊಂದು ಹುಡುಕಿಕೊಳ್ಳುತ್ತವೆ: Wi-Fi ಮತ್ತು Bluetooth ಆನ್ ಆಗಿದ್ದರೆ ಸಾಕು. iPhone ಮತ್ತು Android ಒಟ್ಟಿಗೆ ಆಡಲು ಒಂದೇ Wi-Fi ಅಥವಾ ಒಂದು ಫೋನ್‌ನ ಹಾಟ್‌ಸ್ಪಾಟ್ ಬೇಕು. ಕೇಳಿದಾಗ ಅನುಮತಿ ನೀಡಿ.';
 
   @override
   String get waitingForPlayers => 'ಇನ್ನಷ್ಟು ಆಟಗಾರರಿಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ';

@@ -456,7 +456,7 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Svi telefoni moraju biti na istom Wi-Fiju ili na pristupnoj točki jednog od njih. Dopusti pristup lokalnoj mreži kad te telefon pita.';
+      'Telefoni se pronalaze i bez Wi-Fi mreže: dovoljno je da su Wi-Fi i Bluetooth uključeni. iPhone i Android zajedno trebaju isti Wi-Fi ili pristupnu točku jednog od njih. Dopusti pristup kad te telefon pita.';
 
   @override
   String get waitingForPlayers => 'Čekamo još igrača';

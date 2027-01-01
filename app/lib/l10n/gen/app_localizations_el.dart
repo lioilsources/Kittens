@@ -458,7 +458,7 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Όλα τα τηλέφωνα πρέπει να είναι στο ίδιο Wi-Fi ή στο hotspot ενός από αυτά. Επίτρεψε την πρόσβαση στο τοπικό δίκτυο όταν ζητηθεί.';
+      'Τα τηλέφωνα βρίσκονται μεταξύ τους και χωρίς δίκτυο Wi-Fi: αρκεί να έχετε ενεργά το Wi-Fi και το Bluetooth. iPhone και Android μαζί χρειάζονται το ίδιο Wi-Fi ή το hotspot ενός από τα τηλέφωνα. Επίτρεψε την πρόσβαση όταν ζητηθεί.';
 
   @override
   String get waitingForPlayers => 'Αναμονή για άλλους παίκτες';

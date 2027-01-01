@@ -456,7 +456,7 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Vsi telefoni morajo biti v istem omrežju Wi-Fi ali na dostopni točki enega od njih. Dovoli dostop do lokalnega omrežja, ko telefon vpraša.';
+      'Telefoni se najdejo tudi brez omrežja Wi-Fi: dovolj je, da sta vklopljena Wi-Fi in Bluetooth. iPhone in Android skupaj potrebujeta isto omrežje Wi-Fi ali dostopno točko enega od njiju. Dovoli dostop, ko telefon vpraša.';
 
   @override
   String get waitingForPlayers => 'Čakamo na druge igralce';

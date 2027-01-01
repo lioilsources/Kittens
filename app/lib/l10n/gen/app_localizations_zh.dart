@@ -451,7 +451,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get nearbyGames => '附近的游戏';
 
   @override
-  String get lanHint => '所有手机必须连接同一 Wi-Fi 或其中一部手机的热点。出现提示时，请允许访问本地网络。';
+  String get lanHint =>
+      '没有 Wi-Fi 网络，手机也能找到彼此：只需打开 Wi-Fi 和蓝牙。iPhone 与 Android 一起玩时，需要连接同一 Wi-Fi 或其中一部手机的热点。出现提示时，请允许访问。';
 
   @override
   String get waitingForPlayers => '正在等待其他玩家';
@@ -938,7 +939,8 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get nearbyGames => '附近的遊戲';
 
   @override
-  String get lanHint => '所有手機必須連接同一個 Wi-Fi 或其中一支手機的熱點。出現提示時，請允許存取區域網路。';
+  String get lanHint =>
+      '沒有 Wi-Fi 網路，手機也能找到彼此：只要開啟 Wi-Fi 和藍牙。iPhone 與 Android 一起玩時，需要連接同一個 Wi-Fi 或其中一支手機的熱點。出現提示時，請允許存取。';
 
   @override
   String get waitingForPlayers => '正在等待其他玩家';

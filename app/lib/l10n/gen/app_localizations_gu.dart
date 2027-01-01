@@ -454,7 +454,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'બધા ફોન એક જ Wi-Fi અથવા કોઈ એક ફોનના હૉટસ્પૉટ પર હોવા જોઈએ. પૂછવામાં આવે ત્યારે લોકલ નેટવર્કની મંજૂરી આપો.';
+      'Wi-Fi નેટવર્ક વિના પણ ફોન એકબીજાને શોધી લે છે: ફક્ત Wi-Fi અને Bluetooth ચાલુ રાખો. iPhone અને Android સાથે રમવા માટે એક જ Wi-Fi અથવા કોઈ એક ફોનનું હૉટસ્પૉટ જોઈએ. પૂછવામાં આવે ત્યારે મંજૂરી આપો.';
 
   @override
   String get waitingForPlayers => 'વધુ ખેલાડીઓની રાહ જોવાય છે';

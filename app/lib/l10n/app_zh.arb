@@ -124,7 +124,7 @@
   "hostGame": "创建游戏",
   "joinGame": "加入游戏",
   "nearbyGames": "附近的游戏",
-  "lanHint": "所有手机必须连接同一 Wi-Fi 或其中一部手机的热点。出现提示时，请允许访问本地网络。",
+  "lanHint": "没有 Wi-Fi 网络，手机也能找到彼此：只需打开 Wi-Fi 和蓝牙。iPhone 与 Android 一起玩时，需要连接同一 Wi-Fi 或其中一部手机的热点。出现提示时，请允许访问。",
   "waitingForPlayers": "正在等待其他玩家",
   "waitingForHost": "由谁开始游戏：{name}",
   "leaveGame": "离开游戏",

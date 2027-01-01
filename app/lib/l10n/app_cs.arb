@@ -175,7 +175,7 @@
   "hostGame": "Založit hru",
   "joinGame": "Připojit se ke hře",
   "nearbyGames": "Hry v okolí",
-  "lanHint": "Všechny telefony musí být na stejné Wi-Fi nebo na hotspotu jednoho z nich. Povol přístup k místní síti, až se telefon zeptá.",
+  "lanHint": "Telefony se najdou i bez Wi-Fi sítě, stačí mít zapnutou Wi-Fi a Bluetooth. iPhone s Androidem potřebují stejnou Wi-Fi nebo hotspot jednoho z nich. Povol přístup, až se telefon zeptá.",
   "@lanHint": {"description": "Shown in the lobby of a game between phones on one Wi-Fi."},
   "waitingForPlayers": "Čekáme na další hráče",
   "waitingForHost": "Hru spouští: {name}",

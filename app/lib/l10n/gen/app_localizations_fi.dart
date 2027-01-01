@@ -456,7 +456,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Kaikkien puhelinten on oltava samassa Wi-Fi-verkossa tai yhden puhelimen yhteyspisteessä. Salli pääsy paikallisverkkoon, kun sitä kysytään.';
+      'Puhelimet löytävät toisensa ilman Wi-Fi-verkkoakin: pidä vain Wi-Fi ja Bluetooth päällä. iPhone ja Android yhdessä tarvitsevat saman Wi-Fi-verkon tai toisen puhelimen yhteyspisteen. Salli pääsy, kun sitä kysytään.';
 
   @override
   String get waitingForPlayers => 'Odotetaan lisää pelaajia';

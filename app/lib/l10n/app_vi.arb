@@ -124,7 +124,7 @@
   "hostGame": "Tạo trò chơi",
   "joinGame": "Tham gia trò chơi",
   "nearbyGames": "Trò chơi gần đây",
-  "lanHint": "Tất cả điện thoại phải dùng chung Wi-Fi hoặc điểm phát sóng của một máy. Hãy cho phép truy cập mạng cục bộ khi được hỏi.",
+  "lanHint": "Các điện thoại tìm thấy nhau ngay cả khi không có mạng Wi-Fi: chỉ cần bật Wi-Fi và Bluetooth. iPhone và Android chơi cùng nhau cần chung Wi-Fi hoặc điểm phát sóng của một máy. Hãy cho phép truy cập khi được hỏi.",
   "waitingForPlayers": "Đang chờ thêm người chơi",
   "waitingForHost": "Người bắt đầu trò chơi: {name}",
   "leaveGame": "Rời trò chơi",

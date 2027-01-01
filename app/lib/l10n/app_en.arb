@@ -124,7 +124,7 @@
   "hostGame": "Host a game",
   "joinGame": "Join a game",
   "nearbyGames": "Games nearby",
-  "lanHint": "All phones must be on the same Wi-Fi or on one phone's hotspot. Allow local network access when asked.",
+  "lanHint": "Phones find each other even without a Wi-Fi network: just keep Wi-Fi and Bluetooth on. iPhone and Android together need the same Wi-Fi or one phone's hotspot. Allow access when asked.",
   "waitingForPlayers": "Waiting for more players",
   "waitingForHost": "Starting the game: {name}",
   "leaveGame": "Leave game",

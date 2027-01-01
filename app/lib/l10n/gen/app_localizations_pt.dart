@@ -458,7 +458,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Todos os celulares precisam estar no mesmo Wi-Fi ou no ponto de acesso de um deles. Permita o acesso à rede local quando for solicitado.';
+      'Os celulares se encontram mesmo sem rede Wi-Fi: basta deixar o Wi-Fi e o Bluetooth ligados. iPhone e Android juntos precisam do mesmo Wi-Fi ou do ponto de acesso de um deles. Permita o acesso quando for solicitado.';
 
   @override
   String get waitingForPlayers => 'Esperando mais jogadores';
@@ -953,7 +953,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get lanHint =>
-      'Todos os telemóveis têm de estar na mesma rede Wi-Fi ou no hotspot de um deles. Permite o acesso à rede local quando for pedido.';
+      'Os telemóveis encontram-se mesmo sem rede Wi-Fi: basta ter o Wi-Fi e o Bluetooth ligados. iPhone e Android juntos precisam da mesma rede Wi-Fi ou do hotspot de um deles. Permite o acesso quando for pedido.';
 
   @override
   String get waitingForPlayers => 'À espera de mais jogadores';

@@ -458,7 +458,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Toate telefoanele trebuie să fie pe același Wi-Fi sau pe hotspotul unuia dintre ele. Permite accesul la rețeaua locală când ți se cere.';
+      'Telefoanele se găsesc chiar și fără rețea Wi-Fi: e suficient să ai Wi-Fi și Bluetooth pornite. iPhone și Android împreună au nevoie de același Wi-Fi sau de hotspotul unuia dintre telefoane. Permite accesul când ți se cere.';
 
   @override
   String get waitingForPlayers => 'Așteptăm alți jucători';

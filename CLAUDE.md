@@ -4,7 +4,7 @@
 
 ## Účel
 Doutnák: Třaskavá zvířátka, mobilní speed karetní hra s bombami a doutnákem: rychlost hodu, časový limit tahu, hra na životy.
-Hra mezi telefony na stejné Wi-Fi, bez účtů a serverů (`app/lib/lan`, plán §9).
+Hra mezi telefony na stejné Wi-Fi i napřímo bez ní (knihovna MatchMatching), bez účtů a serverů (`app/lib/lan`, plán §9).
 
 ## Build a test
 ```

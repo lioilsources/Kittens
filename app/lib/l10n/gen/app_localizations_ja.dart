@@ -453,7 +453,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get lanHint =>
-      '全員のスマホを同じWi-Fi、または1台のテザリングに接続してください。確認が出たらローカルネットワークへのアクセスを許可してください。';
+      'Wi-Fiネットワークがなくても、Wi-FiとBluetoothをオンにしておけばスマホ同士が見つかります。iPhoneとAndroidで遊ぶときは、同じWi-Fiかどちらかのテザリングに接続してください。確認が出たらアクセスを許可してください。';
 
   @override
   String get waitingForPlayers => 'ほかのプレイヤーを待っています';

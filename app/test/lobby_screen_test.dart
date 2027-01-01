@@ -8,7 +8,7 @@ import 'package:fuse/main.dart';
 import 'package:fuse/session/seat.dart';
 import 'package:fuse/state/providers.dart';
 import 'package:fuse/ui/table/lan_overlay.dart';
-import 'package:match_matching_lobby/match_matching_lobby.dart';
+import 'package:match_matching_p2p/match_matching_p2p.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// The screen of one phone; the other one runs without a screen.

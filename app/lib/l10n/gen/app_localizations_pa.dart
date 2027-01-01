@@ -455,7 +455,7 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'ਸਾਰੇ ਫ਼ੋਨ ਇੱਕੋ Wi-Fi ਜਾਂ ਕਿਸੇ ਇੱਕ ਫ਼ੋਨ ਦੇ ਹੌਟਸਪੌਟ \'ਤੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ। ਪੁੱਛੇ ਜਾਣ \'ਤੇ ਲੋਕਲ ਨੈੱਟਵਰਕ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।';
+      'Wi-Fi ਨੈੱਟਵਰਕ ਤੋਂ ਬਿਨਾਂ ਵੀ ਫ਼ੋਨ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਲੱਭ ਲੈਂਦੇ ਹਨ: ਬੱਸ Wi-Fi ਅਤੇ Bluetooth ਚਾਲੂ ਰੱਖੋ। iPhone ਅਤੇ Android ਨੂੰ ਇਕੱਠੇ ਖੇਡਣ ਲਈ ਇੱਕੋ Wi-Fi ਜਾਂ ਕਿਸੇ ਇੱਕ ਫ਼ੋਨ ਦਾ ਹੌਟਸਪੌਟ ਚਾਹੀਦਾ ਹੈ। ਪੁੱਛੇ ਜਾਣ \'ਤੇ ਇਜਾਜ਼ਤ ਦਿਓ।';
 
   @override
   String get waitingForPlayers => 'ਹੋਰ ਖਿਡਾਰੀਆਂ ਦੀ ਉਡੀਕ';

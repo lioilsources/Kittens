@@ -5,7 +5,7 @@ import 'dart:math' as math;
 import 'package:clock/clock.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:match_matching_lobby/match_matching_lobby.dart';
+import 'package:match_matching_p2p/match_matching_p2p.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
 import '../session/seat.dart';
@@ -77,9 +77,8 @@ String cleanPlayerName(String raw) {
 
 final lobbyBackendProvider = Provider<LobbyBackend Function(LogBus log)>(
   (ref) =>
-      (log) => LanBackend(
+      (log) => P2pBackends.lanAndDirect(
         log: log,
-        mdns: BonsoirMdns(log: log),
         timings: LobbyTimings.mobileLan,
       ),
 );

@@ -124,7 +124,7 @@
   "hostGame": "Criar jogo",
   "joinGame": "Entrar num jogo",
   "nearbyGames": "Jogos por perto",
-  "lanHint": "Todos os telemóveis têm de estar na mesma rede Wi-Fi ou no hotspot de um deles. Permite o acesso à rede local quando for pedido.",
+  "lanHint": "Os telemóveis encontram-se mesmo sem rede Wi-Fi: basta ter o Wi-Fi e o Bluetooth ligados. iPhone e Android juntos precisam da mesma rede Wi-Fi ou do hotspot de um deles. Permite o acesso quando for pedido.",
   "waitingForPlayers": "À espera de mais jogadores",
   "waitingForHost": "Quem inicia o jogo: {name}",
   "leaveGame": "Sair do jogo",

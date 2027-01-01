@@ -455,7 +455,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Tüm telefonlar aynı Wi-Fi\'da ya da birinin erişim noktasında olmalı. Sorulduğunda yerel ağ erişimine izin ver.';
+      'Telefonlar Wi-Fi ağı olmadan da birbirini bulur: Wi-Fi ve Bluetooth açık olsun yeter. iPhone ve Android birlikte oynamak için aynı Wi-Fi\'a ya da telefonlardan birinin erişim noktasına ihtiyaç duyar. Sorulduğunda erişime izin ver.';
 
   @override
   String get waitingForPlayers => 'Başka oyuncular bekleniyor';
