@@ -124,7 +124,7 @@
   "hostGame": "Játék létrehozása",
   "joinGame": "Csatlakozás játékhoz",
   "nearbyGames": "Közeli játékok",
-  "lanHint": "Minden telefonnak ugyanazon a Wi-Fin vagy az egyik telefon hotspotján kell lennie. Engedélyezd a helyi hálózat elérését, amikor a telefon kéri.",
+  "lanHint": "A telefonok Wi-Fi-hálózat nélkül is megtalálják egymást: elég, ha a Wi-Fi és a Bluetooth be van kapcsolva. iPhone és Android együtt ugyanazt a Wi-Fit vagy az egyik telefon hotspotját igényli. Engedélyezd a hozzáférést, amikor a telefon kéri.",
   "waitingForPlayers": "Várakozás további játékosokra",
   "waitingForHost": "A játékot indítja: {name}",
   "leaveGame": "Kilépés a játékból",

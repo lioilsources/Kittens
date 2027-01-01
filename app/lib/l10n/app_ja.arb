@@ -124,7 +124,7 @@
   "hostGame": "ゲームを作成",
   "joinGame": "ゲームに参加",
   "nearbyGames": "近くのゲーム",
-  "lanHint": "全員のスマホを同じWi-Fi、または1台のテザリングに接続してください。確認が出たらローカルネットワークへのアクセスを許可してください。",
+  "lanHint": "Wi-Fiネットワークがなくても、Wi-FiとBluetoothをオンにしておけばスマホ同士が見つかります。iPhoneとAndroidで遊ぶときは、同じWi-Fiかどちらかのテザリングに接続してください。確認が出たらアクセスを許可してください。",
   "waitingForPlayers": "ほかのプレイヤーを待っています",
   "waitingForHost": "ゲームを開始する人：{name}",
   "leaveGame": "ゲームを抜ける",

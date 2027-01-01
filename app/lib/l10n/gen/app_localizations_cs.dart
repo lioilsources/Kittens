@@ -456,7 +456,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Všechny telefony musí být na stejné Wi-Fi nebo na hotspotu jednoho z nich. Povol přístup k místní síti, až se telefon zeptá.';
+      'Telefony se najdou i bez Wi-Fi sítě, stačí mít zapnutou Wi-Fi a Bluetooth. iPhone s Androidem potřebují stejnou Wi-Fi nebo hotspot jednoho z nich. Povol přístup, až se telefon zeptá.';
 
   @override
   String get waitingForPlayers => 'Čekáme na další hráče';

@@ -457,7 +457,7 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'எல்லா ஃபோன்களும் ஒரே Wi-Fi அல்லது ஒரு ஃபோனின் ஹாட்ஸ்பாட்டில் இருக்க வேண்டும். கேட்கும்போது உள்ளூர் நெட்வொர்க் அணுகலை அனுமதிக்கவும்.';
+      'Wi-Fi நெட்வொர்க் இல்லாமலும் ஃபோன்கள் ஒன்றையொன்று கண்டறியும்: Wi-Fi மற்றும் Bluetooth இயக்கத்தில் இருந்தால் போதும். iPhone-உம் Android-உம் சேர்ந்து விளையாட ஒரே Wi-Fi அல்லது ஒரு ஃபோனின் ஹாட்ஸ்பாட் தேவை. கேட்கும்போது அனுமதிக்கவும்.';
 
   @override
   String get waitingForPlayers =>

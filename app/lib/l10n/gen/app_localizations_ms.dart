@@ -456,7 +456,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Semua telefon mesti berada pada Wi-Fi yang sama atau hotspot salah satu telefon. Benarkan akses rangkaian setempat apabila diminta.';
+      'Telefon boleh mencari satu sama lain walaupun tanpa rangkaian Wi-Fi: hidupkan sahaja Wi-Fi dan Bluetooth. iPhone dan Android bersama-sama memerlukan Wi-Fi yang sama atau hotspot salah satu telefon. Benarkan akses apabila diminta.';
 
   @override
   String get waitingForPlayers => 'Menunggu pemain lain';

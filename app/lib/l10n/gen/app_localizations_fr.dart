@@ -458,7 +458,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Tous les téléphones doivent être sur le même Wi-Fi ou sur le partage de connexion de l\'un d\'eux. Autorise l\'accès au réseau local quand on te le demande.';
+      'Les téléphones se trouvent même sans réseau Wi-Fi : il suffit d\'activer le Wi-Fi et le Bluetooth. Pour jouer entre iPhone et Android, il faut le même Wi-Fi ou le partage de connexion de l\'un d\'eux. Autorise l\'accès quand on te le demande.';
 
   @override
   String get waitingForPlayers => 'En attente d\'autres joueurs';

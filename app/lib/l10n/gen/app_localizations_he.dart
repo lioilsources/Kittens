@@ -455,7 +455,7 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'כל הטלפונים צריכים להיות באותה רשת Wi-Fi או בנקודה חמה של אחד מהם. אשרו גישה לרשת המקומית כשתופיע בקשה.';
+      'הטלפונים מוצאים זה את זה גם בלי רשת Wi-Fi: מספיק ש-Wi-Fi ו-Bluetooth פועלים. כדי לשחק בין iPhone ל-Android צריך אותה רשת Wi-Fi או נקודה חמה של אחד הטלפונים. אשרו גישה כשתופיע בקשה.';
 
   @override
   String get waitingForPlayers => 'ממתינים לשחקנים נוספים';

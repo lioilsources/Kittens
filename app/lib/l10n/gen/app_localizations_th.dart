@@ -454,7 +454,7 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'โทรศัพท์ทุกเครื่องต้องอยู่ใน Wi-Fi เดียวกันหรือฮอตสปอตของเครื่องใดเครื่องหนึ่ง อนุญาตให้เข้าถึงเครือข่ายท้องถิ่นเมื่อระบบถาม';
+      'โทรศัพท์หากันเจอได้แม้ไม่มีเครือข่าย Wi-Fi เพียงเปิด Wi-Fi และ Bluetooth ไว้ หากเล่นระหว่าง iPhone กับ Android ต้องใช้ Wi-Fi เดียวกันหรือฮอตสปอตของเครื่องใดเครื่องหนึ่ง อนุญาตการเข้าถึงเมื่อระบบถาม';
 
   @override
   String get waitingForPlayers => 'กำลังรอผู้เล่นเพิ่ม';

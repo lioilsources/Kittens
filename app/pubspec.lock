@@ -325,14 +325,23 @@ packages:
     source: hosted
     version: "1.3.0"
   match_matching_lobby:
-    dependency: "direct main"
+    dependency: transitive
     description:
       path: "packages/match_matching_lobby"
-      ref: "v0.1.0"
-      resolved-ref: d070b07ad826b3aeb84427e6a7e0585079c340ae
+      ref: ce055fdc16fe81667bf0c67c5712c830f3c08f94
+      resolved-ref: ce055fdc16fe81667bf0c67c5712c830f3c08f94
       url: "https://github.com/lioilsources/MatchMatching.git"
     source: git
-    version: "0.1.0"
+    version: "0.2.3"
+  match_matching_p2p:
+    dependency: "direct main"
+    description:
+      path: "packages/match_matching_p2p"
+      ref: "v0.2.3"
+      resolved-ref: ce055fdc16fe81667bf0c67c5712c830f3c08f94
+      url: "https://github.com/lioilsources/MatchMatching.git"
+    source: git
+    version: "0.2.3"
   matcher:
     dependency: transitive
     description:

@@ -124,7 +124,7 @@
   "hostGame": "Spiel erstellen",
   "joinGame": "Spiel beitreten",
   "nearbyGames": "Spiele in der Nähe",
-  "lanHint": "Alle Handys müssen im selben WLAN oder im Hotspot eines der Handys sein. Erlaube den Zugriff auf das lokale Netzwerk, wenn du gefragt wirst.",
+  "lanHint": "Die Handys finden sich auch ohne WLAN-Netz: WLAN und Bluetooth müssen nur eingeschaltet sein. iPhone und Android zusammen brauchen dasselbe WLAN oder den Hotspot eines der Handys. Erlaube den Zugriff, wenn du gefragt wirst.",
   "waitingForPlayers": "Warten auf weitere Spieler",
   "waitingForHost": "Startet das Spiel: {name}",
   "leaveGame": "Spiel verlassen",

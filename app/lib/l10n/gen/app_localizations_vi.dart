@@ -454,7 +454,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Tất cả điện thoại phải dùng chung Wi-Fi hoặc điểm phát sóng của một máy. Hãy cho phép truy cập mạng cục bộ khi được hỏi.';
+      'Các điện thoại tìm thấy nhau ngay cả khi không có mạng Wi-Fi: chỉ cần bật Wi-Fi và Bluetooth. iPhone và Android chơi cùng nhau cần chung Wi-Fi hoặc điểm phát sóng của một máy. Hãy cho phép truy cập khi được hỏi.';
 
   @override
   String get waitingForPlayers => 'Đang chờ thêm người chơi';

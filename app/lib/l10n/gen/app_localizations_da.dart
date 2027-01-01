@@ -456,7 +456,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Alle telefoner skal være på samme Wi-Fi eller på en af telefonernes hotspot. Tillad adgang til det lokale netværk, når du bliver spurgt.';
+      'Telefonerne finder hinanden selv uden et Wi-Fi-netværk: bare hav Wi-Fi og Bluetooth slået til. iPhone og Android sammen kræver samme Wi-Fi eller en af telefonernes hotspot. Giv adgang, når du bliver spurgt.';
 
   @override
   String get waitingForPlayers => 'Venter på flere spillere';

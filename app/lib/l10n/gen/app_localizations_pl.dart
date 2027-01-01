@@ -458,7 +458,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Wszystkie telefony muszą być w tej samej sieci Wi-Fi lub na hotspocie jednego z nich. Zezwól na dostęp do sieci lokalnej, gdy telefon zapyta.';
+      'Telefony znajdą się nawet bez sieci Wi-Fi: wystarczy włączyć Wi-Fi i Bluetooth. iPhone i Android razem potrzebują tej samej sieci Wi-Fi lub hotspotu jednego z telefonów. Zezwól na dostęp, gdy telefon zapyta.';
 
   @override
   String get waitingForPlayers => 'Czekamy na kolejnych graczy';

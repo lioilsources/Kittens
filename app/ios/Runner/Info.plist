@@ -79,7 +79,11 @@
 	<key>NSBonjourServices</key>
 	<array>
 		<string>_matchmatching._tcp</string>
+		<string>_mm-direct._tcp</string>
+		<string>_mm-direct._udp</string>
 	</array>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Doutnák uses Bluetooth to find your friends’ phones so you can play together without Wi-Fi.</string>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>Doutnák looks for your friends’ phones on the local network so you can play together.</string>
 	<key>UIApplicationSceneManifest</key>

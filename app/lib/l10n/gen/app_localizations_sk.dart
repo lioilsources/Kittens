@@ -456,7 +456,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Všetky telefóny musia byť na rovnakej Wi-Fi alebo na hotspote jedného z nich. Povoľ prístup k lokálnej sieti, keď sa telefón opýta.';
+      'Telefóny sa nájdu aj bez Wi-Fi siete, stačí mať zapnutú Wi-Fi a Bluetooth. iPhone s Androidom potrebujú rovnakú Wi-Fi alebo hotspot jedného z nich. Povoľ prístup, keď sa telefón opýta.';
 
   @override
   String get waitingForPlayers => 'Čakáme na ďalších hráčov';

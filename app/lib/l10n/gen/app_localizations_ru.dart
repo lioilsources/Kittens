@@ -457,7 +457,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Все телефоны должны быть в одной сети Wi-Fi или подключены к точке доступа одного из них. Разреши доступ к локальной сети, когда телефон спросит.';
+      'Телефоны находят друг друга даже без сети Wi-Fi: достаточно включить Wi-Fi и Bluetooth. iPhone и Android вместе нужна одна сеть Wi-Fi или точка доступа одного из телефонов. Разреши доступ, когда телефон спросит.';
 
   @override
   String get waitingForPlayers => 'Ждём других игроков';

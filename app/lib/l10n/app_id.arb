@@ -124,7 +124,7 @@
   "hostGame": "Buat permainan",
   "joinGame": "Gabung permainan",
   "nearbyGames": "Permainan di sekitar",
-  "lanHint": "Semua ponsel harus terhubung ke Wi-Fi yang sama atau hotspot salah satu ponsel. Izinkan akses jaringan lokal saat diminta.",
+  "lanHint": "Ponsel bisa saling menemukan meski tanpa jaringan Wi-Fi: cukup nyalakan Wi-Fi dan Bluetooth. iPhone dan Android bersama-sama memerlukan Wi-Fi yang sama atau hotspot salah satu ponsel. Izinkan akses saat diminta.",
   "waitingForPlayers": "Menunggu pemain lain",
   "waitingForHost": "Yang memulai permainan: {name}",
   "leaveGame": "Keluar dari permainan",

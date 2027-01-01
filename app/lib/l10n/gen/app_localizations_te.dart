@@ -455,7 +455,7 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'అన్ని ఫోన్‌లు ఒకే Wi-Fi లేదా ఒక ఫోన్ హాట్‌స్పాట్‌లో ఉండాలి. అడిగినప్పుడు లోకల్ నెట్‌వర్క్‌కు అనుమతి ఇవ్వండి.';
+      'Wi-Fi నెట్‌వర్క్ లేకపోయినా ఫోన్‌లు ఒకదానినొకటి కనుగొంటాయి: Wi-Fi, Bluetooth ఆన్‌లో ఉంటే చాలు. iPhone, Android కలిసి ఆడాలంటే ఒకే Wi-Fi లేదా ఒక ఫోన్ హాట్‌స్పాట్ కావాలి. అడిగినప్పుడు అనుమతి ఇవ్వండి.';
 
   @override
   String get waitingForPlayers => 'మరింత మంది ఆటగాళ్ల కోసం వేచి ఉన్నాం';

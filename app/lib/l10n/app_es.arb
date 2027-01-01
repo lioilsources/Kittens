@@ -124,7 +124,7 @@
   "hostGame": "Crear partida",
   "joinGame": "Unirse a una partida",
   "nearbyGames": "Partidas cercanas",
-  "lanHint": "Todos los teléfonos deben estar en la misma Wi-Fi o en el punto de acceso de uno de ellos. Permite el acceso a la red local cuando se te pida.",
+  "lanHint": "Los teléfonos se encuentran incluso sin red Wi-Fi: basta con tener activados el Wi-Fi y el Bluetooth. Para jugar entre iPhone y Android hace falta la misma Wi-Fi o el punto de acceso de uno de ellos. Permite el acceso cuando se te pida.",
   "waitingForPlayers": "Esperando a más jugadores",
   "waitingForHost": "Inicia la partida: {name}",
   "leaveGame": "Salir de la partida",

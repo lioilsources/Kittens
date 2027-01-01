@@ -456,7 +456,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Minden telefonnak ugyanazon a Wi-Fin vagy az egyik telefon hotspotján kell lennie. Engedélyezd a helyi hálózat elérését, amikor a telefon kéri.';
+      'A telefonok Wi-Fi-hálózat nélkül is megtalálják egymást: elég, ha a Wi-Fi és a Bluetooth be van kapcsolva. iPhone és Android együtt ugyanazt a Wi-Fit vagy az egyik telefon hotspotját igényli. Engedélyezd a hozzáférést, amikor a telefon kéri.';
 
   @override
   String get waitingForPlayers => 'Várakozás további játékosokra';

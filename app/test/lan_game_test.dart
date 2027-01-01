@@ -11,7 +11,7 @@ import 'package:fuse/session/client_session.dart';
 import 'package:fuse/session/seat.dart';
 import 'package:fuse/state/providers.dart';
 import 'package:fuse_core/fuse_core.dart';
-import 'package:match_matching_lobby/match_matching_lobby.dart';
+import 'package:match_matching_p2p/match_matching_p2p.dart';
 
 /// Can be cut off from the others, like a phone out of reach.
 class _Link extends LoopbackBackend {

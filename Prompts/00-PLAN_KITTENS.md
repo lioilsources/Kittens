@@ -187,7 +187,8 @@ Jedna aplikace, `LoopbackTransport`, N hráčů v jednom procesu. Já ovládám 
 - [x] 3a: oprávnění k místní síti (iOS; Android ho chce až od `targetSdk` 37) a rada v lobby. iOS neumí odmítnutí zjistit, proto je rada vidět pořád
 - [ ] záloha přes QR kód s adresou hosta (sítě, které blokují hledání)
 - [ ] 3a: test iPhone + Android na Wi-Fi i na hotspotu
-- [ ] 3b: bez Wi-Fi: Multipeer (iPhone–iPhone) a Nearby (Android–Android), nativní kód jako plugin
+- [x] 3b: bez Wi-Fi: Multipeer (iPhone–iPhone) a Nearby (Android–Android) přes plugin `match_matching_p2p`
+- [ ] 3b: zkouška na dvou Androidech a na dvou iPhonech přímo ve hře
 
 **Fáze 4 – polish**
 - [ ] onboarding první partie (tutoriál s pomalými hodinami a scénáři)

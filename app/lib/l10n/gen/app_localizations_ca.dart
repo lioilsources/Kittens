@@ -458,7 +458,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Tots els telèfons han d\'estar a la mateixa Wi-Fi o al punt d\'accés d\'un d\'ells. Permet l\'accés a la xarxa local quan t\'ho demani.';
+      'Els telèfons es troben fins i tot sense xarxa Wi-Fi: només cal tenir la Wi-Fi i el Bluetooth activats. Per jugar entre iPhone i Android, feu servir la mateixa Wi-Fi o el punt d\'accés d\'un dels telèfons. Permet l\'accés quan t\'ho demani.';
 
   @override
   String get waitingForPlayers => 'Esperant més jugadors';

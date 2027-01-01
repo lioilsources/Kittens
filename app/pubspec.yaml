@@ -16,12 +16,12 @@ dependencies:
   fuse_core:
     path: ../fuse_core
   intl: any
-  # Lobby and connection between phones on one Wi-Fi.
-  match_matching_lobby:
+  # Lobby and connection between phones, on one Wi-Fi or directly.
+  match_matching_p2p:
     git:
       url: https://github.com/lioilsources/MatchMatching.git
-      path: packages/match_matching_lobby
-      ref: v0.1.0
+      path: packages/match_matching_p2p
+      ref: v0.2.3
   wakelock_plus: ^1.6.0
   shared_preferences: ^2.5.6
   # Shared review prompt rules (one limit for every ol1n app).

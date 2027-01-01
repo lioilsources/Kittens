@@ -459,7 +459,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'يجب أن تكون كل الهواتف على شبكة Wi-Fi نفسها أو على نقطة اتصال أحدها. اسمح بالوصول إلى الشبكة المحلية عند الطلب.';
+      'تجد الهواتف بعضها حتى بدون شبكة Wi-Fi: يكفي إبقاء Wi-Fi وBluetooth قيد التشغيل. للعب بين iPhone وAndroid اتصلوا بشبكة Wi-Fi نفسها أو بنقطة اتصال أحد الهاتفين. اسمح بالوصول عند الطلب.';
 
   @override
   String get waitingForPlayers => 'في انتظار لاعبين آخرين';

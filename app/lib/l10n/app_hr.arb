@@ -124,7 +124,7 @@
   "hostGame": "Stvori igru",
   "joinGame": "Pridruži se igri",
   "nearbyGames": "Igre u blizini",
-  "lanHint": "Svi telefoni moraju biti na istom Wi-Fiju ili na pristupnoj točki jednog od njih. Dopusti pristup lokalnoj mreži kad te telefon pita.",
+  "lanHint": "Telefoni se pronalaze i bez Wi-Fi mreže: dovoljno je da su Wi-Fi i Bluetooth uključeni. iPhone i Android zajedno trebaju isti Wi-Fi ili pristupnu točku jednog od njih. Dopusti pristup kad te telefon pita.",
   "waitingForPlayers": "Čekamo još igrača",
   "waitingForHost": "Igru pokreće: {name}",
   "leaveGame": "Napusti igru",

@@ -456,7 +456,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Alle Handys müssen im selben WLAN oder im Hotspot eines der Handys sein. Erlaube den Zugriff auf das lokale Netzwerk, wenn du gefragt wirst.';
+      'Die Handys finden sich auch ohne WLAN-Netz: WLAN und Bluetooth müssen nur eingeschaltet sein. iPhone und Android zusammen brauchen dasselbe WLAN oder den Hotspot eines der Handys. Erlaube den Zugriff, wenn du gefragt wirst.';
 
   @override
   String get waitingForPlayers => 'Warten auf weitere Spieler';

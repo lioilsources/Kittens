@@ -124,7 +124,7 @@
   "hostGame": "Skapa ett spel",
   "joinGame": "Gå med i ett spel",
   "nearbyGames": "Spel i närheten",
-  "lanHint": "Alla telefoner måste vara på samma Wi-Fi eller på en av telefonernas internetdelning. Tillåt åtkomst till det lokala nätverket när du blir tillfrågad.",
+  "lanHint": "Telefonerna hittar varandra även utan Wi-Fi-nätverk: ha bara Wi-Fi och Bluetooth påslaget. iPhone och Android tillsammans behöver samma Wi-Fi eller en av telefonernas internetdelning. Tillåt åtkomst när du blir tillfrågad.",
   "waitingForPlayers": "Väntar på fler spelare",
   "waitingForHost": "Startar spelet: {name}",
   "leaveGame": "Lämna spelet",

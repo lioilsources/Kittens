@@ -2,6 +2,281 @@
   "sourceLanguage": "en",
   "version": "1.0",
   "strings": {
+    "NSBluetoothAlwaysUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يبحث Doutnák عن هواتف أصدقائك عبر Bluetooth لتلعبوا معًا بدون شبكة Wi-Fi."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi ছাড়াই একসঙ্গে খেলার জন্য Doutnák Bluetooth দিয়ে আপনার বন্ধুদের ফোন খোঁজে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák busca per Bluetooth els telèfons dels teus amics per jugar plegats sense Wi-Fi."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák hledá přes Bluetooth telefony přátel, abyste mohli hrát i bez Wi-Fi."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák finder dine venners telefoner via Bluetooth, så I kan spille sammen uden Wi-Fi."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák sucht per Bluetooth nach den Handys deiner Freunde, damit ihr auch ohne WLAN zusammen spielen könnt."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Doutnák αναζητά τα τηλέφωνα των φίλων σου μέσω Bluetooth για να παίξετε μαζί χωρίς Wi-Fi."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák uses Bluetooth to find your friends' phones so you can play together without Wi-Fi."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák busca por Bluetooth los teléfonos de tus amigos para que podáis jugar juntos sin Wi-Fi."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák etsii kavereidesi puhelimia Bluetoothilla, jotta voitte pelata yhdessä ilman Wi-Fiä."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák cherche les téléphones de tes amis par Bluetooth pour jouer ensemble sans Wi-Fi."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi વિના સાથે રમવા માટે Doutnák Bluetooth વડે તમારા મિત્રોના ફોન શોધે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák מחפש ב-Bluetooth את הטלפונים של החברים שלך כדי לשחק יחד בלי Wi-Fi."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बिना Wi-Fi के साथ खेलने के लिए Doutnák Bluetooth से आपके दोस्तों के फ़ोन खोजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák putem Bluetootha traži telefone tvojih prijatelja kako biste igrali zajedno i bez Wi-Fija."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Doutnák Bluetoothon keresi a barátaid telefonját, hogy Wi-Fi nélkül is együtt játszhassatok."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák mencari ponsel temanmu lewat Bluetooth agar kalian bisa bermain bersama tanpa Wi-Fi."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák cerca via Bluetooth i telefoni dei tuoi amici per giocare insieme anche senza Wi-Fi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnákは、Wi-Fiなしでも一緒に遊べるよう、Bluetoothで友だちのスマホを探します。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi ಇಲ್ಲದೆ ಒಟ್ಟಿಗೆ ಆಡಲು Doutnák Bluetooth ಮೂಲಕ ನಿಮ್ಮ ಸ್ನೇಹಿತರ ಫೋನ್‌ಗಳನ್ನು ಹುಡುಕುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák이 Wi-Fi 없이도 함께 플레이할 수 있도록 Bluetooth로 친구의 휴대폰을 찾습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi ഇല്ലാതെ ഒരുമിച്ച് കളിക്കാൻ Doutnák Bluetooth വഴി കൂട്ടുകാരുടെ ഫോണുകൾ തിരയുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi शिवाय एकत्र खेळण्यासाठी Doutnák Bluetooth ने तुमच्या मित्रांचे फोन शोधते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák mencari telefon rakan anda melalui Bluetooth supaya anda boleh bermain bersama tanpa Wi-Fi."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák finner vennenes telefoner via Bluetooth, så dere kan spille sammen uten Wi-Fi."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák zoekt via bluetooth de telefoons van je vrienden, zodat jullie ook zonder wifi samen kunnen spelen."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi ବିନା ଏକାଠି ଖେଳିବା ପାଇଁ Doutnák Bluetooth ଦ୍ୱାରା ଆପଣଙ୍କ ସାଙ୍ଗମାନଙ୍କ ଫୋନ୍ ଖୋଜେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi ਤੋਂ ਬਿਨਾਂ ਇਕੱਠੇ ਖੇਡਣ ਲਈ Doutnák Bluetooth ਰਾਹੀਂ ਤੁਹਾਡੇ ਦੋਸਤਾਂ ਦੇ ਫ਼ੋਨ ਲੱਭਦਾ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák szuka przez Bluetooth telefonów znajomych, aby można było grać razem także bez Wi-Fi."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Doutnák procura por Bluetooth os celulares dos seus amigos para vocês jogarem juntos sem Wi-Fi."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Doutnák procura por Bluetooth os telemóveis dos teus amigos para poderem jogar juntos sem Wi-Fi."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák caută prin Bluetooth telefoanele prietenilor tăi ca să puteți juca împreună fără Wi-Fi."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák ищет телефоны друзей по Bluetooth, чтобы вы могли играть вместе без Wi-Fi."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák hľadá cez Bluetooth telefóny priateľov, aby ste mohli hrať aj bez Wi-Fi."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák prek Bluetootha išče telefone tvojih prijateljev, da lahko igrate skupaj tudi brez Wi-Fi."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák hittar dina vänners telefoner via Bluetooth så att ni kan spela tillsammans utan Wi-Fi."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi இல்லாமல் சேர்ந்து விளையாட, Doutnák Bluetooth மூலம் உங்கள் நண்பர்களின் ஃபோன்களைத் தேடுகிறது."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi లేకుండా కలిసి ఆడటానికి Doutnák Bluetooth ద్వారా మీ స్నేహితుల ఫోన్‌ల కోసం వెతుకుతుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák ค้นหาโทรศัพท์ของเพื่อนผ่าน Bluetooth เพื่อให้เล่นด้วยกันได้แม้ไม่มี Wi-Fi"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák, Wi-Fi olmadan da birlikte oynayabilmeniz için Bluetooth ile arkadaşlarının telefonlarını arar."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák шукає телефони друзів через Bluetooth, щоб ви могли грати разом без Wi-Fi."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi کے بغیر ساتھ کھیلنے کے لیے Doutnák Bluetooth کے ذریعے آپ کے دوستوں کے فون تلاش کرتا ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák tìm điện thoại của bạn bè qua Bluetooth để các bạn chơi cùng nhau mà không cần Wi-Fi."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák 通过蓝牙查找朋友的手机，以便你们在没有 Wi-Fi 时也能一起玩。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doutnák 會透過藍牙尋找朋友的手機，讓你們沒有 Wi-Fi 也能一起玩。"
+          }
+        }
+      }
+    },
     "NSLocalNetworkUsageDescription": {
       "extractionState": "manual",
       "localizations": {

@@ -453,7 +453,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get lanHint =>
-      '모든 휴대폰이 같은 Wi-Fi 또는 한 휴대폰의 핫스팟에 연결되어 있어야 합니다. 요청이 나오면 로컬 네트워크 접근을 허용하세요.';
+      'Wi-Fi 네트워크가 없어도 Wi-Fi와 Bluetooth만 켜 두면 휴대폰끼리 서로 찾습니다. iPhone과 Android가 함께하려면 같은 Wi-Fi나 한 휴대폰의 핫스팟이 필요합니다. 요청이 나오면 접근을 허용하세요.';
 
   @override
   String get waitingForPlayers => '다른 플레이어를 기다리는 중';

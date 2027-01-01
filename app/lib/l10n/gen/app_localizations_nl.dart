@@ -455,7 +455,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Alle telefoons moeten op dezelfde wifi zitten of op de hotspot van een van de telefoons. Sta toegang tot het lokale netwerk toe als erom wordt gevraagd.';
+      'Telefoons vinden elkaar ook zonder wifi-netwerk: zet alleen wifi en bluetooth aan. iPhone en Android samen hebben dezelfde wifi of de hotspot van een van de telefoons nodig. Sta toegang toe als erom wordt gevraagd.';
 
   @override
   String get waitingForPlayers => 'Wachten op meer spelers';

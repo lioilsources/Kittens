@@ -455,7 +455,7 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'ସବୁ ଫୋନ୍ ସମାନ Wi-Fi କିମ୍ବା ଗୋଟିଏ ଫୋନ୍‌ର ହଟସ୍ପଟ୍‌ରେ ରହିବା ଦରକାର। ପଚରାଗଲେ ଲୋକାଲ୍ ନେଟୱର୍କ ପାଇଁ ଅନୁମତି ଦିଅନ୍ତୁ।';
+      'Wi-Fi ନେଟୱର୍କ ନଥିଲେ ମଧ୍ୟ ଫୋନ୍‌ଗୁଡ଼ିକ ପରସ୍ପରକୁ ଖୋଜି ପାଆନ୍ତି: କେବଳ Wi-Fi ଓ Bluetooth ଚାଲୁ ରଖନ୍ତୁ। iPhone ଓ Android ଏକାଠି ଖେଳିବାକୁ ସମାନ Wi-Fi କିମ୍ବା ଗୋଟିଏ ଫୋନ୍‌ର ହଟସ୍ପଟ୍ ଦରକାର। ପଚରାଗଲେ ଅନୁମତି ଦିଅନ୍ତୁ।';
 
   @override
   String get waitingForPlayers => 'ଅଧିକ ଖେଳାଳିଙ୍କୁ ଅପେକ୍ଷା';

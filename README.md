@@ -2,7 +2,7 @@
 
 Doutnák: mobilní speed karetní hra s bombami a doutnákem. Rozhoduje rychlost hodu
 správné karty, tahy mají časový limit, hraje se na životy. Hraje se proti botům, nebo mezi telefony
-na stejné Wi-Fi, bez účtů a serverů, iPhone s Androidem.
+napřímo i bez Wi-Fi sítě, bez účtů a serverů; iPhone s Androidem na společné Wi-Fi nebo hotspotu.
 
 Značka je **Doutnák**, v obchodech „Doutnák: Třaskavá zvířátka“; část za dvojtečkou se překládá. Repo a balíček (`com.ol1n.kittens`) zůstávají pod původním pracovním názvem.
 

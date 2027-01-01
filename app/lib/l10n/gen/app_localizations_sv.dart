@@ -455,7 +455,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'Alla telefoner måste vara på samma Wi-Fi eller på en av telefonernas internetdelning. Tillåt åtkomst till det lokala nätverket när du blir tillfrågad.';
+      'Telefonerna hittar varandra även utan Wi-Fi-nätverk: ha bara Wi-Fi och Bluetooth påslaget. iPhone och Android tillsammans behöver samma Wi-Fi eller en av telefonernas internetdelning. Tillåt åtkomst när du blir tillfrågad.';
 
   @override
   String get waitingForPlayers => 'Väntar på fler spelare';

@@ -454,7 +454,7 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get lanHint =>
-      'सर्व फोन एकाच Wi-Fi वर किंवा एका फोनच्या हॉटस्पॉटवर असले पाहिजेत. विचारल्यावर लोकल नेटवर्कची परवानगी द्या.';
+      'Wi-Fi नेटवर्क नसले तरी फोन एकमेकांना शोधतात: फक्त Wi-Fi आणि Bluetooth चालू ठेवा. iPhone आणि Android एकत्र खेळण्यासाठी एकच Wi-Fi किंवा एका फोनचा हॉटस्पॉट लागतो. विचारल्यावर परवानगी द्या.';
 
   @override
   String get waitingForPlayers => 'आणखी खेळाडूंची वाट पाहत आहे';

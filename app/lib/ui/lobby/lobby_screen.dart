@@ -13,7 +13,7 @@ import '../theme.dart';
 
 const _nameKey = 'player_name';
 
-/// Play between phones on one Wi-Fi: name, host or join, who is here.
+/// Play between phones, on one Wi-Fi or directly: name, host or join, who is here.
 class LobbyScreen extends ConsumerStatefulWidget {
   const LobbyScreen({super.key});
 

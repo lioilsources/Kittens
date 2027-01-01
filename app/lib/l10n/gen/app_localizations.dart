@@ -931,7 +931,7 @@ abstract class AppLocalizations {
   /// Shown in the lobby of a game between phones on one Wi-Fi.
   ///
   /// In cs, this message translates to:
-  /// **'Všechny telefony musí být na stejné Wi-Fi nebo na hotspotu jednoho z nich. Povol přístup k místní síti, až se telefon zeptá.'**
+  /// **'Telefony se najdou i bez Wi-Fi sítě, stačí mít zapnutou Wi-Fi a Bluetooth. iPhone s Androidem potřebují stejnou Wi-Fi nebo hotspot jednoho z nich. Povol přístup, až se telefon zeptá.'**
   String get lanHint;
 
   /// No description provided for @waitingForPlayers.
